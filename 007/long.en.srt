@@ -1,0 +1,779 @@
+1
+00:00:00,150 --> 00:00:02,389
+It's eight in the evening, and you're on
+
+2
+00:00:02,389 --> 00:00:04,518
+the fortieth floor of an office tower.
+
+3
+00:00:04,898 --> 00:00:06,571
+Suddenly, everything stops.
+
+4
+00:00:06,951 --> 00:00:10,103
+The lights go out and the hum of the building disappears.
+
+5
+00:00:10,483 --> 00:00:12,836
+Somewhere in the city, the grid has failed.
+
+6
+00:00:13,216 --> 00:00:17,296
+Almost instantly, small battery lights above the stairs flick on.
+
+7
+00:00:17,676 --> 00:00:21,093
+And within about ten seconds, a deep rumble starts far
+
+8
+00:00:21,093 --> 00:00:23,888
+below you, and some of the power comes back.
+
+9
+00:00:24,268 --> 00:00:27,094
+Two very different machines just went to work:
+
+10
+00:00:27,094 --> 00:00:29,559
+a bank of batteries and a diesel engine.
+
+11
+00:00:29,939 --> 00:00:32,111
+One is instant but runs out quickly.
+
+12
+00:00:32,491 --> 00:00:35,384
+The other is slow to start but can run for days.
+
+13
+00:00:35,764 --> 00:00:39,165
+Today we put them side by side, to see which one
+
+14
+00:00:39,165 --> 00:00:43,260
+keeps a skyscraper alive, and why the real answer is both.
+
+15
+00:00:43,640 --> 00:00:45,258
+Let's go inside the machine.
+
+16
+00:00:46,217 --> 00:00:50,552
+First, an important truth: backup power doesn't save the whole building.
+
+17
+00:00:50,932 --> 00:00:53,413
+Engineers sort every load into tiers.
+
+18
+00:00:53,793 --> 00:00:58,598
+At the top are life safety loads: exit signs and egress lighting,
+
+19
+00:00:58,598 --> 00:01:03,185
+the fire alarm and voice evacuation system, and the fire pump.
+
+20
+00:01:03,565 --> 00:01:07,251
+In the United States, the electrical code calls this the
+
+21
+00:01:07,251 --> 00:01:11,001
+emergency system, and it must be back within ten seconds.
+
+22
+00:01:11,381 --> 00:01:15,163
+Next come legally required standby loads, like the fans
+
+23
+00:01:15,163 --> 00:01:19,080
+that pressurize the stairwells to keep smoke out, and the
+
+24
+00:01:19,080 --> 00:01:23,064
+elevators firefighters use, which get up to sixty seconds.
+
+25
+00:01:23,444 --> 00:01:26,578
+Last is optional standby: the office computers,
+
+26
+00:01:26,578 --> 00:01:29,907
+the tenants' servers, maybe some air conditioning.
+
+27
+00:01:30,287 --> 00:01:32,247
+Your desk lamp on the fortieth floor?
+
+28
+00:01:32,627 --> 00:01:34,319
+Almost certainly not on the list.
+
+29
+00:01:35,283 --> 00:01:39,074
+Our first contender is the battery, usually inside
+
+30
+00:01:39,074 --> 00:01:43,236
+a device called a UPS, an uninterruptible power supply.
+
+31
+00:01:43,616 --> 00:01:48,023
+The best kind for critical loads is called online double conversion.
+
+32
+00:01:48,403 --> 00:01:51,309
+Even when the grid is perfectly healthy, the
+
+33
+00:01:51,309 --> 00:01:53,892
+load never runs directly on grid power.
+
+34
+00:01:54,272 --> 00:01:57,857
+A rectifier turns the incoming alternating current into
+
+35
+00:01:57,857 --> 00:02:01,443
+direct current, which also keeps the batteries charged.
+
+36
+00:02:01,823 --> 00:02:04,687
+Then an inverter turns that direct current back
+
+37
+00:02:04,687 --> 00:02:07,372
+into clean alternating current for the load.
+
+38
+00:02:07,752 --> 00:02:11,058
+When the grid dies, the rectifier simply stops, and the
+
+39
+00:02:11,058 --> 00:02:15,073
+batteries, which were already connected, keep feeding the inverter.
+
+40
+00:02:15,453 --> 00:02:19,035
+There is no switch to flip, so the transfer time is zero.
+
+41
+00:02:19,415 --> 00:02:21,024
+The weakness is energy.
+
+42
+00:02:21,404 --> 00:02:26,571
+Batteries are heavy and expensive per kilowatt hour, so a building UPS
+
+43
+00:02:26,571 --> 00:02:31,374
+is typically sized for minutes, often five to fifteen, not hours.
+
+44
+00:02:31,754 --> 00:02:34,161
+It's a sprinter, not a marathon runner.
+
+45
+00:02:35,117 --> 00:02:38,294
+Our second contender lives in the basement, on
+
+46
+00:02:38,294 --> 00:02:41,403
+a mechanical floor, or sometimes on the roof.
+
+47
+00:02:41,783 --> 00:02:44,703
+It's a diesel engine coupled to an alternator,
+
+48
+00:02:44,703 --> 00:02:47,562
+often the size of a shipping container, and a
+
+49
+00:02:47,562 --> 00:02:50,234
+big one can produce two megawatts or more.
+
+50
+00:02:50,614 --> 00:02:54,067
+When the grid fails, a controller first waits a moment to
+
+51
+00:02:54,067 --> 00:02:57,283
+make sure the outage is real, and not just a flicker.
+
+52
+00:02:57,662 --> 00:02:59,777
+Then the starter motor cranks the engine.
+
+53
+00:03:00,157 --> 00:03:03,529
+The engine reaches speed, the voltage and frequency
+
+54
+00:03:03,529 --> 00:03:07,485
+settle, and an automatic transfer switch moves the emergency
+
+55
+00:03:07,485 --> 00:03:10,273
+loads from the dead grid to the generator.
+
+56
+00:03:10,653 --> 00:03:12,820
+The whole sequence, from blackout to
+
+57
+00:03:12,820 --> 00:03:15,221
+power, has to happen within ten seconds.
+
+58
+00:03:15,601 --> 00:03:19,372
+In the standard for emergency generators, NFPA one
+
+59
+00:03:19,372 --> 00:03:22,477
+ten, that's what a Type Ten system means.
+
+60
+00:03:22,857 --> 00:03:25,113
+In a dark stairwell it's a long time,
+
+61
+00:03:25,113 --> 00:03:27,309
+and for a computer it's an eternity.
+
+62
+00:03:27,689 --> 00:03:29,779
+That's the gap the battery has to cover.
+
+63
+00:03:30,717 --> 00:03:32,503
+Let's put them side by side.
+
+64
+00:03:32,883 --> 00:03:33,874
+Speed first.
+
+65
+00:03:34,254 --> 00:03:37,719
+The double conversion UPS: zero milliseconds.
+
+66
+00:03:38,099 --> 00:03:40,043
+The diesel: up to ten seconds.
+
+67
+00:03:40,423 --> 00:03:41,986
+A clear win for the battery.
+
+68
+00:03:42,366 --> 00:03:43,324
+Now stamina.
+
+69
+00:03:43,704 --> 00:03:46,391
+The UPS runs for minutes, limited by how
+
+70
+00:03:46,391 --> 00:03:49,406
+many battery cabinets you can afford and fit.
+
+71
+00:03:49,786 --> 00:03:51,895
+The diesel runs for as long as it
+
+72
+00:03:51,895 --> 00:03:54,748
+has fuel, and fuel can be delivered by truck.
+
+73
+00:03:55,128 --> 00:03:56,705
+A clear win for the diesel.
+
+74
+00:03:57,085 --> 00:04:00,310
+So in a well designed tower, they don't compete at all.
+
+75
+00:04:00,690 --> 00:04:01,687
+They hand over.
+
+76
+00:04:02,067 --> 00:04:05,114
+The battery holds the critical loads for the first
+
+77
+00:04:05,114 --> 00:04:08,580
+seconds and minutes, the generator starts and takes over,
+
+78
+00:04:08,580 --> 00:04:12,285
+and the battery quietly recharges from the generator's power.
+
+79
+00:04:12,665 --> 00:04:16,524
+Think of it as a relay race, where the first runner only
+
+80
+00:04:16,524 --> 00:04:20,720
+has to last ten seconds, but must never, ever drop the baton.
+
+81
+00:04:21,683 --> 00:04:23,257
+Now let's follow the people.
+
+82
+00:04:23,637 --> 00:04:25,222
+The first thing you need in a
+
+83
+00:04:25,222 --> 00:04:26,913
+blackout is to see the way out.
+
+84
+00:04:27,293 --> 00:04:30,757
+In the US Life Safety Code, NFPA one oh one,
+
+85
+00:04:30,757 --> 00:04:36,299
+emergency lighting along exit routes must last at least ninety minutes.
+
+86
+00:04:36,679 --> 00:04:39,282
+It must start at an average of one foot
+
+87
+00:04:39,282 --> 00:04:42,732
+candle, about eleven lux, measured at the floor, and
+
+88
+00:04:42,732 --> 00:04:45,726
+nowhere along the path below a tenth of that.
+
+89
+00:04:46,106 --> 00:04:49,024
+After ninety minutes, it's allowed to fade, but
+
+90
+00:04:49,024 --> 00:04:52,126
+only to about sixty percent of the starting level.
+
+91
+00:04:52,506 --> 00:04:54,233
+Dim, but enough to see steps,
+
+92
+00:04:54,233 --> 00:04:56,767
+doors, and handrails, and that's the point.
+
+93
+00:04:57,147 --> 00:05:00,657
+And those lights are tested: a short test every month,
+
+94
+00:05:00,657 --> 00:05:04,486
+and a full ninety minute test every year, because a battery
+
+95
+00:05:04,486 --> 00:05:08,124
+that has silently died looks exactly like a healthy one.
+
+96
+00:05:09,083 --> 00:05:12,792
+Now the question everyone asks: what if you're in the elevator?
+
+97
+00:05:13,172 --> 00:05:16,087
+When the power fails, the elevator's brake drops
+
+98
+00:05:16,087 --> 00:05:17,931
+and the car stops where it is.
+
+99
+00:05:18,311 --> 00:05:21,295
+It doesn't fall; the brake and the counterweight hold it.
+
+100
+00:05:21,675 --> 00:05:26,466
+Many modern elevators have a small battery rescue device that slowly
+
+101
+00:05:26,466 --> 00:05:30,424
+drives the car to the nearest floor and opens the doors.
+
+102
+00:05:30,804 --> 00:05:33,974
+In bigger towers, the generator takes over, but
+
+103
+00:05:33,974 --> 00:05:36,946
+it usually can't run every elevator at once.
+
+104
+00:05:37,326 --> 00:05:40,024
+Their motors draw huge currents when they start,
+
+105
+00:05:40,024 --> 00:05:42,446
+and a whole bank of them would overload it.
+
+106
+00:05:42,826 --> 00:05:45,618
+So the controls bring the cars home one at
+
+107
+00:05:45,618 --> 00:05:47,760
+a time, or a few at a time, each
+
+108
+00:05:47,760 --> 00:05:50,552
+to a main floor, where they open and wait.
+
+109
+00:05:50,932 --> 00:05:52,739
+There's a stranger problem too.
+
+110
+00:05:53,119 --> 00:05:55,629
+A heavy car going down, or a light
+
+111
+00:05:55,629 --> 00:05:59,070
+car going up, turns the motor into a generator.
+
+112
+00:05:59,450 --> 00:06:02,900
+But a diesel generator can't absorb it, so the building
+
+113
+00:06:02,900 --> 00:06:05,672
+needs resistor banks to burn it off as heat.
+
+114
+00:06:06,617 --> 00:06:09,756
+Here's something people don't expect in a blackout:
+
+115
+00:06:09,756 --> 00:06:12,291
+the taps on the upper floors can run dry.
+
+116
+00:06:12,671 --> 00:06:15,495
+City water pressure can usually push water
+
+117
+00:06:15,495 --> 00:06:17,860
+up only around five or six storeys.
+
+118
+00:06:18,240 --> 00:06:20,208
+Above that, every drop is pumped.
+
+119
+00:06:20,588 --> 00:06:24,408
+Tall buildings use booster pumps, or they pump water up to
+
+120
+00:06:24,408 --> 00:06:28,099
+tanks on the roof and let gravity feed the floors below.
+
+121
+00:06:28,479 --> 00:06:31,050
+When the power goes out, the booster pumps
+
+122
+00:06:31,050 --> 00:06:34,278
+stop unless they're on backup power, and many aren't.
+
+123
+00:06:34,658 --> 00:06:37,219
+A building with only booster pumps loses
+
+124
+00:06:37,219 --> 00:06:40,280
+pressure on the upper floors almost immediately.
+
+125
+00:06:40,660 --> 00:06:43,163
+Firefighting water is a different story.
+
+126
+00:06:43,543 --> 00:06:46,585
+The fire pump is a life safety load, so it's
+
+127
+00:06:46,585 --> 00:06:50,573
+on the emergency system, and many tall buildings also keep
+
+128
+00:06:50,573 --> 00:06:54,628
+a dedicated reserve of water just for sprinklers and hoses.
+
+129
+00:06:55,008 --> 00:06:56,464
+Drinking water can wait.
+
+130
+00:06:56,844 --> 00:06:58,060
+Fire water can't.
+
+131
+00:06:59,017 --> 00:07:01,188
+So how long can the diesel keep going?
+
+132
+00:07:01,568 --> 00:07:03,686
+That depends on one number: fuel.
+
+133
+00:07:04,066 --> 00:07:08,053
+A rough rule is that a diesel generator burns about a quarter
+
+134
+00:07:08,053 --> 00:07:11,654
+of a litre of fuel for every kilowatt hour it produces.
+
+135
+00:07:12,034 --> 00:07:14,763
+So a two megawatt generator at full load
+
+136
+00:07:14,763 --> 00:07:17,625
+drinks around five hundred litres an hour.
+
+137
+00:07:18,005 --> 00:07:21,767
+NFPA one ten labels systems by how many hours they
+
+138
+00:07:21,767 --> 00:07:26,636
+must run without refuelling: a Class Two system carries two hours
+
+139
+00:07:26,636 --> 00:07:30,398
+of fuel, a Class Forty Eight system two full days.
+
+140
+00:07:30,778 --> 00:07:34,226
+Building and fire codes also limit how much fuel can
+
+141
+00:07:34,226 --> 00:07:37,414
+be stored on upper floors, which is why the main
+
+142
+00:07:37,414 --> 00:07:40,732
+tanks usually sit low in the building, and a small
+
+143
+00:07:40,732 --> 00:07:43,855
+day tank next to the engine is filled by pumps.
+
+144
+00:07:44,235 --> 00:07:45,549
+Remember those pumps.
+
+145
+00:07:45,929 --> 00:07:47,641
+They turn out to be the weak link.
+
+146
+00:07:48,617 --> 00:07:51,333
+In October twenty twelve, Hurricane Sandy
+
+147
+00:07:51,333 --> 00:07:54,113
+pushed a storm surge into lower Manhattan.
+
+148
+00:07:54,493 --> 00:07:59,960
+NYU Langone Medical Center lost grid power, and its backup generators, which
+
+149
+00:07:59,960 --> 00:08:04,646
+sat on upper floors, safely above the water, started as designed.
+
+150
+00:08:05,026 --> 00:08:07,922
+But according to reports at the time, the pumps that
+
+151
+00:08:07,922 --> 00:08:10,763
+moved fuel up to them were in the flooded basement.
+
+152
+00:08:11,143 --> 00:08:14,592
+Without fuel, the generators couldn't keep running, and
+
+153
+00:08:14,592 --> 00:08:17,918
+the hospital evacuated around three hundred patients.
+
+154
+00:08:18,298 --> 00:08:21,521
+A backup system is only as strong as its weakest
+
+155
+00:08:21,521 --> 00:08:24,942
+part, and that part is often not the engine itself.
+
+156
+00:08:25,322 --> 00:08:29,122
+It's the fuel pump, the transfer switch, the control battery,
+
+157
+00:08:29,122 --> 00:08:32,616
+or the cable that runs through the one room that floods.
+
+158
+00:08:32,996 --> 00:08:36,928
+After Sandy, New York updated its rules for flood zones,
+
+159
+00:08:36,928 --> 00:08:41,963
+requiring critical equipment in new buildings to be raised or protected.
+
+160
+00:08:42,343 --> 00:08:47,116
+Engineers now ask a different question: not just, will the generator start,
+
+161
+00:08:47,116 --> 00:08:50,758
+but what else has to keep working for it to keep running?
+
+162
+00:08:51,717 --> 00:08:54,284
+So let's finish the comparison with weaknesses.
+
+163
+00:08:54,664 --> 00:08:56,825
+The battery's enemies are time and heat.
+
+164
+00:08:57,205 --> 00:09:01,063
+Lead acid batteries in a UPS slowly lose capacity, and
+
+165
+00:09:01,063 --> 00:09:05,692
+in many installations they're replaced every three to five years.
+
+166
+00:09:06,072 --> 00:09:07,922
+The diesel's enemy is neglect.
+
+167
+00:09:08,302 --> 00:09:11,923
+An engine that sits for months can fail to start,
+
+168
+00:09:11,923 --> 00:09:15,689
+so NFPA one ten requires emergency generators to be
+
+169
+00:09:15,689 --> 00:09:20,323
+exercised every month, for at least thirty minutes, under load.
+
+170
+00:09:20,704 --> 00:09:23,864
+Running it with no load isn't enough, because a
+
+171
+00:09:23,864 --> 00:09:27,617
+lightly loaded diesel builds up unburned fuel and carbon
+
+172
+00:09:27,617 --> 00:09:31,239
+in the exhaust, a problem engineers call wet stacking.
+
+173
+00:09:31,619 --> 00:09:34,155
+Batteries are expensive per kilowatt hour
+
+174
+00:09:34,155 --> 00:09:36,510
+of storage, but cheap to keep waiting.
+
+175
+00:09:36,890 --> 00:09:40,091
+Generators are cheap per hour of runtime, but
+
+176
+00:09:40,091 --> 00:09:44,267
+need fuel, testing, permits, and exhaust and noise control.
+
+177
+00:09:44,647 --> 00:09:46,356
+Neither one wins on its own.
+
+178
+00:09:47,317 --> 00:09:48,828
+Back on the fortieth floor.
+
+179
+00:09:49,208 --> 00:09:52,185
+The battery lights over the stairs came on instantly.
+
+180
+00:09:52,565 --> 00:09:54,728
+The UPS kept the building's servers
+
+181
+00:09:54,728 --> 00:09:57,613
+and security systems running without a flicker.
+
+182
+00:09:57,993 --> 00:10:01,575
+The fire alarm panel switched to its own batteries, which
+
+183
+00:10:01,575 --> 00:10:03,859
+by code can carry it for a full day.
+
+184
+00:10:04,239 --> 00:10:08,264
+Within ten seconds the diesel was online, the transfer switches
+
+185
+00:10:08,264 --> 00:10:11,912
+clicked over, and the stair fans and elevators came back.
+
+186
+00:10:12,292 --> 00:10:14,683
+So which one wins, battery or diesel?
+
+187
+00:10:15,063 --> 00:10:15,695
+Neither.
+
+188
+00:10:16,075 --> 00:10:20,108
+The battery is fast and the diesel is strong, and a skyscraper
+
+189
+00:10:20,108 --> 00:10:24,397
+needs both, arranged so that each one covers the other's weakness.
+
+190
+00:10:24,777 --> 00:10:27,763
+Next time you see a small glowing light above
+
+191
+00:10:27,763 --> 00:10:31,333
+a stairwell door, remember: it's the first runner in a
+
+192
+00:10:31,333 --> 00:10:34,773
+relay, waiting every single day for its ten seconds.
+
+193
+00:10:35,153 --> 00:10:38,278
+Would you trust the stairs or the elevator in a blackout?
+
+194
+00:10:38,658 --> 00:10:40,320
+Tell me in the comments, and
+
+195
+00:10:40,320 --> 00:10:42,671
+subscribe to go inside the next machine.

@@ -1,0 +1,779 @@
+1
+00:00:00,150 --> 00:00:02,389
+Akşam saat sekiz ve
+
+2
+00:00:02,389 --> 00:00:04,518
+bir ofis kulesinin 40. katındasınız.
+
+3
+00:00:04,898 --> 00:00:06,571
+Birden her şey duruyor.
+
+4
+00:00:06,951 --> 00:00:10,103
+Işıklar sönüyor ve binanın uğultusu kayboluyor.
+
+5
+00:00:10,483 --> 00:00:12,836
+Şehrin bir yerinde şebeke çöktü.
+
+6
+00:00:13,216 --> 00:00:17,296
+Neredeyse anında, merdivenlerin üzerindeki küçük akülü lambalar yanıyor.
+
+7
+00:00:17,676 --> 00:00:21,093
+Ve yaklaşık on saniye içinde, çok aşağılarda derin
+
+8
+00:00:21,093 --> 00:00:23,888
+bir gürültü başlıyor ve elektriğin bir kısmı geri geliyor.
+
+9
+00:00:24,268 --> 00:00:27,094
+Birbirinden çok farklı iki makine az önce işe
+
+10
+00:00:27,094 --> 00:00:29,559
+koyuldu: bir akü grubu ve bir dizel motor.
+
+11
+00:00:29,939 --> 00:00:32,111
+Biri anında devreye girer ama çabuk tükenir.
+
+12
+00:00:32,491 --> 00:00:35,384
+Diğeri geç çalışır ama günlerce çalışabilir.
+
+13
+00:00:35,764 --> 00:00:39,165
+Bugün ikisini yan yana koyup bir gökdeleni hangisinin hayatta
+
+14
+00:00:39,165 --> 00:00:43,260
+tuttuğuna ve gerçek cevabın neden "ikisi de" olduğuna bakıyoruz.
+
+15
+00:00:43,640 --> 00:00:45,258
+Makinenin içine girelim.
+
+16
+00:00:46,217 --> 00:00:50,552
+Önce önemli bir gerçek: yedek güç binanın tamamını kurtarmaz.
+
+17
+00:00:50,932 --> 00:00:53,413
+Mühendisler her yükü kademelere ayırır.
+
+18
+00:00:53,793 --> 00:00:58,598
+En üstte can güvenliği yükleri var: çıkış işaretleri ve kaçış
+
+19
+00:00:58,598 --> 00:01:03,185
+yolu aydınlatması, yangın alarmı ve sesli tahliye sistemi ve yangın pompası.
+
+20
+00:01:03,565 --> 00:01:07,251
+ABD'de elektrik yönetmeliği buna acil durum sistemi der
+
+21
+00:01:07,251 --> 00:01:11,001
+ve 10 saniye içinde geri gelmesi gerekir.
+
+22
+00:01:11,381 --> 00:01:15,163
+Sonra yasal olarak zorunlu yedek yükler gelir: dumanı dışarıda
+
+23
+00:01:15,163 --> 00:01:19,080
+tutmak için merdiven kovalarını basınçlandıran fanlar ve itfaiyecilerin
+
+24
+00:01:19,080 --> 00:01:23,064
+kullandığı asansörler gibi; bunlara 60 saniyeye kadar süre tanınır.
+
+25
+00:01:23,444 --> 00:01:26,578
+En sonda isteğe bağlı yedek var:
+
+26
+00:01:26,578 --> 00:01:29,907
+ofis bilgisayarları, kiracıların sunucuları, belki biraz klima.
+
+27
+00:01:30,287 --> 00:01:32,247
+40. kattaki masa lambanız mı?
+
+28
+00:01:32,627 --> 00:01:34,319
+Neredeyse kesinlikle listede yok.
+
+29
+00:01:35,283 --> 00:01:39,074
+İlk yarışmacımız akü; genellikle UPS, yani
+
+30
+00:01:39,074 --> 00:01:43,236
+kesintisiz güç kaynağı denen bir cihazın içinde.
+
+31
+00:01:43,616 --> 00:01:48,023
+Kritik yükler için en iyi türüne çevrimiçi çift dönüşüm (online double conversion) denir.
+
+32
+00:01:48,403 --> 00:01:51,309
+Şebeke tamamen sağlıklıyken bile yük
+
+33
+00:01:51,309 --> 00:01:53,892
+hiçbir zaman doğrudan şebekeden beslenmez.
+
+34
+00:01:54,272 --> 00:01:57,857
+Bir doğrultucu gelen alternatif akımı doğru akıma
+
+35
+00:01:57,857 --> 00:02:01,443
+çevirir; bu aynı zamanda aküleri şarjlı tutar.
+
+36
+00:02:01,823 --> 00:02:04,687
+Sonra bir evirici bu doğru akımı
+
+37
+00:02:04,687 --> 00:02:07,372
+yük için tekrar temiz alternatif akıma çevirir.
+
+38
+00:02:07,752 --> 00:02:11,058
+Şebeke kesildiğinde doğrultucu basitçe durur ve zaten
+
+39
+00:02:11,058 --> 00:02:15,073
+bağlı olan aküler eviriciyi beslemeye devam eder.
+
+40
+00:02:15,453 --> 00:02:19,035
+Çevrilecek bir anahtar yoktur, yani aktarma süresi sıfırdır.
+
+41
+00:02:19,415 --> 00:02:21,024
+Zayıf yanı enerji.
+
+42
+00:02:21,404 --> 00:02:26,571
+Aküler kilovatsaat başına ağır ve pahalıdır, bu yüzden bir bina UPS'i
+
+43
+00:02:26,571 --> 00:02:31,374
+genellikle saatler için değil, çoğunlukla 5 ila 15 dakika için boyutlandırılır.
+
+44
+00:02:31,754 --> 00:02:34,161
+O bir maratoncu değil, bir sprinter.
+
+45
+00:02:35,117 --> 00:02:38,294
+İkinci yarışmacımız bodrumda, bir teknik katta
+
+46
+00:02:38,294 --> 00:02:41,403
+ya da bazen çatıda yaşar.
+
+47
+00:02:41,783 --> 00:02:44,703
+Bir alternatöre bağlı bir dizel motordur; çoğu
+
+48
+00:02:44,703 --> 00:02:47,562
+zaman bir konteyner büyüklüğündedir ve büyük olanlar
+
+49
+00:02:47,562 --> 00:02:50,234
+2 megavat ya da daha fazla üretebilir.
+
+50
+00:02:50,614 --> 00:02:54,067
+Şebeke kesildiğinde bir kontrolcü önce kesintinin gerçek olduğundan, sadece
+
+51
+00:02:54,067 --> 00:02:57,283
+bir titreme olmadığından emin olmak için bir an bekler.
+
+52
+00:02:57,662 --> 00:02:59,777
+Sonra marş motoru motoru çevirir.
+
+53
+00:03:00,157 --> 00:03:03,529
+Motor devrine ulaşır, gerilim ve frekans
+
+54
+00:03:03,529 --> 00:03:07,485
+oturur ve otomatik transfer şalteri
+
+55
+00:03:07,485 --> 00:03:10,273
+acil yükleri ölü şebekeden jeneratöre aktarır.
+
+56
+00:03:10,653 --> 00:03:12,820
+Kesintiden enerjiye kadar tüm bu
+
+57
+00:03:12,820 --> 00:03:15,221
+sıra 10 saniye içinde gerçekleşmelidir.
+
+58
+00:03:15,601 --> 00:03:19,372
+Acil durum jeneratörleri standardı NFPA 110'da
+
+59
+00:03:19,372 --> 00:03:22,477
+Tip 10 sistem bunu ifade eder.
+
+60
+00:03:22,857 --> 00:03:25,113
+Karanlık bir merdivende uzun bir süre,
+
+61
+00:03:25,113 --> 00:03:27,309
+bir bilgisayar için ise bir sonsuzluk.
+
+62
+00:03:27,689 --> 00:03:29,779
+Akünün kapatması gereken boşluk işte bu.
+
+63
+00:03:30,717 --> 00:03:32,503
+Onları yan yana koyalım.
+
+64
+00:03:32,883 --> 00:03:33,874
+Önce hız.
+
+65
+00:03:34,254 --> 00:03:37,719
+Çift dönüşümlü UPS: sıfır milisaniye.
+
+66
+00:03:38,099 --> 00:03:40,043
+Dizel: 10 saniyeye kadar.
+
+67
+00:03:40,423 --> 00:03:41,986
+Akü için açık bir galibiyet.
+
+68
+00:03:42,366 --> 00:03:43,324
+Şimdi dayanıklılık.
+
+69
+00:03:43,704 --> 00:03:46,391
+UPS dakikalarca çalışır; sınırı, parasını
+
+70
+00:03:46,391 --> 00:03:49,406
+verip sığdırabildiğiniz akü dolabı sayısıdır.
+
+71
+00:03:49,786 --> 00:03:51,895
+Dizel yakıtı olduğu sürece
+
+72
+00:03:51,895 --> 00:03:54,748
+çalışır ve yakıt kamyonla getirilebilir.
+
+73
+00:03:55,128 --> 00:03:56,705
+Dizel için açık bir galibiyet.
+
+74
+00:03:57,085 --> 00:04:00,310
+Yani iyi tasarlanmış bir kulede hiç yarışmazlar.
+
+75
+00:04:00,690 --> 00:04:01,687
+Bayrak devrederler.
+
+76
+00:04:02,067 --> 00:04:05,114
+Akü ilk saniyeler ve dakikalar boyunca kritik
+
+77
+00:04:05,114 --> 00:04:08,580
+yükleri tutar, jeneratör çalışıp devralır ve
+
+78
+00:04:08,580 --> 00:04:12,285
+akü sessizce jeneratörün gücüyle yeniden şarj olur.
+
+79
+00:04:12,665 --> 00:04:16,524
+Bunu, ilk koşucunun sadece 10 saniye dayanması gereken ama bayrağı
+
+80
+00:04:16,524 --> 00:04:20,720
+asla, asla düşürmemesi gereken bir bayrak yarışı gibi düşünün.
+
+81
+00:04:21,683 --> 00:04:23,257
+Şimdi insanları takip edelim.
+
+82
+00:04:23,637 --> 00:04:25,222
+Bir elektrik kesintisinde ilk
+
+83
+00:04:25,222 --> 00:04:26,913
+ihtiyacınız çıkış yolunu görmektir.
+
+84
+00:04:27,293 --> 00:04:30,757
+ABD Can Güvenliği Yönetmeliği NFPA 101'e göre kaçış
+
+85
+00:04:30,757 --> 00:04:36,299
+yolları boyunca acil aydınlatma en az 90 dakika sürmelidir.
+
+86
+00:04:36,679 --> 00:04:39,282
+Zeminde ölçülen ortalama bir foot-candle, yani yaklaşık
+
+87
+00:04:39,282 --> 00:04:42,732
+11 lüks ile başlamalı ve yol boyunca
+
+88
+00:04:42,732 --> 00:04:45,726
+hiçbir yerde bunun onda birinin altına düşmemelidir.
+
+89
+00:04:46,106 --> 00:04:49,024
+Doksan dakikadan sonra azalmasına izin verilir, ama
+
+90
+00:04:49,024 --> 00:04:52,126
+yalnızca başlangıç seviyesinin yaklaşık yüzde 60'ına kadar.
+
+91
+00:04:52,506 --> 00:04:54,233
+Loş, ama basamakları, kapıları ve tırabzanları
+
+92
+00:04:54,233 --> 00:04:56,767
+görmeye yeter; amaç da budur.
+
+93
+00:04:57,147 --> 00:05:00,657
+Ve bu lambalar test edilir: her ay kısa bir
+
+94
+00:05:00,657 --> 00:05:04,486
+test, her yıl tam 90 dakikalık bir test; çünkü sessizce
+
+95
+00:05:04,486 --> 00:05:08,124
+ölmüş bir akü, sağlıklı bir aküyle tamamen aynı görünür.
+
+96
+00:05:09,083 --> 00:05:12,792
+Şimdi herkesin sorduğu soru: ya asansördeyseniz?
+
+97
+00:05:13,172 --> 00:05:16,087
+Elektrik kesildiğinde asansörün freni kapanır
+
+98
+00:05:16,087 --> 00:05:17,931
+ve kabin olduğu yerde durur.
+
+99
+00:05:18,311 --> 00:05:21,295
+Düşmez; fren ve karşı ağırlık onu tutar.
+
+100
+00:05:21,675 --> 00:05:26,466
+Pek çok modern asansörde, kabini yavaşça en yakın kata
+
+101
+00:05:26,466 --> 00:05:30,424
+götürüp kapıları açan küçük bir akülü kurtarma cihazı vardır.
+
+102
+00:05:30,804 --> 00:05:33,974
+Daha büyük kulelerde jeneratör devralır, ama
+
+103
+00:05:33,974 --> 00:05:36,946
+genellikle bütün asansörleri aynı anda çalıştıramaz.
+
+104
+00:05:37,326 --> 00:05:40,024
+Motorları kalkışta çok büyük akım çeker
+
+105
+00:05:40,024 --> 00:05:42,446
+ve bütün bir grup onu aşırı yükler.
+
+106
+00:05:42,826 --> 00:05:45,618
+Bu yüzden kumanda sistemi kabinleri birer
+
+107
+00:05:45,618 --> 00:05:47,760
+birer ya da birkaçar birkaçar ana bir
+
+108
+00:05:47,760 --> 00:05:50,552
+kata getirir; orada kapılarını açıp beklerler.
+
+109
+00:05:50,932 --> 00:05:52,739
+Bir de daha tuhaf bir sorun var.
+
+110
+00:05:53,119 --> 00:05:55,629
+Aşağı inen ağır bir kabin ya da yukarı
+
+111
+00:05:55,629 --> 00:05:59,070
+çıkan hafif bir kabin, motoru bir jeneratöre dönüştürür.
+
+112
+00:05:59,450 --> 00:06:02,900
+Ama bir dizel jeneratör onu soğuramaz; bu yüzden binanın
+
+113
+00:06:02,900 --> 00:06:05,672
+bu enerjiyi ısı olarak yakan direnç gruplarına ihtiyacı vardır.
+
+114
+00:06:06,617 --> 00:06:09,756
+Bir kesintide insanların beklemediği bir
+
+115
+00:06:09,756 --> 00:06:12,291
+şey: üst katlarda musluklar kuruyabilir.
+
+116
+00:06:12,671 --> 00:06:15,495
+Şehir şebekesinin su basıncı genellikle suyu
+
+117
+00:06:15,495 --> 00:06:17,860
+ancak beş altı kat kadar yukarı itebilir.
+
+118
+00:06:18,240 --> 00:06:20,208
+Onun üzerindeki her damla pompalanır.
+
+119
+00:06:20,588 --> 00:06:24,408
+Yüksek binalar hidrofor pompaları kullanır ya da suyu
+
+120
+00:06:24,408 --> 00:06:28,099
+çatıdaki depolara basıp alttaki katları yer çekimiyle besler.
+
+121
+00:06:28,479 --> 00:06:31,050
+Elektrik kesildiğinde, yedek güce bağlı değillerse
+
+122
+00:06:31,050 --> 00:06:34,278
+hidrofor pompaları durur ve birçoğu bağlı değildir.
+
+123
+00:06:34,658 --> 00:06:37,219
+Sadece hidrofor pompası olan bir binada
+
+124
+00:06:37,219 --> 00:06:40,280
+üst katlarda basınç neredeyse hemen düşer.
+
+125
+00:06:40,660 --> 00:06:43,163
+Yangın suyu ise başka bir hikâye.
+
+126
+00:06:43,543 --> 00:06:46,585
+Yangın pompası bir can güvenliği yüküdür, bu yüzden acil
+
+127
+00:06:46,585 --> 00:06:50,573
+durum sistemine bağlıdır ve pek çok yüksek bina ayrıca sadece
+
+128
+00:06:50,573 --> 00:06:54,628
+sprinkler ve hortumlar için ayrılmış bir su rezervi tutar.
+
+129
+00:06:55,008 --> 00:06:56,464
+İçme suyu bekleyebilir.
+
+130
+00:06:56,844 --> 00:06:58,060
+Yangın suyu bekleyemez.
+
+131
+00:06:59,017 --> 00:07:01,188
+Peki dizel ne kadar çalışmaya devam edebilir?
+
+132
+00:07:01,568 --> 00:07:03,686
+Bu tek bir sayıya bağlı: yakıt.
+
+133
+00:07:04,066 --> 00:07:08,053
+Kaba bir kural: dizel jeneratör ürettiği her
+
+134
+00:07:08,053 --> 00:07:11,654
+kilovatsaat için yaklaşık çeyrek litre yakıt yakar.
+
+135
+00:07:12,034 --> 00:07:14,763
+Dolayısıyla tam yükteki 2 megavatlık bir
+
+136
+00:07:14,763 --> 00:07:17,625
+jeneratör saatte yaklaşık 500 litre içer.
+
+137
+00:07:18,005 --> 00:07:21,767
+NFPA 110 sistemleri yakıt ikmali yapmadan kaç saat çalışmaları
+
+138
+00:07:21,767 --> 00:07:26,636
+gerektiğine göre sınıflandırır: Sınıf 2 bir sistem iki saatlik,
+
+139
+00:07:26,636 --> 00:07:30,398
+Sınıf 48 bir sistem tam iki günlük yakıt taşır.
+
+140
+00:07:30,778 --> 00:07:34,226
+Yapı ve yangın yönetmelikleri üst katlarda depolanabilecek
+
+141
+00:07:34,226 --> 00:07:37,414
+yakıt miktarını da sınırlar; bu yüzden ana
+
+142
+00:07:37,414 --> 00:07:40,732
+depolar genellikle binanın alt kısmında durur ve
+
+143
+00:07:40,732 --> 00:07:43,855
+motorun yanındaki küçük günlük depo pompalarla doldurulur.
+
+144
+00:07:44,235 --> 00:07:45,549
+O pompaları aklınızda tutun.
+
+145
+00:07:45,929 --> 00:07:47,641
+Zayıf halka oldukları ortaya çıkacak.
+
+146
+00:07:48,617 --> 00:07:51,333
+Ekim 2012'de Sandy Kasırgası aşağı
+
+147
+00:07:51,333 --> 00:07:54,113
+Manhattan'a bir fırtına kabarması itti.
+
+148
+00:07:54,493 --> 00:07:59,960
+NYU Langone Tıp Merkezi şebeke elektriğini kaybetti ve sudan güvenle
+
+149
+00:07:59,960 --> 00:08:04,646
+yukarıda, üst katlarda duran yedek jeneratörleri tasarlandığı gibi çalıştı.
+
+150
+00:08:05,026 --> 00:08:07,922
+Ama o dönemki haberlere göre onlara
+
+151
+00:08:07,922 --> 00:08:10,763
+yakıt basan pompalar su basan bodrumdaydı.
+
+152
+00:08:11,143 --> 00:08:14,592
+Yakıt olmadan jeneratörler çalışmaya devam edemedi
+
+153
+00:08:14,592 --> 00:08:17,918
+ve hastane yaklaşık 300 hastayı tahliye etti.
+
+154
+00:08:18,298 --> 00:08:21,521
+Bir yedek sistem ancak en zayıf parçası kadar
+
+155
+00:08:21,521 --> 00:08:24,942
+güçlüdür ve o parça çoğu zaman motorun kendisi değildir.
+
+156
+00:08:25,322 --> 00:08:29,122
+Yakıt pompası, transfer şalteri, kumanda aküsü ya
+
+157
+00:08:29,122 --> 00:08:32,616
+da su basan tek odadan geçen kablodur.
+
+158
+00:08:32,996 --> 00:08:36,928
+Sandy'den sonra New York taşkın bölgeleri için kurallarını güncelledi ve
+
+159
+00:08:36,928 --> 00:08:41,963
+yeni binalarda kritik ekipmanın yükseltilmesini ya da korunmasını şart koştu.
+
+160
+00:08:42,343 --> 00:08:47,116
+Mühendisler artık farklı bir soru soruyor: sadece jeneratör çalışacak mı
+
+161
+00:08:47,116 --> 00:08:50,758
+değil, çalışmaya devam etmesi için başka neyin çalışmaya devam etmesi gerekiyor?
+
+162
+00:08:51,717 --> 00:08:54,284
+Karşılaştırmayı zayıf yönlerle bitirelim.
+
+163
+00:08:54,664 --> 00:08:56,825
+Akünün düşmanları zaman ve ısıdır.
+
+164
+00:08:57,205 --> 00:09:01,063
+Bir UPS'teki kurşun asit aküler yavaş yavaş kapasite kaybeder ve
+
+165
+00:09:01,063 --> 00:09:05,692
+pek çok tesiste 3 ila 5 yılda bir değiştirilir.
+
+166
+00:09:06,072 --> 00:09:07,922
+Dizelin düşmanı ihmaldir.
+
+167
+00:09:08,302 --> 00:09:11,923
+Aylarca bekleyen bir motor çalışmayabilir; bu yüzden NFPA
+
+168
+00:09:11,923 --> 00:09:15,689
+110 acil durum jeneratörlerinin her ay, yük
+
+169
+00:09:15,689 --> 00:09:20,323
+altında, en az 30 dakika çalıştırılmasını şart koşar.
+
+170
+00:09:20,704 --> 00:09:23,864
+Yüksüz çalıştırmak yetmez, çünkü az yüklü bir
+
+171
+00:09:23,864 --> 00:09:27,617
+dizel egzozda yanmamış yakıt ve karbon biriktirir;
+
+172
+00:09:27,617 --> 00:09:31,239
+mühendisler buna ıslak yığılma (wet stacking) der.
+
+173
+00:09:31,619 --> 00:09:34,155
+Aküler depoladıkları kilovatsaat başına
+
+174
+00:09:34,155 --> 00:09:36,510
+pahalıdır, ama bekletmeleri ucuzdur.
+
+175
+00:09:36,890 --> 00:09:40,091
+Jeneratörler çalışma saati başına ucuzdur, ama yakıt,
+
+176
+00:09:40,091 --> 00:09:44,267
+test, izinler, egzoz ve gürültü kontrolü ister.
+
+177
+00:09:44,647 --> 00:09:46,356
+Hiçbiri tek başına kazanamaz.
+
+178
+00:09:47,317 --> 00:09:48,828
+Kırkıncı kata geri dönelim.
+
+179
+00:09:49,208 --> 00:09:52,185
+Merdivenlerin üzerindeki akülü lambalar anında yandı.
+
+180
+00:09:52,565 --> 00:09:54,728
+UPS binanın sunucularını ve güvenlik sistemlerini
+
+181
+00:09:54,728 --> 00:09:57,613
+bir titreme bile olmadan çalıştırmaya devam etti.
+
+182
+00:09:57,993 --> 00:10:01,575
+Yangın alarm paneli kendi akülerine geçti; yönetmeliğe göre
+
+183
+00:10:01,575 --> 00:10:03,859
+bu aküler onu tam bir gün taşıyabilir.
+
+184
+00:10:04,239 --> 00:10:08,264
+On saniye içinde dizel devreye girdi, transfer şalterleri
+
+185
+00:10:08,264 --> 00:10:11,912
+tıkladı ve merdiven fanları ile asansörler geri geldi.
+
+186
+00:10:12,292 --> 00:10:14,683
+Peki hangisi kazanır, akü mü dizel mi?
+
+187
+00:10:15,063 --> 00:10:15,695
+Hiçbiri.
+
+188
+00:10:16,075 --> 00:10:20,108
+Akü hızlıdır, dizel güçlüdür ve bir gökdelenin ikisine de, her
+
+189
+00:10:20,108 --> 00:10:24,397
+biri diğerinin zayıflığını kapatacak şekilde düzenlenmiş olarak ihtiyacı vardır.
+
+190
+00:10:24,777 --> 00:10:27,763
+Bir dahaki sefere merdiven kapısının üzerinde küçük, parlayan
+
+191
+00:10:27,763 --> 00:10:31,333
+bir ışık gördüğünüzde hatırlayın: o, her gün kendi
+
+192
+00:10:31,333 --> 00:10:34,773
+10 saniyesini bekleyen bir bayrak yarışının ilk koşucusu.
+
+193
+00:10:35,153 --> 00:10:38,278
+Bir kesintide merdivene mi güvenirdiniz, asansöre mi?
+
+194
+00:10:38,658 --> 00:10:40,320
+Yorumlarda söyleyin ve bir sonraki makinenin
+
+195
+00:10:40,320 --> 00:10:42,671
+içine girmek için abone olun.
