@@ -1,0 +1,747 @@
+1
+00:00:00,150 --> 00:00:02,752
+Şehirde bir sokakta, bir sıra binanın üzerinden çelik
+
+2
+00:00:02,752 --> 00:00:05,671
+bir kiriş kaldıran bir mobil vinç düşünün.
+
+3
+00:00:06,051 --> 00:00:08,701
+Operatör artık kirişi göremiyor ve
+
+4
+00:00:08,701 --> 00:00:10,467
+kimse onu bir teraziye koymadı.
+
+5
+00:00:10,847 --> 00:00:14,289
+Yine de kabindeki küçük bir ekran şunu söylüyor: yüzde elli yedi.
+
+6
+00:00:14,669 --> 00:00:18,035
+Bu sayı, vincin sınırına ne kadar yakın olduğuna
+
+7
+00:00:18,035 --> 00:00:21,401
+dair kendi tahmini ve saniyede defalarca güncelleniyor.
+
+8
+00:00:21,781 --> 00:00:24,654
+Doksanı geçerse bir alarm çalar.
+
+9
+00:00:25,034 --> 00:00:28,957
+Yüzde yüzde ise vinç durumu kötüleştirecek her şeyi basitçe reddeder.
+
+10
+00:00:29,337 --> 00:00:31,633
+Peki bir makine, hiç teraziye ya da
+
+11
+00:00:31,633 --> 00:00:34,487
+şerit metreye dokunmadan bir şeyin ne kadar ağır
+
+12
+00:00:34,487 --> 00:00:37,032
+ve ne kadar uzakta olduğunu nasıl bilir?
+
+13
+00:00:37,412 --> 00:00:40,052
+Bugün onun yaptığı hesabın aynısını
+
+14
+00:00:40,052 --> 00:00:42,693
+adım adım, gerçek sayılarla yapacağız.
+
+15
+00:00:43,073 --> 00:00:44,690
+Makinenin içine girelim.
+
+16
+00:00:45,650 --> 00:00:47,183
+Her vinç bir tahterevallidir.
+
+17
+00:00:47,563 --> 00:00:50,441
+Bir mobil vinç destek ayakları (outrigger)
+
+18
+00:00:50,441 --> 00:00:52,707
+üzerine kurulduğunda, bu tahterevallinin menteşesi yük
+
+19
+00:00:52,707 --> 00:00:55,708
+tarafındaki iki ayak tablası arasındaki çizgidir.
+
+20
+00:00:56,088 --> 00:00:58,037
+Mühendisler buna devrilme çizgisi der.
+
+21
+00:00:58,417 --> 00:01:01,371
+Bir tarafta vincin kendi ağırlığı, yani şasisi, motoru
+
+22
+00:01:01,371 --> 00:01:05,350
+ve karşı ağırlığı onu yere bastırmaya çalışır.
+
+23
+00:01:05,730 --> 00:01:08,759
+Diğer tarafta yük onu devirmeye çalışır.
+
+24
+00:01:09,139 --> 00:01:10,996
+Her taraf bir moment oluşturur: bir
+
+25
+00:01:10,996 --> 00:01:13,534
+kuvvet çarpı menteşeye olan uzaklığı.
+
+26
+00:01:13,914 --> 00:01:15,775
+Örnek vincimizi kuralım.
+
+27
+00:01:16,155 --> 00:01:20,379
+Diyelim ki yetmiş ton ağırlığında ve ileri uzanan kendi bomunu da hesaba
+
+28
+00:01:20,379 --> 00:01:24,786
+kattıktan sonra bu ağırlık devrilme çizgisinin dört metre gerisine etki ediyor.
+
+29
+00:01:25,166 --> 00:01:27,645
+Yetmiş çarpı dört, iki yüz seksen
+
+30
+00:01:27,645 --> 00:01:30,631
+ton-metrelik bir dengeleyici moment verir.
+
+31
+00:01:31,011 --> 00:01:33,178
+Bu sayı vincin bütün bütçesidir.
+
+32
+00:01:34,150 --> 00:01:35,773
+Şimdi kancaya bir yük asalım.
+
+33
+00:01:36,153 --> 00:01:38,390
+Devirme momenti, yük çarpı
+
+34
+00:01:38,390 --> 00:01:41,073
+devrilme çizgisini geçtiği mesafedir.
+
+35
+00:01:41,453 --> 00:01:43,566
+Destek ayaklarımızın tablaları, vincin
+
+36
+00:01:43,566 --> 00:01:45,972
+dönme merkezinden üç metre dışarıda.
+
+37
+00:01:46,352 --> 00:01:48,448
+Yani yük on metre yarıçaptaysa,
+
+38
+00:01:48,448 --> 00:01:51,814
+devrilme çizgisini yedi metre geçmiştir.
+
+39
+00:01:52,194 --> 00:01:55,461
+İki yüz seksen bölü yedi, kırk eder.
+
+40
+00:01:55,841 --> 00:01:58,758
+On metrede kırk ton, vinci tam
+
+41
+00:01:58,758 --> 00:02:01,737
+olarak dengeler; tam devrilmenin eşiğinde.
+
+42
+00:02:02,117 --> 00:02:04,004
+Şimdi yirmi metreye uzanalım.
+
+43
+00:02:04,384 --> 00:02:07,823
+Kaldıraç kolu on yedi metre olur ve devrilme
+
+44
+00:02:07,823 --> 00:02:10,709
+yükü yaklaşık on altı buçuk tona düşer.
+
+45
+00:02:11,089 --> 00:02:14,719
+Yarıçapı iki katına çıkarın, kapasitenin yarısından fazlasını kaybedersiniz.
+
+46
+00:02:15,099 --> 00:02:17,775
+Bu yüzden bir vinç için en tehlikeli hareket
+
+47
+00:02:17,775 --> 00:02:20,688
+çoğu zaman yukarı kaldırmak değil, dışarı uzanmaktır.
+
+48
+00:02:21,650 --> 00:02:24,695
+Elbette kimsenin devrilme yükünü kaldırmasına izin verilmez.
+
+49
+00:02:25,075 --> 00:02:29,198
+ABD'de mobil vinçler için uzun süredir geçerli kural,
+
+50
+00:02:29,198 --> 00:02:32,602
+tam açılmış destek ayakları üzerindeki anma yükünün
+
+51
+00:02:32,602 --> 00:02:36,267
+devrilme yükünün en fazla yüzde seksen beşi olabileceğidir.
+
+52
+00:02:36,647 --> 00:02:41,133
+Destek ayağı olmadan, lastikler ya da paletler üzerinde bu oran yüzde yetmiş beştir.
+
+53
+00:02:41,513 --> 00:02:43,358
+Yani on metrede kırk tonumuz, otuz
+
+54
+00:02:43,358 --> 00:02:46,257
+dört tonluk bir anma yüküne dönüşür.
+
+55
+00:02:46,637 --> 00:02:50,298
+Yirmi metrede on altı buçuk, yaklaşık on dört olur.
+
+56
+00:02:50,678 --> 00:02:53,823
+Çok kısa yarıçapta başka bir sınır
+
+57
+00:02:53,823 --> 00:02:56,606
+devreye girer: bomun, halatların ve kancanın dayanımı.
+
+58
+00:02:56,986 --> 00:02:59,864
+Yük tablosu, her bom uzunluğu ve yarıçap
+
+59
+00:02:59,864 --> 00:03:02,609
+için iki sınırı tek bir tabloda birleştirir.
+
+60
+00:03:02,989 --> 00:03:05,389
+Asıl soru şu: vinç bu
+
+61
+00:03:05,389 --> 00:03:07,263
+tablonun neresinde olduğunu nasıl bilir?
+
+62
+00:03:08,217 --> 00:03:09,205
+Ağırlıkla başlayalım.
+
+63
+00:03:09,585 --> 00:03:12,971
+Çoğu teleskopik vinçte bom büyük bir hidrolik
+
+64
+00:03:12,971 --> 00:03:17,048
+silindirle kaldırılır ve bu silindir neredeyse her
+
+65
+00:03:17,048 --> 00:03:20,573
+şeyi taşır: bomu, kanca bloğunu ve yükü.
+
+66
+00:03:20,953 --> 00:03:25,254
+Basınç sensörleri pistonunun iki tarafındaki yağ basıncını ölçer.
+
+67
+00:03:25,634 --> 00:03:27,436
+Kuvvet, basınç çarpı alandır.
+
+68
+00:03:27,816 --> 00:03:30,996
+Diyelim ki pistonun çapı otuz santimetre.
+
+69
+00:03:31,376 --> 00:03:35,250
+Bu yaklaşık yedi yüz yedi santimetrekarelik bir alan demek.
+
+70
+00:03:35,630 --> 00:03:39,814
+İki yüz barda, yani yirmi megapaskalda, bu alan yaklaşık
+
+71
+00:03:39,814 --> 00:03:44,192
+bin dört yüz on dört kilonewtonluk bir itme verir.
+
+72
+00:03:44,572 --> 00:03:47,029
+Kol tarafındaki sensör küçük karşı basıncı
+
+73
+00:03:47,029 --> 00:03:50,715
+ölçer ve bilgisayar bu kuvveti çıkarır.
+
+74
+00:03:51,095 --> 00:03:52,522
+Ama bu henüz yük değil.
+
+75
+00:03:52,902 --> 00:03:54,949
+Bu, uzun ve ağır bir bomu
+
+76
+00:03:54,949 --> 00:03:57,236
+tutan, açılı duran bir silindirin itmesi.
+
+77
+00:03:58,183 --> 00:04:00,944
+Bu yüzden bilgisayar ikinci bir denge hesabı
+
+78
+00:04:00,944 --> 00:04:03,198
+yapar, bu kez bomun dibindeki pim etrafında.
+
+79
+00:04:03,578 --> 00:04:06,166
+Silindirin itmesi kısa bir kaldıraç koluyla etki eder;
+
+80
+00:04:06,166 --> 00:04:08,938
+diyelim ki bu pimden bir virgül altı metre.
+
+81
+00:04:09,318 --> 00:04:13,886
+Bin dört yüz on dört kilonewton çarpı bir virgül
+
+82
+00:04:13,886 --> 00:04:18,454
+altı, yaklaşık iki bin iki yüz altmış kilonewton-metre eder.
+
+83
+00:04:18,834 --> 00:04:21,232
+Bu momentin bir kısmı sadece bomu havada tutar.
+
+84
+00:04:21,612 --> 00:04:24,947
+Bomumuz sekiz ton ve altmış derecede
+
+85
+00:04:24,947 --> 00:04:28,221
+ağırlık merkezi yatayda yedi buçuk metre dışarıda.
+
+86
+00:04:28,601 --> 00:04:31,733
+Bu yaklaşık beş yüz doksan kilonewton-metre eder.
+
+87
+00:04:32,113 --> 00:04:36,450
+Geriye kalan, yaklaşık bin altı yüz yetmiş, yükü tutar.
+
+88
+00:04:36,830 --> 00:04:39,928
+Yük pimden on beş metre dışarıda asılı,
+
+89
+00:04:39,928 --> 00:04:43,025
+yani bin altı yüz yetmiş bölü on
+
+90
+00:04:43,025 --> 00:04:46,639
+beş yaklaşık yüz on bir kilonewton eder.
+
+91
+00:04:47,019 --> 00:04:49,979
+Yerçekimine bölün ve vinç bilir: kanca bloğu
+
+92
+00:04:49,979 --> 00:04:53,326
+dahil yaklaşık on bir virgül dört ton.
+
+93
+00:04:53,706 --> 00:04:57,386
+Bom ağırlığı, geometri ve silindirdeki sürtünme, vinç
+
+94
+00:04:57,386 --> 00:05:01,650
+bilinen test ağırlıklarını kaldırırken yapılan kalibrasyonda öğrenilir.
+
+95
+00:05:02,617 --> 00:05:04,940
+Hikâyenin diğer yarısı yarıçap ve vinç
+
+96
+00:05:04,940 --> 00:05:07,859
+onu iki sensörle daha ölçer.
+
+97
+00:05:08,239 --> 00:05:10,780
+Bom üzerindeki bir açı sensörü yataya göre
+
+98
+00:05:10,780 --> 00:05:14,191
+açıyı okur ve bomun içindeki bir kablo
+
+99
+00:05:14,191 --> 00:05:17,602
+makarası bölümlerin ne kadar dışarı uzatıldığını ölçer.
+
+100
+00:05:17,982 --> 00:05:22,161
+Altmış derecedeki otuz metrelik bir bomda altmışın kosinüsü
+
+101
+00:05:22,161 --> 00:05:25,611
+yarımdır, yani bom ucu on beş metre dışarıdadır.
+
+102
+00:05:25,991 --> 00:05:30,105
+Gerçek sistemler bom dibi ile dönme merkezi arasındaki küçük kaçıklığı
+
+103
+00:05:30,105 --> 00:05:34,412
+da ekler, ama sayılar sade kalsın diye biz onu yok sayacağız.
+
+104
+00:05:34,792 --> 00:05:35,973
+Ama çelik eğilir.
+
+105
+00:05:36,353 --> 00:05:40,622
+Yük altında uzun bir teleskopik bom aşağı doğru sehim yapar
+
+106
+00:05:40,622 --> 00:05:44,621
+ve bu, kancayı tek başına açının gösterdiğinden daha dışarı iter.
+
+107
+00:05:45,001 --> 00:05:48,339
+Bu yüzden daha iyi sistemler bir sehim modeli
+
+108
+00:05:48,339 --> 00:05:51,268
+içerir ya da açıyı uca yakın bir
+
+109
+00:05:51,268 --> 00:05:53,788
+yerde de ölçer; böylece kullandıkları yarıçap gerçek yarıçaptır.
+
+110
+00:05:54,750 --> 00:05:56,415
+Şimdi bilgisayar karşılaştırır.
+
+111
+00:05:56,795 --> 00:06:00,268
+Yükümüz on beş metrede on bir virgül dört ton.
+
+112
+00:06:00,648 --> 00:06:04,171
+Bu kurulumda on beş metredeki devrilme yükü iki
+
+113
+00:06:04,171 --> 00:06:08,150
+yüz seksen bölü on iki, yaklaşık yirmi üç ton;
+
+114
+00:06:08,150 --> 00:06:11,868
+yani anma yükü yaklaşık on dokuz virgül sekiz.
+
+115
+00:06:12,248 --> 00:06:17,077
+On bir virgül dört bölü on dokuz virgül sekiz, yüzde elli yedi eder.
+
+116
+00:06:17,457 --> 00:06:20,368
+Sonra operatör daha uzağa uzanmak için bomu indirir.
+
+117
+00:06:20,748 --> 00:06:25,230
+Kırk derecede yarıçap yaklaşık yirmi üç metreye çıkar ve
+
+118
+00:06:25,230 --> 00:06:29,368
+anma yükü yaklaşık on bir virgül dokuz tona düşer.
+
+119
+00:06:29,748 --> 00:06:33,710
+Ekran yüzde doksan altıya sıçrar ve bir uyarı çalar.
+
+120
+00:06:34,090 --> 00:06:36,251
+Bomu biraz daha indirin, yirmi dört
+
+121
+00:06:36,251 --> 00:06:39,584
+metre yarıçapa, ve yüzde yüzü geçer.
+
+122
+00:06:39,964 --> 00:06:42,825
+Artık sınırlayıcı momenti artıran her hareketi
+
+123
+00:06:42,825 --> 00:06:47,217
+keser: bomu indirmek, teleskobu uzatmak, yükü kaldırmak.
+
+124
+00:06:47,597 --> 00:06:50,636
+Hâlâ izin verdiği şey geri dönüş yolu: bomu
+
+125
+00:06:50,636 --> 00:06:53,797
+kaldırmak, teleskobu içeri almak ya da yükü yere indirmek.
+
+126
+00:06:54,750 --> 00:06:55,695
+Bir püf noktası var.
+
+127
+00:06:56,075 --> 00:06:59,946
+Bütün bunlar vincin kendi kurulumunu bilmesine bağlı.
+
+128
+00:07:00,326 --> 00:07:02,507
+Destek ayakları ne kadar açık?
+
+129
+00:07:02,887 --> 00:07:04,780
+Ne kadar karşı ağırlık takılı?
+
+130
+00:07:05,160 --> 00:07:08,866
+Birçok vinçte operatör bunları kaldırmadan önce bilgisayara
+
+131
+00:07:08,866 --> 00:07:12,758
+girer ve sistem uygun yük tablosunu seçer.
+
+132
+00:07:13,138 --> 00:07:17,093
+Bir taraf sadece yarıya kadar açıkken tam açık
+
+133
+00:07:17,093 --> 00:07:20,609
+destek girerseniz, bilgisayardaki devrilme çizgisi yanlış yerde olur.
+
+134
+00:07:20,989 --> 00:07:24,555
+Ekrandaki her yüzde artık kendinden emin bir şekilde yanlıştır.
+
+135
+00:07:24,935 --> 00:07:29,163
+Bu yüzden yeni vinçler destek açıklığını doğrudan ölçer;
+
+136
+00:07:29,163 --> 00:07:31,725
+bazıları her tabladaki kuvveti bile ölçer ve
+
+137
+00:07:31,725 --> 00:07:35,504
+her dönüş konumu için ayrı bir tablo hesaplar.
+
+138
+00:07:35,884 --> 00:07:38,269
+Destek ayakları da ancak
+
+139
+00:07:38,269 --> 00:07:40,348
+altlarındaki zemin kadar iyidir.
+
+140
+00:07:40,728 --> 00:07:44,083
+Onlarca tonla bastıran bir tablanın bu kuvveti yaymak
+
+141
+00:07:44,083 --> 00:07:48,294
+için altlıklara ihtiyacı vardır, çünkü bilgisayar yumuşak zemini göremez.
+
+142
+00:07:49,250 --> 00:07:51,344
+Yük momenti sistemi yükü
+
+143
+00:07:51,344 --> 00:07:53,500
+iten rüzgârı da hissedemez.
+
+144
+00:07:53,880 --> 00:07:57,684
+Standart yük tabloları bom ucunda saniyede dokuz metreye kadar
+
+145
+00:07:57,684 --> 00:08:00,649
+rüzgâr esintisi ve her ton için yaklaşık bir
+
+146
+00:08:00,649 --> 00:08:04,388
+virgül iki metrekare rüzgâr alanı olan bir yük varsayar.
+
+147
+00:08:04,768 --> 00:08:07,512
+Saniyede dokuz metrede rüzgâr basıncı
+
+148
+00:08:07,512 --> 00:08:10,011
+metrekare başına yaklaşık elli newtondur.
+
+149
+00:08:10,391 --> 00:08:14,084
+On bir tonluk kirişimize yaklaşık on dört metrekarelik bir varsayılan
+
+150
+00:08:14,084 --> 00:08:17,909
+alan düşer; bu da kabaca yedi yüz newton eder.
+
+151
+00:08:18,289 --> 00:08:20,645
+Şimdi kirişi aynı ağırlıkta, altmış metrekare
+
+152
+00:08:20,645 --> 00:08:23,807
+alanlı bir duvar paneliyle değiştirin.
+
+153
+00:08:24,187 --> 00:08:27,003
+Aynı rüzgâr, dört kattan fazla kuvvet.
+
+154
+00:08:27,383 --> 00:08:30,563
+Üstelik rüzgâr basıncı hızın karesiyle artar; rüzgâr hızını
+
+155
+00:08:30,563 --> 00:08:33,984
+iki katına çıkarın, kuvvet yine dört katına çıkar.
+
+156
+00:08:34,364 --> 00:08:38,208
+Bu yüzden vinçlerin ucunda bir rüzgârölçer bulunur ve geniş alanlı
+
+157
+00:08:38,208 --> 00:08:42,846
+yükler için kaldırmadan önce hesaplanan daha düşük bir rüzgâr sınırı gerekir.
+
+158
+00:08:43,817 --> 00:08:46,912
+Bilgisayarın yakalayamayabileceği bir şey daha: terazi.
+
+159
+00:08:47,292 --> 00:08:49,769
+Yük tabloları vincin terazisinde kurulduğunu varsayar; genellikle
+
+160
+00:08:49,769 --> 00:08:53,198
+bir dereceden daha az bir sapmayla, su terazisi
+
+161
+00:08:53,198 --> 00:08:56,437
+ya da elektronik eğim ölçerle kontrol edilir.
+
+162
+00:08:56,817 --> 00:09:00,333
+Vincin yüke doğru sadece bir derece yattığını düşünün.
+
+163
+00:09:00,713 --> 00:09:04,491
+Yük hâlâ dümdüz aşağı sarkar ama bom ucu yer değiştirmiştir.
+
+164
+00:09:04,871 --> 00:09:08,601
+İlk konumumuzda uç yaklaşık yirmi altı metre yukarıda ve
+
+165
+00:09:08,601 --> 00:09:12,846
+bir derece onu yaklaşık kırk beş santimetre dışarı kaydırır.
+
+166
+00:09:13,226 --> 00:09:16,247
+Zaten sınırına yakın bir vinçte, bu
+
+167
+00:09:16,247 --> 00:09:19,087
+fazladan yarım metrelik kaldıraç kolu farkı yaratabilir.
+
+168
+00:09:19,467 --> 00:09:21,365
+Daha kötüsü, yatık bir vinçte yük
+
+169
+00:09:21,365 --> 00:09:23,798
+bomu hafifçe yana doğru çeker.
+
+170
+00:09:24,178 --> 00:09:28,671
+Teleskopik bir bom yükleri kendi düşey düzleminde taşımak için tasarlanır
+
+171
+00:09:28,671 --> 00:09:32,541
+ve yandan yükleme onu hasara uğratmanın klasik bir yoludur.
+
+172
+00:09:33,517 --> 00:09:36,197
+Peki bir vinç devrilmek üzere olduğunu nasıl bilir?
+
+173
+00:09:36,577 --> 00:09:39,830
+Yükü yağ basıncıyla tartar, erişimini açı
+
+174
+00:09:39,830 --> 00:09:43,263
+ve uzunlukla ölçer, sonucu tabloyla
+
+175
+00:09:43,263 --> 00:09:46,335
+karşılaştırır ve cevabı bir yüzdeye çevirir.
+
+176
+00:09:46,715 --> 00:09:51,834
+ABD şantiyelerinde, Mart 2003'ten sonra üretilmiş ve kapasitesi altı bin
+
+177
+00:09:51,834 --> 00:09:55,971
+libreyi aşan vinçlerin çoğunda bir yük tartma cihazı, bir yük
+
+178
+00:09:55,971 --> 00:10:01,089
+momenti göstergesi ya da bir yük momenti sınırlayıcısı bulunmak zorundadır.
+
+179
+00:10:01,469 --> 00:10:04,030
+Ama bilgisayar sadece ölçebildiğini bilir.
+
+180
+00:10:04,410 --> 00:10:08,165
+Kurulum, zemin, rüzgâr ve terazi hâlâ
+
+181
+00:10:08,165 --> 00:10:11,467
+insanların işi; kanca daha hiç kıpırdamadan yapılır.
+
+182
+00:10:11,847 --> 00:10:17,079
+Yüzde on beşlik pay, kimsenin tam olarak hesaplayamadığı her şey için orada.
+
+183
+00:10:17,459 --> 00:10:20,815
+Bu hikâyenin kule vinç tarafını merak ediyorsanız,
+
+184
+00:10:20,815 --> 00:10:24,471
+kule vinçlerin neden devrilmediğini anlatan videomuz kanalda.
+
+185
+00:10:24,851 --> 00:10:27,500
+Yüzde on beşlik bir payla neyi kaldırırdınız?
+
+186
+00:10:27,880 --> 00:10:30,020
+Yorumlarda yazın ve makinenin içinde olan
+
+187
+00:10:30,020 --> 00:10:32,160
+daha fazlası için abone olun.
