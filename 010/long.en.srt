@@ -1,0 +1,711 @@
+1
+00:00:00,150 --> 00:00:02,659
+It usually happens at night, or in a storm.
+
+2
+00:00:03,039 --> 00:00:06,929
+There is a flash of blue-green light, a deep bang that rattles
+
+3
+00:00:06,929 --> 00:00:10,510
+the windows, and then every light on the street goes out.
+
+4
+00:00:10,890 --> 00:00:13,395
+Somebody says it: a transformer blew.
+
+5
+00:00:13,775 --> 00:00:15,419
+But what does that actually mean?
+
+6
+00:00:15,799 --> 00:00:19,346
+A transformer has no fuel tank and no moving parts.
+
+7
+00:00:19,726 --> 00:00:23,555
+It is a steel can full of copper, iron, paper and oil,
+
+8
+00:00:23,555 --> 00:00:27,035
+and it can sit quietly on a pole for forty years.
+
+9
+00:00:27,415 --> 00:00:30,521
+So how does a box with nothing moving inside turn
+
+10
+00:00:30,521 --> 00:00:33,192
+into a fireball in a fraction of a second?
+
+11
+00:00:33,572 --> 00:00:36,046
+And here is a twist: many of the bangs
+
+12
+00:00:36,046 --> 00:00:39,344
+people hear are not the transformer failing at all.
+
+13
+00:00:39,724 --> 00:00:41,637
+Let's open the can and find out.
+
+14
+00:00:42,583 --> 00:00:46,432
+Power travels across the country at very high voltage,
+
+15
+00:00:46,432 --> 00:00:50,350
+because high voltage means low current, and low current
+
+16
+00:00:50,350 --> 00:00:53,499
+means less energy lost as heat in the wires.
+
+17
+00:00:53,879 --> 00:00:57,606
+But you can't plug a toaster into seven thousand two hundred volts.
+
+18
+00:00:57,986 --> 00:01:02,688
+So on your street, a distribution transformer steps that voltage down to
+
+19
+00:01:02,688 --> 00:01:07,067
+the two hundred forty and one hundred twenty volts your house uses.
+
+20
+00:01:07,447 --> 00:01:09,233
+Inside, there are two coils of
+
+21
+00:01:09,233 --> 00:01:11,422
+wire wound around the same iron core.
+
+22
+00:01:11,802 --> 00:01:16,723
+Alternating current in the first coil creates a changing magnetic field in
+
+23
+00:01:16,723 --> 00:01:20,856
+the iron, and that field induces a voltage in the second coil.
+
+24
+00:01:21,236 --> 00:01:25,708
+A typical pole transformer like this might serve five to ten homes.
+
+25
+00:01:26,088 --> 00:01:31,667
+According to the National Renewable Energy Laboratory, there are somewhere between sixty
+
+26
+00:01:31,667 --> 00:01:36,932
+and eighty million distribution transformers in service in the United States alone.
+
+27
+00:01:37,883 --> 00:01:41,510
+In the middle is the core, a stack of thin steel sheets,
+
+28
+00:01:41,510 --> 00:01:45,392
+each one coated so that it is insulated from its neighbours.
+
+29
+00:01:45,772 --> 00:01:47,390
+Around it sit the windings.
+
+30
+00:01:47,770 --> 00:01:51,709
+The high-voltage winding has many turns of thin wire, the
+
+31
+00:01:51,709 --> 00:01:56,191
+low-voltage winding has a few turns of thick copper or aluminium.
+
+32
+00:01:56,571 --> 00:01:59,872
+Between every layer is paper, a special kraft paper
+
+33
+00:01:59,872 --> 00:02:03,554
+that keeps thousands of volts from jumping between turns.
+
+34
+00:02:03,934 --> 00:02:08,197
+And everything is soaked in oil, usually a refined mineral oil.
+
+35
+00:02:08,577 --> 00:02:10,129
+The oil has two jobs.
+
+36
+00:02:10,509 --> 00:02:13,044
+It is an insulator, far better than air,
+
+37
+00:02:13,044 --> 00:02:15,827
+filling every gap where a spark might start.
+
+38
+00:02:16,207 --> 00:02:18,875
+And it is a coolant: oil warmed by the
+
+39
+00:02:18,875 --> 00:02:22,159
+windings rises, flows out to the tank walls and
+
+40
+00:02:22,159 --> 00:02:25,443
+fins, gives up its heat, sinks, and comes back.
+
+41
+00:02:25,823 --> 00:02:29,590
+Remember those three ingredients, paper, oil and heat,
+
+42
+00:02:29,590 --> 00:02:33,014
+because every explosion story involves all three.
+
+43
+00:02:33,983 --> 00:02:39,079
+A transformer is very efficient, often around ninety-eight or ninety-nine percent.
+
+44
+00:02:39,459 --> 00:02:42,320
+But the missing one or two percent turns into heat.
+
+45
+00:02:42,700 --> 00:02:45,825
+Most of it comes from current flowing through the copper,
+
+46
+00:02:45,825 --> 00:02:48,627
+and that part grows with the square of the current.
+
+47
+00:02:49,007 --> 00:02:52,583
+Double the load, and the copper heat goes up four times.
+
+48
+00:02:52,963 --> 00:02:54,998
+The hottest point inside, deep in
+
+49
+00:02:54,998 --> 00:02:57,213
+the winding, is called the hot spot.
+
+50
+00:02:57,593 --> 00:03:03,664
+The industry loading guide, IEEE C fifty-seven point ninety-one, uses one hundred
+
+51
+00:03:03,664 --> 00:03:08,476
+ten degrees Celsius as the reference hot spot for a normal life.
+
+52
+00:03:08,856 --> 00:03:12,861
+Above that, aging speeds up quickly: roughly every six to seven
+
+53
+00:03:12,861 --> 00:03:16,928
+degrees more doubles the rate at which the insulation wears out.
+
+54
+00:03:17,308 --> 00:03:19,511
+That's why a heat wave is dangerous.
+
+55
+00:03:19,891 --> 00:03:23,859
+Every air conditioner on the street is running, the load is high,
+
+56
+00:03:23,859 --> 00:03:27,105
+and the air that should cool the tank is already hot.
+
+57
+00:03:28,050 --> 00:03:31,647
+What wears out is mostly the paper, and kraft paper
+
+58
+00:03:31,647 --> 00:03:35,383
+is made of cellulose, long chains of sugar molecules.
+
+59
+00:03:35,763 --> 00:03:39,025
+New paper has chains roughly a thousand units long.
+
+60
+00:03:39,405 --> 00:03:43,318
+Heat, oxygen and water cut those chains, little by little.
+
+61
+00:03:43,698 --> 00:03:46,212
+And as the paper breaks down it releases
+
+62
+00:03:46,212 --> 00:03:49,461
+more water, which speeds up the damage even further.
+
+63
+00:03:49,841 --> 00:03:53,122
+When the chains are down to around two hundred units,
+
+64
+00:03:53,122 --> 00:03:56,950
+engineers generally consider the paper at the end of its life.
+
+65
+00:03:57,330 --> 00:04:00,926
+It still looks like paper, but it has become brown and brittle.
+
+66
+00:04:01,306 --> 00:04:05,230
+Here's the catch: weak paper doesn't fail on a quiet afternoon.
+
+67
+00:04:05,610 --> 00:04:07,524
+It fails when something stresses it.
+
+68
+00:04:07,904 --> 00:04:11,418
+A lightning surge, a short circuit down the street, or
+
+69
+00:04:11,418 --> 00:04:15,380
+the strong magnetic forces of a fault can shake the windings.
+
+70
+00:04:15,760 --> 00:04:18,617
+Brittle paper cracks, two turns touch, and now
+
+71
+00:04:18,617 --> 00:04:20,987
+we have the beginning of an explosion.
+
+72
+00:04:21,950 --> 00:04:26,020
+When insulation fails inside the tank, current finds a shortcut
+
+73
+00:04:26,020 --> 00:04:28,945
+and jumps through the oil as an electric arc.
+
+74
+00:04:29,325 --> 00:04:33,394
+An arc is a channel of plasma, many thousands of degrees hot.
+
+75
+00:04:33,774 --> 00:04:35,736
+Oil touching it doesn't just boil.
+
+76
+00:04:36,116 --> 00:04:38,532
+The heat tears the oil molecules apart.
+
+77
+00:04:38,912 --> 00:04:41,298
+They break down into gases, mostly
+
+78
+00:04:41,298 --> 00:04:44,979
+hydrogen, along with acetylene, methane and ethylene.
+
+79
+00:04:45,359 --> 00:04:48,105
+A liquid that took up a few drops of space
+
+80
+00:04:48,105 --> 00:04:51,298
+becomes a bubble of gas hundreds of times larger.
+
+81
+00:04:51,678 --> 00:04:54,970
+And the arc keeps going, because the power system behind
+
+82
+00:04:54,970 --> 00:04:57,626
+it can push thousands of amps into the fault.
+
+83
+00:04:58,006 --> 00:05:00,401
+More energy means more gas, and more
+
+84
+00:05:00,401 --> 00:05:03,185
+gas means a bigger, faster growing bubble.
+
+85
+00:05:04,150 --> 00:05:05,722
+Now here is the key point.
+
+86
+00:05:06,102 --> 00:05:08,054
+Oil is almost incompressible.
+
+87
+00:05:08,434 --> 00:05:11,546
+If you put a fast-growing bubble inside a sealed can
+
+88
+00:05:11,546 --> 00:05:14,893
+full of liquid, the liquid can't squeeze out of the way.
+
+89
+00:05:15,273 --> 00:05:19,713
+Instead, a pressure wave races outward through the oil at roughly the
+
+90
+00:05:19,713 --> 00:05:23,328
+speed of sound in oil, well over a kilometre per second.
+
+91
+00:05:23,708 --> 00:05:26,642
+It hits the tank walls within a few thousandths
+
+92
+00:05:26,642 --> 00:05:29,576
+of a second, bounces back, and hits them again.
+
+93
+00:05:29,956 --> 00:05:33,012
+The weakest points give way first: welded seams,
+
+94
+00:05:33,012 --> 00:05:36,005
+the cover, the bushings where the cables enter.
+
+95
+00:05:36,385 --> 00:05:40,185
+When the tank opens, hot oil sprays out as a fine mist.
+
+96
+00:05:40,565 --> 00:05:43,710
+The arc, or the hot metal, ignites it, and the
+
+97
+00:05:43,710 --> 00:05:46,722
+oil mist mixed with air burns as a fireball.
+
+98
+00:05:47,102 --> 00:05:51,281
+That's the explosion: not fuel detonating, but a sealed can
+
+99
+00:05:51,281 --> 00:05:55,460
+of liquid being split open by gas, followed by burning oil.
+
+100
+00:05:56,417 --> 00:05:57,874
+Most of the bangs you hear
+
+101
+00:05:57,874 --> 00:05:59,979
+on your street are not tanks bursting.
+
+102
+00:06:00,359 --> 00:06:03,786
+Between the line and the transformer there is usually
+
+103
+00:06:03,786 --> 00:06:06,516
+a fuse cutout, a tube holding a fuse link.
+
+104
+00:06:06,896 --> 00:06:09,363
+When a fault pulls too much current, the
+
+105
+00:06:09,363 --> 00:06:12,071
+link melts and an arc forms inside the tube.
+
+106
+00:06:12,451 --> 00:06:15,950
+The tube lining releases gas that blasts the arc out of
+
+107
+00:06:15,950 --> 00:06:19,386
+the bottom with a loud crack, and the fuse drops open.
+
+108
+00:06:19,766 --> 00:06:21,825
+That bang is the protection working.
+
+109
+00:06:22,205 --> 00:06:24,963
+And a very common reason for it is an animal.
+
+110
+00:06:25,343 --> 00:06:28,999
+Squirrels and birds climb onto the equipment and touch a
+
+111
+00:06:28,999 --> 00:06:32,078
+live part and a grounded part at the same time.
+
+112
+00:06:32,458 --> 00:06:35,050
+Several utilities name squirrels as one
+
+113
+00:06:35,050 --> 00:06:37,641
+of their most common causes of outages.
+
+114
+00:06:38,021 --> 00:06:42,028
+The flash you see, often blue or green, is the arc lighting
+
+115
+00:06:42,028 --> 00:06:46,169
+up the air, and the colour comes partly from vaporised metal.
+
+116
+00:06:47,150 --> 00:06:48,956
+Then there are the outside attacks.
+
+117
+00:06:49,336 --> 00:06:53,093
+Lightning striking near a line can send a voltage surge
+
+118
+00:06:53,093 --> 00:06:57,185
+many times higher than normal racing toward the transformer.
+
+119
+00:06:57,565 --> 00:06:59,140
+To stop it, there's a surge
+
+120
+00:06:59,140 --> 00:07:01,840
+arrester mounted right next to the transformer.
+
+121
+00:07:02,220 --> 00:07:04,678
+At normal voltage it's an insulator.
+
+122
+00:07:05,059 --> 00:07:08,634
+When a surge arrives, it suddenly conducts and dumps the
+
+123
+00:07:08,634 --> 00:07:11,959
+surge into the ground, then goes back to insulating.
+
+124
+00:07:12,340 --> 00:07:14,503
+If the arrester is old or damaged,
+
+125
+00:07:14,503 --> 00:07:17,223
+the surge goes through the winding instead.
+
+126
+00:07:17,602 --> 00:07:19,226
+Floods are another enemy.
+
+127
+00:07:19,606 --> 00:07:24,649
+Ground-level pad-mounted transformers can end up under water, and salt water
+
+128
+00:07:24,649 --> 00:07:29,626
+from a storm surge conducts electricity and corrodes everything it touches.
+
+129
+00:07:30,005 --> 00:07:33,388
+And then there's plain overload: new heat pumps and
+
+130
+00:07:33,388 --> 00:07:36,640
+electric car chargers can push an old transformer
+
+131
+00:07:36,640 --> 00:07:39,697
+past what it was sized for, night after night.
+
+132
+00:07:40,650 --> 00:07:43,117
+So engineers stack up layers of protection.
+
+133
+00:07:43,497 --> 00:07:46,302
+On the pole, the fuse is the main layer: it
+
+134
+00:07:46,302 --> 00:07:50,191
+disconnects a faulted transformer before the fault can grow.
+
+135
+00:07:50,571 --> 00:07:55,215
+Many tanks also carry a pressure relief valve, a spring-loaded vent that
+
+136
+00:07:55,215 --> 00:07:58,713
+opens to let out gas and oil when the pressure climbs.
+
+137
+00:07:59,093 --> 00:08:01,874
+Large substation transformers get much more.
+
+138
+00:08:02,254 --> 00:08:06,558
+Differential relays compare the current going in with the current coming out.
+
+139
+00:08:06,938 --> 00:08:10,761
+If they don't match, something inside is leaking current, and
+
+140
+00:08:10,761 --> 00:08:13,906
+a breaker trips, often within a tenth of a second.
+
+141
+00:08:14,286 --> 00:08:16,972
+A sudden pressure relay watches for a fast
+
+142
+00:08:16,972 --> 00:08:19,658
+rise in pressure, the signature of an arc.
+
+143
+00:08:20,038 --> 00:08:24,564
+And on transformers with an oil conservator, a Buchholz relay sits
+
+144
+00:08:24,564 --> 00:08:28,414
+in the pipe and catches gas bubbles rising from a fault.
+
+145
+00:08:28,794 --> 00:08:32,858
+Some designs go further, with tanks built to flex and absorb
+
+146
+00:08:32,858 --> 00:08:37,388
+the pressure, or systems that open a fast vent within milliseconds.
+
+147
+00:08:38,350 --> 00:08:42,128
+The best explosion, of course, is the one that never happens.
+
+148
+00:08:42,508 --> 00:08:44,752
+Remember those gases the arc produced?
+
+149
+00:08:45,132 --> 00:08:49,703
+Much smaller faults make them too, slowly, long before anything dramatic.
+
+150
+00:08:50,083 --> 00:08:55,387
+So for important transformers, technicians take a small oil sample, like a
+
+151
+00:08:55,387 --> 00:08:59,700
+blood test, and send it to a lab for dissolved gas analysis.
+
+152
+00:09:00,080 --> 00:09:02,003
+The mix of gases tells a story.
+
+153
+00:09:02,383 --> 00:09:06,485
+Hydrogen alone can point to small electrical discharges.
+
+154
+00:09:06,865 --> 00:09:09,284
+Methane and ethylene point to overheating.
+
+155
+00:09:09,664 --> 00:09:14,403
+Carbon monoxide and carbon dioxide mean the paper itself is cooking.
+
+156
+00:09:14,783 --> 00:09:18,025
+And acetylene is the alarm bell, because it takes the
+
+157
+00:09:18,025 --> 00:09:20,607
+extreme heat of an arc to make much of it.
+
+158
+00:09:20,987 --> 00:09:23,916
+There is also a newer kind of fluid: natural
+
+159
+00:09:23,916 --> 00:09:26,910
+ester oils made from plant seeds, which catch
+
+160
+00:09:26,910 --> 00:09:30,295
+fire at a much higher temperature than mineral oil.
+
+161
+00:09:31,250 --> 00:09:35,020
+So why do we seem to hear about transformer failures more often?
+
+162
+00:09:35,400 --> 00:09:37,058
+Part of the answer is age.
+
+163
+00:09:37,438 --> 00:09:40,828
+Many of these units were installed decades ago, and a
+
+164
+00:09:40,828 --> 00:09:44,281
+large share are reaching the end of their design life.
+
+165
+00:09:44,661 --> 00:09:46,978
+At the same time, demand is rising.
+
+166
+00:09:47,358 --> 00:09:51,008
+NREL estimated that by twenty fifty, the United States
+
+167
+00:09:51,008 --> 00:09:54,725
+may need roughly one hundred sixty to two hundred sixty
+
+168
+00:09:54,725 --> 00:09:59,636
+percent more distribution transformer capacity than in twenty twenty-one.
+
+169
+00:10:00,016 --> 00:10:02,509
+And in recent years, waiting times for new
+
+170
+00:10:02,509 --> 00:10:05,409
+transformers have stretched from months to years.
+
+171
+00:10:05,789 --> 00:10:09,622
+So here's the whole story in one line: heat ages the
+
+172
+00:10:09,622 --> 00:10:13,383
+paper, a surge or fault cracks it, an arc turns oil
+
+173
+00:10:13,383 --> 00:10:17,361
+into gas, and a sealed can of liquid can't contain it.
+
+174
+00:10:17,741 --> 00:10:21,688
+And one safety note: if you ever see a transformer sparking
+
+175
+00:10:21,688 --> 00:10:25,241
+or a line down, stay well back and call your utility.
+
+176
+00:10:25,621 --> 00:10:28,733
+Now I'm curious: have you ever heard one go off near
+
+177
+00:10:28,733 --> 00:10:31,904
+your home, and did the lights come back on their own?
+
+178
+00:10:32,284 --> 00:10:33,532
+Tell me in the comments.

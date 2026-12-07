@@ -1,0 +1,711 @@
+1
+00:00:00,150 --> 00:00:02,659
+Genellikle gece ya da fırtınada olur.
+
+2
+00:00:03,039 --> 00:00:06,929
+Mavi-yeşil bir ışık çakar, camları titreten derin bir
+
+3
+00:00:06,929 --> 00:00:10,510
+patlama sesi gelir ve sonra sokaktaki bütün ışıklar söner.
+
+4
+00:00:10,890 --> 00:00:13,395
+Biri hemen söyler: trafo patladı.
+
+5
+00:00:13,775 --> 00:00:15,419
+Ama bu gerçekte ne anlama geliyor?
+
+6
+00:00:15,799 --> 00:00:19,346
+Bir trafonun yakıt deposu da, hareketli parçası da yoktur.
+
+7
+00:00:19,726 --> 00:00:23,555
+Bakır, demir, kâğıt ve yağla dolu çelik bir
+
+8
+00:00:23,555 --> 00:00:27,035
+kutudur ve bir direğin üzerinde kırk yıl sessizce durabilir.
+
+9
+00:00:27,415 --> 00:00:30,521
+Peki içinde hiçbir şey hareket etmeyen bir kutu,
+
+10
+00:00:30,521 --> 00:00:33,192
+saniyenin çok küçük bir kesrinde nasıl ateş topuna dönüşür?
+
+11
+00:00:33,572 --> 00:00:36,046
+Bir de şu sürpriz var: insanların
+
+12
+00:00:36,046 --> 00:00:39,344
+duyduğu patlamaların çoğu aslında trafonun arızalanması değildir.
+
+13
+00:00:39,724 --> 00:00:41,637
+Haydi kutuyu açalım ve öğrenelim.
+
+14
+00:00:42,583 --> 00:00:46,432
+Elektrik ülke boyunca çok yüksek gerilimle taşınır, çünkü
+
+15
+00:00:46,432 --> 00:00:50,350
+yüksek gerilim düşük akım demektir ve düşük akım
+
+16
+00:00:50,350 --> 00:00:53,499
+tellerde ısı olarak daha az enerji kaybı demektir.
+
+17
+00:00:53,879 --> 00:00:57,606
+Ama bir ekmek kızartma makinesini yedi bin iki yüz volta takamazsınız.
+
+18
+00:00:57,986 --> 00:01:02,688
+Bu yüzden sokağınızda bir dağıtım trafosu bu gerilimi evinizin
+
+19
+00:01:02,688 --> 00:01:07,067
+kullandığı iki yüz kırk ve yüz yirmi volta düşürür.
+
+20
+00:01:07,447 --> 00:01:09,233
+İçinde aynı demir çekirdeğin
+
+21
+00:01:09,233 --> 00:01:11,422
+etrafına sarılmış iki bobin vardır.
+
+22
+00:01:11,802 --> 00:01:16,723
+Birinci bobindeki alternatif akım demirde değişen bir manyetik alan
+
+23
+00:01:16,723 --> 00:01:20,856
+oluşturur ve bu alan ikinci bobinde bir gerilim indükler.
+
+24
+00:01:21,236 --> 00:01:25,708
+Bunun gibi tipik bir direk trafosu beş ila on evi besleyebilir.
+
+25
+00:01:26,088 --> 00:01:31,667
+Ulusal Yenilenebilir Enerji Laboratuvarı'na göre yalnızca Amerika Birleşik
+
+26
+00:01:31,667 --> 00:01:36,932
+Devletleri'nde altmış ila seksen milyon dağıtım trafosu çalışıyor.
+
+27
+00:01:37,883 --> 00:01:41,510
+Ortada çekirdek var: her biri komşusundan yalıtılması için
+
+28
+00:01:41,510 --> 00:01:45,392
+kaplanmış ince çelik saclardan oluşan bir yığın.
+
+29
+00:01:45,772 --> 00:01:47,390
+Etrafında sargılar bulunur.
+
+30
+00:01:47,770 --> 00:01:51,709
+Yüksek gerilim sargısında çok sayıda ince tel sarımı, alçak gerilim
+
+31
+00:01:51,709 --> 00:01:56,191
+sargısında ise birkaç kalın bakır ya da alüminyum sarım vardır.
+
+32
+00:01:56,571 --> 00:01:59,872
+Her katmanın arasında kâğıt vardır: binlerce voltun sarımlar
+
+33
+00:01:59,872 --> 00:02:03,554
+arasında atlamasını önleyen özel bir kraft kâğıdı.
+
+34
+00:02:03,934 --> 00:02:08,197
+Ve her şey yağa batırılmıştır; genellikle rafine bir mineral yağa.
+
+35
+00:02:08,577 --> 00:02:10,129
+Yağın iki görevi vardır.
+
+36
+00:02:10,509 --> 00:02:13,044
+Bir yalıtkandır, havadan çok daha iyidir
+
+37
+00:02:13,044 --> 00:02:15,827
+ve bir kıvılcımın başlayabileceği her boşluğu doldurur.
+
+38
+00:02:16,207 --> 00:02:18,875
+Ve bir soğutucudur: sargılarla ısınan yağ
+
+39
+00:02:18,875 --> 00:02:22,159
+yükselir, tank duvarlarına ve kanatçıklara akar,
+
+40
+00:02:22,159 --> 00:02:25,443
+ısısını bırakır, çöker ve geri döner.
+
+41
+00:02:25,823 --> 00:02:29,590
+Bu üç bileşeni, kâğıdı, yağı ve ısıyı aklınızda
+
+42
+00:02:29,590 --> 00:02:33,014
+tutun; çünkü her patlama hikâyesinde üçü de vardır.
+
+43
+00:02:33,983 --> 00:02:39,079
+Bir trafo çok verimlidir, çoğu zaman yüzde doksan sekiz ya da doksan dokuz civarında.
+
+44
+00:02:39,459 --> 00:02:42,320
+Ama eksik kalan yüzde bir ya da iki ısıya dönüşür.
+
+45
+00:02:42,700 --> 00:02:45,825
+Bunun çoğu bakırdan akan akımdan gelir
+
+46
+00:02:45,825 --> 00:02:48,627
+ve bu kısım akımın karesiyle artar.
+
+47
+00:02:49,007 --> 00:02:52,583
+Yükü iki katına çıkarın, bakırdaki ısı dört katına çıkar.
+
+48
+00:02:52,963 --> 00:02:54,998
+İçerideki en sıcak noktaya, sargının
+
+49
+00:02:54,998 --> 00:02:57,213
+derinliklerindeki noktaya, sıcak nokta denir.
+
+50
+00:02:57,593 --> 00:03:03,664
+Sektörün yüklenme kılavuzu IEEE C57.91, normal bir ömür için
+
+51
+00:03:03,664 --> 00:03:08,476
+referans sıcak nokta olarak yüz on santigrat dereceyi kullanır.
+
+52
+00:03:08,856 --> 00:03:12,861
+Bunun üzerinde yaşlanma hızla artar: kabaca her altı ila
+
+53
+00:03:12,861 --> 00:03:16,928
+yedi derecelik artış yalıtımın yıpranma hızını iki katına çıkarır.
+
+54
+00:03:17,308 --> 00:03:19,511
+Sıcak hava dalgasının tehlikeli olmasının nedeni budur.
+
+55
+00:03:19,891 --> 00:03:23,859
+Sokaktaki her klima çalışıyordur, yük yüksektir
+
+56
+00:03:23,859 --> 00:03:27,105
+ve tankı soğutması gereken hava zaten sıcaktır.
+
+57
+00:03:28,050 --> 00:03:31,647
+Yıpranan çoğunlukla kâğıttır ve kraft kâğıdı
+
+58
+00:03:31,647 --> 00:03:35,383
+selülozdan yapılır; şeker moleküllerinden oluşan uzun zincirlerden.
+
+59
+00:03:35,763 --> 00:03:39,025
+Yeni kâğıtta zincirler yaklaşık bin birim uzunluğundadır.
+
+60
+00:03:39,405 --> 00:03:43,318
+Isı, oksijen ve su bu zincirleri azar azar keser.
+
+61
+00:03:43,698 --> 00:03:46,212
+Kâğıt bozuldukça daha fazla su açığa çıkarır
+
+62
+00:03:46,212 --> 00:03:49,461
+ve bu da hasarı daha da hızlandırır.
+
+63
+00:03:49,841 --> 00:03:53,122
+Zincirler iki yüz birim civarına indiğinde mühendisler
+
+64
+00:03:53,122 --> 00:03:56,950
+genellikle kâğıdın ömrünün sonuna geldiğini kabul eder.
+
+65
+00:03:57,330 --> 00:04:00,926
+Hâlâ kâğıt gibi görünür ama kahverengileşmiş ve kırılgan hale gelmiştir.
+
+66
+00:04:01,306 --> 00:04:05,230
+İşin püf noktası şu: zayıf kâğıt sakin bir öğleden sonra arızalanmaz.
+
+67
+00:04:05,610 --> 00:04:07,524
+Onu bir şey zorladığında arızalanır.
+
+68
+00:04:07,904 --> 00:04:11,418
+Bir yıldırım darbesi, sokağın ilerisinde bir kısa devre
+
+69
+00:04:11,418 --> 00:04:15,380
+ya da bir arızanın güçlü manyetik kuvvetleri sargıları sarsabilir.
+
+70
+00:04:15,760 --> 00:04:18,617
+Kırılgan kâğıt çatlar, iki sarım birbirine
+
+71
+00:04:18,617 --> 00:04:20,987
+değer ve artık bir patlamanın başlangıcı elimizdedir.
+
+72
+00:04:21,950 --> 00:04:26,020
+Tankın içinde yalıtım bozulduğunda akım bir kestirme bulur
+
+73
+00:04:26,020 --> 00:04:28,945
+ve yağın içinden bir elektrik arkı olarak atlar.
+
+74
+00:04:29,325 --> 00:04:33,394
+Ark, binlerce derece sıcaklıkta bir plazma kanalıdır.
+
+75
+00:04:33,774 --> 00:04:35,736
+Ona değen yağ sadece kaynamaz.
+
+76
+00:04:36,116 --> 00:04:38,532
+Isı yağ moleküllerini parçalar.
+
+77
+00:04:38,912 --> 00:04:41,298
+Bunlar gazlara ayrışır: çoğunlukla hidrojen,
+
+78
+00:04:41,298 --> 00:04:44,979
+yanında asetilen, metan ve etilen.
+
+79
+00:04:45,359 --> 00:04:48,105
+Birkaç damla yer kaplayan bir sıvı,
+
+80
+00:04:48,105 --> 00:04:51,298
+yüzlerce kat büyük bir gaz kabarcığına dönüşür.
+
+81
+00:04:51,678 --> 00:04:54,970
+Ve ark devam eder, çünkü arkasındaki
+
+82
+00:04:54,970 --> 00:04:57,626
+güç sistemi arızaya binlerce amper basabilir.
+
+83
+00:04:58,006 --> 00:05:00,401
+Daha fazla enerji daha fazla gaz, daha fazla gaz da
+
+84
+00:05:00,401 --> 00:05:03,185
+daha büyük ve daha hızlı büyüyen bir kabarcık demektir.
+
+85
+00:05:04,150 --> 00:05:05,722
+Şimdi asıl noktaya geliyoruz.
+
+86
+00:05:06,102 --> 00:05:08,054
+Yağ neredeyse sıkıştırılamaz.
+
+87
+00:05:08,434 --> 00:05:11,546
+Sıvıyla dolu kapalı bir kutuya hızla
+
+88
+00:05:11,546 --> 00:05:14,893
+büyüyen bir kabarcık koyarsanız, sıvı yoldan çekilemez.
+
+89
+00:05:15,273 --> 00:05:19,713
+Bunun yerine bir basınç dalgası yağın içinde, yağdaki ses hızına
+
+90
+00:05:19,713 --> 00:05:23,328
+yakın, saniyede bir kilometreden çok daha hızlı dışarı doğru yayılır.
+
+91
+00:05:23,708 --> 00:05:26,642
+Saniyenin birkaç binde biri içinde tank
+
+92
+00:05:26,642 --> 00:05:29,576
+duvarlarına çarpar, geri seker ve tekrar çarpar.
+
+93
+00:05:29,956 --> 00:05:33,012
+Önce en zayıf noktalar teslim olur:
+
+94
+00:05:33,012 --> 00:05:36,005
+kaynak dikişleri, kapak ve kabloların girdiği buşingler.
+
+95
+00:05:36,385 --> 00:05:40,185
+Tank açıldığında sıcak yağ ince bir sis halinde dışarı püskürür.
+
+96
+00:05:40,565 --> 00:05:43,710
+Ark ya da sıcak metal onu tutuşturur ve
+
+97
+00:05:43,710 --> 00:05:46,722
+havayla karışan yağ sisi bir ateş topu olarak yanar.
+
+98
+00:05:47,102 --> 00:05:51,281
+İşte patlama budur: yakıtın infilakı değil, kapalı bir
+
+99
+00:05:51,281 --> 00:05:55,460
+sıvı kutusunun gazla yarılması ve ardından yanan yağ.
+
+100
+00:05:56,417 --> 00:05:57,874
+Sokağınızda duyduğunuz patlamaların çoğu
+
+101
+00:05:57,874 --> 00:05:59,979
+tankların yarılması değildir.
+
+102
+00:06:00,359 --> 00:06:03,786
+Hat ile trafo arasında genellikle bir sigortalı ayırıcı
+
+103
+00:06:03,786 --> 00:06:06,516
+vardır: bir sigorta telini tutan bir tüp.
+
+104
+00:06:06,896 --> 00:06:09,363
+Bir arıza çok fazla akım çektiğinde tel
+
+105
+00:06:09,363 --> 00:06:12,071
+erir ve tüpün içinde bir ark oluşur.
+
+106
+00:06:12,451 --> 00:06:15,950
+Tüpün iç kaplaması, arkı yüksek bir çatırtıyla alttan dışarı
+
+107
+00:06:15,950 --> 00:06:19,386
+üfleyen bir gaz açığa çıkarır ve sigorta düşerek açılır.
+
+108
+00:06:19,766 --> 00:06:21,825
+O patlama sesi korumanın çalıştığını gösterir.
+
+109
+00:06:22,205 --> 00:06:24,963
+Ve bunun çok yaygın bir nedeni bir hayvandır.
+
+110
+00:06:25,343 --> 00:06:28,999
+Sincaplar ve kuşlar ekipmanın üzerine tırmanır ve aynı
+
+111
+00:06:28,999 --> 00:06:32,078
+anda gerilimli bir parçaya ve topraklı bir parçaya dokunur.
+
+112
+00:06:32,458 --> 00:06:35,050
+Birçok elektrik şirketi sincapları en yaygın
+
+113
+00:06:35,050 --> 00:06:37,641
+kesinti nedenlerinden biri olarak gösterir.
+
+114
+00:06:38,021 --> 00:06:42,028
+Gördüğünüz çoğu zaman mavi ya da yeşil olan ışık,
+
+115
+00:06:42,028 --> 00:06:46,169
+havayı aydınlatan arktır ve renk kısmen buharlaşan metalden gelir.
+
+116
+00:06:47,150 --> 00:06:48,956
+Bir de dışarıdan gelen saldırılar var.
+
+117
+00:06:49,336 --> 00:06:53,093
+Bir hattın yakınına düşen yıldırım, normalin kat kat
+
+118
+00:06:53,093 --> 00:06:57,185
+üstünde bir gerilim darbesini trafoya doğru gönderebilir.
+
+119
+00:06:57,565 --> 00:06:59,140
+Bunu durdurmak için trafonun hemen
+
+120
+00:06:59,140 --> 00:07:01,840
+yanına bir parafudr monte edilir.
+
+121
+00:07:02,220 --> 00:07:04,678
+Normal gerilimde bir yalıtkandır.
+
+122
+00:07:05,059 --> 00:07:08,634
+Bir darbe geldiğinde aniden iletken olur, darbeyi toprağa
+
+123
+00:07:08,634 --> 00:07:11,959
+boşaltır ve sonra yeniden yalıtkan hale döner.
+
+124
+00:07:12,340 --> 00:07:14,503
+Parafudr eski ya da hasarlıysa,
+
+125
+00:07:14,503 --> 00:07:17,223
+darbe bunun yerine sargıdan geçer.
+
+126
+00:07:17,602 --> 00:07:19,226
+Seller başka bir düşmandır.
+
+127
+00:07:19,606 --> 00:07:24,649
+Zemin seviyesindeki kutu tipi trafolar su altında kalabilir ve fırtına
+
+128
+00:07:24,649 --> 00:07:29,626
+kabarmasından gelen tuzlu su elektriği iletir, değdiği her şeyi aşındırır.
+
+129
+00:07:30,005 --> 00:07:33,388
+Bir de düpedüz aşırı yük var: yeni ısı
+
+130
+00:07:33,388 --> 00:07:36,640
+pompaları ve elektrikli araç şarj cihazları, eski
+
+131
+00:07:36,640 --> 00:07:39,697
+bir trafoyu gece gece boyutlandırıldığı sınırın ötesine zorlayabilir.
+
+132
+00:07:40,650 --> 00:07:43,117
+Bu yüzden mühendisler koruma katmanlarını üst üste koyar.
+
+133
+00:07:43,497 --> 00:07:46,302
+Direkte ana katman sigortadır: arızalı
+
+134
+00:07:46,302 --> 00:07:50,191
+bir trafoyu arıza büyümeden ayırır.
+
+135
+00:07:50,571 --> 00:07:55,215
+Birçok tankta ayrıca bir basınç tahliye vanası bulunur: basınç yükseldiğinde
+
+136
+00:07:55,215 --> 00:07:58,713
+gaz ve yağı dışarı vermek için açılan yaylı bir menfez.
+
+137
+00:07:59,093 --> 00:08:01,874
+Büyük trafo merkezi trafoları çok daha fazlasını alır.
+
+138
+00:08:02,254 --> 00:08:06,558
+Diferansiyel röleler giren akımla çıkan akımı karşılaştırır.
+
+139
+00:08:06,938 --> 00:08:10,761
+Eşleşmezlerse içeride bir şey akım kaçırıyordur ve bir
+
+140
+00:08:10,761 --> 00:08:13,906
+kesici, çoğu zaman saniyenin onda biri içinde açar.
+
+141
+00:08:14,286 --> 00:08:16,972
+Ani basınç rölesi, bir arkın imzası
+
+142
+00:08:16,972 --> 00:08:19,658
+olan hızlı basınç artışını izler.
+
+143
+00:08:20,038 --> 00:08:24,564
+Ve yağ genleşme tankı olan trafolarda, boruda duran
+
+144
+00:08:24,564 --> 00:08:28,414
+bir Buchholz rölesi bir arızadan yükselen gaz kabarcıklarını yakalar.
+
+145
+00:08:28,794 --> 00:08:32,858
+Bazı tasarımlar daha da ileri gider: basıncı esneyerek emen tanklar
+
+146
+00:08:32,858 --> 00:08:37,388
+ya da milisaniyeler içinde hızlı bir menfez açan sistemler.
+
+147
+00:08:38,350 --> 00:08:42,128
+En iyi patlama elbette hiç yaşanmayandır.
+
+148
+00:08:42,508 --> 00:08:44,752
+Arkın ürettiği o gazları hatırlıyor musunuz?
+
+149
+00:08:45,132 --> 00:08:49,703
+Çok daha küçük arızalar da onları, dramatik bir şey olmadan çok önce, yavaş yavaş üretir.
+
+150
+00:08:50,083 --> 00:08:55,387
+Bu yüzden önemli trafolarda teknisyenler kan testi gibi küçük bir
+
+151
+00:08:55,387 --> 00:08:59,700
+yağ numunesi alır ve çözünmüş gaz analizi için laboratuvara gönderir.
+
+152
+00:09:00,080 --> 00:09:02,003
+Gazların karışımı bir hikâye anlatır.
+
+153
+00:09:02,383 --> 00:09:06,485
+Tek başına hidrojen küçük elektriksel boşalmalara işaret edebilir.
+
+154
+00:09:06,865 --> 00:09:09,284
+Metan ve etilen aşırı ısınmaya işaret eder.
+
+155
+00:09:09,664 --> 00:09:14,403
+Karbon monoksit ve karbondioksit kâğıdın kendisinin piştiği anlamına gelir.
+
+156
+00:09:14,783 --> 00:09:18,025
+Asetilen ise alarm zilidir, çünkü onu bolca
+
+157
+00:09:18,025 --> 00:09:20,607
+üretmek için bir arkın aşırı sıcaklığı gerekir.
+
+158
+00:09:20,987 --> 00:09:23,916
+Bir de daha yeni bir sıvı türü var:
+
+159
+00:09:23,916 --> 00:09:26,910
+bitki tohumlarından yapılan ve mineral yağdan çok
+
+160
+00:09:26,910 --> 00:09:30,295
+daha yüksek bir sıcaklıkta tutuşan doğal ester yağları.
+
+161
+00:09:31,250 --> 00:09:35,020
+Peki neden trafo arızalarını daha sık duyuyormuşuz gibi geliyor?
+
+162
+00:09:35,400 --> 00:09:37,058
+Cevabın bir kısmı yaş.
+
+163
+00:09:37,438 --> 00:09:40,828
+Bu ünitelerin çoğu onlarca yıl önce kuruldu ve
+
+164
+00:09:40,828 --> 00:09:44,281
+büyük bir kısmı tasarım ömürlerinin sonuna yaklaşıyor.
+
+165
+00:09:44,661 --> 00:09:46,978
+Aynı zamanda talep artıyor.
+
+166
+00:09:47,358 --> 00:09:51,008
+NREL, Amerika Birleşik Devletleri'nin iki bin elliye kadar iki bin
+
+167
+00:09:51,008 --> 00:09:54,725
+yirmi bire göre kabaca yüzde yüz altmış ila iki yüz
+
+168
+00:09:54,725 --> 00:09:59,636
+altmış daha fazla dağıtım trafosu kapasitesine ihtiyaç duyabileceğini tahmin etti.
+
+169
+00:10:00,016 --> 00:10:02,509
+Ve son yıllarda yeni trafolar için
+
+170
+00:10:02,509 --> 00:10:05,409
+bekleme süreleri aylardan yıllara uzadı.
+
+171
+00:10:05,789 --> 00:10:09,622
+Bütün hikâye tek satırda şu: ısı kâğıdı yaşlandırır, bir
+
+172
+00:10:09,622 --> 00:10:13,383
+darbe ya da arıza onu çatlatır, ark yağı
+
+173
+00:10:13,383 --> 00:10:17,361
+gaza çevirir ve kapalı bir sıvı kutusu bunu tutamaz.
+
+174
+00:10:17,741 --> 00:10:21,688
+Ve bir güvenlik notu: bir trafonun kıvılcım çıkardığını ya da
+
+175
+00:10:21,688 --> 00:10:25,241
+yere düşmüş bir hat görürseniz, uzak durun ve elektrik şirketinizi arayın.
+
+176
+00:10:25,621 --> 00:10:28,733
+Şimdi merak ediyorum: evinizin yakınında hiç birinin patladığını
+
+177
+00:10:28,733 --> 00:10:31,904
+duydunuz mu ve ışıklar kendiliğinden geri geldi mi?
+
+178
+00:10:32,284 --> 00:10:33,532
+Yorumlarda anlatın.
