@@ -1,0 +1,63 @@
+1
+00:00:00,150 --> 00:00:01,498
+Bir asansör kuyusundaki en
+
+2
+00:00:01,498 --> 00:00:03,115
+ağır şey kabin değildir.
+
+3
+00:00:03,495 --> 00:00:04,865
+Diğer taraftaki
+
+4
+00:00:04,865 --> 00:00:06,234
+gizli çelik bloktur.
+
+5
+00:00:06,614 --> 00:00:09,157
+Karşı ağırlık, kabinin ağırlığı artı
+
+6
+00:00:09,157 --> 00:00:11,463
+taşıyabileceği anma yükünün yaklaşık
+
+7
+00:00:11,463 --> 00:00:13,415
+yüzde kırk ila ellisi kadardır.
+
+8
+00:00:13,795 --> 00:00:16,188
+Yani motor hiçbir zaman kabinin tamamını kaldırmaz.
+
+9
+00:00:16,567 --> 00:00:18,163
+Sadece farkı kaldırır.
+
+10
+00:00:18,543 --> 00:00:21,720
+Yarı dolu bir asansör neredeyse kusursuz dengededir.
+
+11
+00:00:22,100 --> 00:00:23,357
+Peki ya boş bir kabin?
+
+12
+00:00:23,737 --> 00:00:26,244
+Karşı ağırlık daha ağırdır, bu yüzden
+
+13
+00:00:26,244 --> 00:00:27,804
+kabini kendi kendine yukarı çekmek ister.
+
+14
+00:00:28,184 --> 00:00:29,794
+Bu yüzden frenler ve
+
+15
+00:00:29,794 --> 00:00:31,203
+halatlar sandığınızdan daha önemlidir.
+
+16
+00:00:31,583 --> 00:00:33,454
+Videonun tamamı: aşağıdaki bağlantıya dokunun.
