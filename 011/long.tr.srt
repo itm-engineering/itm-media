@@ -1,0 +1,1179 @@
+1
+00:00:00,150 --> 00:00:02,264
+Dünyada neredeyse herhangi bir sokakta başınızı
+
+2
+00:00:02,264 --> 00:00:05,319
+kaldırın, elektrik hatlarında oturan kuşlar göreceksiniz.
+
+3
+00:00:05,699 --> 00:00:08,551
+O tel yedi bin volt taşıyor olabilir.
+
+4
+00:00:08,931 --> 00:00:10,934
+Ona bir merdivenle dokunsanız saniyenin
+
+5
+00:00:10,934 --> 00:00:12,612
+çok küçük bir kesrinde ölebilirsiniz.
+
+6
+00:00:12,992 --> 00:00:14,534
+Yine de bir serçe üzerine
+
+7
+00:00:14,534 --> 00:00:16,818
+konar, tüylerini kabartır ve uyur.
+
+8
+00:00:17,198 --> 00:00:18,859
+Şimdi işin tuhaf kısmı geliyor.
+
+9
+00:00:19,239 --> 00:00:22,118
+Aynı sokakta, aynı tip direkte bir
+
+10
+00:00:22,118 --> 00:00:25,749
+şahin konar, kanatlarını açar ve anında ölür.
+
+11
+00:00:26,129 --> 00:00:29,656
+Aynı tel, aynı gerilim, çok farklı iki son.
+
+12
+00:00:30,036 --> 00:00:32,422
+Çoğu insan size nedenini tam bir
+
+13
+00:00:32,422 --> 00:00:35,035
+özgüvenle söyler ve çoğu yanılır.
+
+14
+00:00:35,415 --> 00:00:39,571
+Elektriğin etrafı, herkesin bildiği ama yarı doğru
+
+15
+00:00:39,571 --> 00:00:41,901
+ya da hiç doğru olmayan şeylerle doludur.
+
+16
+00:00:42,281 --> 00:00:45,254
+Bu yüzden bugün en yaygın altı elektrik
+
+17
+00:00:45,254 --> 00:00:49,020
+efsanesini tek tek, gerçek sayılarla test edeceğiz.
+
+18
+00:00:49,400 --> 00:00:52,383
+Her biri için: iddia, test ve hüküm.
+
+19
+00:00:52,763 --> 00:00:55,013
+Ve sonunda serçenin neden yaşadığını, şahinin
+
+20
+00:00:55,013 --> 00:00:57,264
+neden yaşamadığını tam olarak bileceksiniz.
+
+21
+00:00:58,217 --> 00:00:59,315
+Bir numaralı efsane.
+
+22
+00:00:59,695 --> 00:01:02,506
+Kuşlar çarpılmaz çünkü ayakları yalıtkandır ya
+
+23
+00:01:02,506 --> 00:01:05,615
+da iletmek için çok küçüklerdir.
+
+24
+00:01:05,995 --> 00:01:09,313
+Mantıklı geliyor, ama bir kuşun ayakları lastik değildir.
+
+25
+00:01:09,694 --> 00:01:12,025
+Canlı dokudur, tuzlu sıvıyla doludur ve
+
+26
+00:01:12,025 --> 00:01:14,797
+tuzlu sıvı oldukça iyi iletir.
+
+27
+00:01:15,177 --> 00:01:17,899
+Yani kuşu koruyan, neyden yapıldığı değildir.
+
+28
+00:01:18,279 --> 00:01:21,424
+Onu gerçekte neyin koruduğunu anlamak için elektrik
+
+29
+00:01:21,424 --> 00:01:24,898
+güvenliğindeki en önemli tek fikre ihtiyacınız var.
+
+30
+00:01:25,277 --> 00:01:28,022
+Gerilim tek bir noktanın özelliği değildir.
+
+31
+00:01:28,402 --> 00:01:31,972
+Gerilim iki nokta arasındaki bir farktır; bir şelalenin
+
+32
+00:01:31,972 --> 00:01:35,184
+tepesi ile dibi arasındaki yükseklik farkı gibi.
+
+33
+00:01:35,564 --> 00:01:39,434
+Akım bir şeyin içinden ancak iki ucu arasında bir fark varsa akar.
+
+34
+00:01:39,815 --> 00:01:43,198
+Kuş tek bir tele konduğunda iki ayağı da
+
+35
+00:01:43,198 --> 00:01:47,122
+aynı tel üzerindedir, neredeyse tam olarak aynı gerilimde.
+
+36
+00:01:47,502 --> 00:01:50,169
+Kuşun tamamı telle birlikte yedi bin
+
+37
+00:01:50,169 --> 00:01:53,370
+volta çıkar, ama sol ayağı ile sağ
+
+38
+00:01:53,370 --> 00:01:55,860
+ayağı arasında neredeyse hiç fark yoktur.
+
+39
+00:01:56,240 --> 00:01:58,406
+Fark yoksa itme yok, itme yoksa akım yok.
+
+40
+00:01:59,350 --> 00:02:02,184
+Ama neredeyse sıfır demek değildir, o yüzden hesaplayalım.
+
+41
+00:02:02,564 --> 00:02:06,501
+Tipik bir alüminyum dağıtım iletkeninin direnci
+
+42
+00:02:06,501 --> 00:02:09,584
+kilometre başına kabaca ohmun onda ikisidir.
+
+43
+00:02:09,964 --> 00:02:12,850
+Yoğun bir akşamda iki yüz amper taşıdığını varsayalım.
+
+44
+00:02:13,230 --> 00:02:16,014
+Kuşun ayakları yaklaşık beş santimetre aralıklıdır.
+
+45
+00:02:16,394 --> 00:02:19,283
+Beş santimetrelik telde direnç
+
+46
+00:02:19,283 --> 00:02:21,482
+ohmun yaklaşık milyonda onudur.
+
+47
+00:02:21,862 --> 00:02:25,616
+Bunu iki yüz amperle çarparsanız kuşun ayakları
+
+48
+00:02:25,616 --> 00:02:28,723
+arasındaki gerilim voltun yaklaşık binde ikisi olur.
+
+49
+00:02:29,103 --> 00:02:30,080
+İki milivolt.
+
+50
+00:02:30,460 --> 00:02:34,034
+Tek bir kalem pil bunun yedi yüz katı güçlüdür.
+
+51
+00:02:34,414 --> 00:02:36,903
+Üstelik tel, kuştan çok daha iyi bir
+
+52
+00:02:36,903 --> 00:02:39,683
+yoldur, bu yüzden akım basitçe metalde kalır.
+
+53
+00:02:40,063 --> 00:02:44,301
+Bu, hat işçilerinin kulağa çılgınca gelen bir şeyi yapabilmesinin de nedenidir.
+
+54
+00:02:44,681 --> 00:02:49,825
+Yüksek gerilim hatlarında özel eğitimli ekipler iletken giysilerle
+
+55
+00:02:49,825 --> 00:02:55,380
+helikopterle getirilir ve kendilerini doğrudan enerjili bir iletkene bağlarlar.
+
+56
+00:02:55,760 --> 00:02:58,513
+Telle aynı gerilime geldiklerinde
+
+57
+00:02:58,513 --> 00:03:01,086
+onun üzerinde çıplak elle çalışabilirler.
+
+58
+00:03:01,466 --> 00:03:04,718
+Serçenin yaptığını, bilerek yapıyorlar.
+
+59
+00:03:05,683 --> 00:03:07,291
+Peki şahin için ne ters gitti?
+
+60
+00:03:07,671 --> 00:03:09,884
+Büyük bir yırtıcı kuşun kanat
+
+61
+00:03:09,884 --> 00:03:11,805
+açıklığı bir buçuk metreyi aşabilir.
+
+62
+00:03:12,185 --> 00:03:15,899
+Birçok eski direkte iki tel bundan daha yakındır ya da
+
+63
+00:03:15,899 --> 00:03:19,613
+bir tel topraklanmış metal bir bağlantı parçasına yakın durur.
+
+64
+00:03:19,993 --> 00:03:22,281
+Büyük bir kuş konup kanatlarını açtığında
+
+65
+00:03:22,281 --> 00:03:24,690
+aynı anda iki noktaya dokunabilir.
+
+66
+00:03:25,070 --> 00:03:28,022
+Artık vücudunun iki ucu arasında bir fark vardır,
+
+67
+00:03:28,022 --> 00:03:30,863
+binlerce voltluk bir fark, ve akım doğrudan içinden geçer.
+
+68
+00:03:31,243 --> 00:03:33,317
+Islak tüyler durumu daha da kötüleştirir.
+
+69
+00:03:33,697 --> 00:03:34,852
+Bu nadir bir şey değildir.
+
+70
+00:03:35,232 --> 00:03:38,770
+2014 tarihli bir araştırma, yalnızca Amerika Birleşik Devletleri'nde
+
+71
+00:03:38,770 --> 00:03:42,669
+her yıl yaklaşık bir milyon ile on bir milyon
+
+72
+00:03:42,669 --> 00:03:46,857
+arasında kuşun elektrik hatlarında çarpılarak öldüğünü tahmin etti.
+
+73
+00:03:47,237 --> 00:03:51,839
+Bu yüzden elektrik şirketleri artık mühendislerin kuş dostu direk dediği direkleri kuruyor.
+
+74
+00:03:52,219 --> 00:03:56,303
+Amerikan kılavuzları, kartalların yaşadığı yerlerde iletkenler arasında yaklaşık
+
+75
+00:03:56,303 --> 00:04:00,058
+altmış inç, yani kabaca bir buçuk metre önerir.
+
+76
+00:04:00,438 --> 00:04:03,539
+Bunun mümkün olmadığı yerlerde tellerin üzerine
+
+77
+00:04:03,539 --> 00:04:05,971
+plastik kapaklar ve tepeye tünek koruyucular eklerler.
+
+78
+00:04:06,351 --> 00:04:07,990
+Peki, birinci efsanenin hükmü.
+
+79
+00:04:08,370 --> 00:04:10,003
+Kuşlar yalıtılmış değildir.
+
+80
+00:04:10,383 --> 00:04:13,910
+Yalnızca tek bir tele dokunup başka hiçbir şeye dokunmadıkları sürece güvendedirler.
+
+81
+00:04:14,290 --> 00:04:14,862
+Efsane.
+
+82
+00:04:15,817 --> 00:04:19,027
+İki numaralı efsaneyi elektrikçiler bile söyler.
+
+83
+00:04:19,407 --> 00:04:22,802
+Elektrik her zaman en az dirençli yolu seçer.
+
+84
+00:04:23,182 --> 00:04:27,430
+Fizik gibi geliyor ve insanları tehlikeli bir sonuca götürüyor.
+
+85
+00:04:27,810 --> 00:04:30,977
+Yakında daha iyi bir yol varsa, metal bir boru ya da bir
+
+86
+00:04:30,977 --> 00:04:34,578
+topraklama teli gibi, o zaman benim içimden kesinlikle hiçbir şey geçmez.
+
+87
+00:04:34,958 --> 00:04:35,985
+Hadi test edelim.
+
+88
+00:04:36,365 --> 00:04:41,449
+Yan yana, ikisi de aynı gerilime bağlı iki yol düşünün.
+
+89
+00:04:41,829 --> 00:04:43,754
+Bir yolun direnci bir
+
+90
+00:04:43,754 --> 00:04:45,944
+ohm, diğerininki on ohm.
+
+91
+00:04:46,324 --> 00:04:48,936
+Elektrik sadece en kolay yolu seçseydi,
+
+92
+00:04:48,936 --> 00:04:51,245
+on ohmluk yol hiçbir şey taşımazdı.
+
+93
+00:04:51,625 --> 00:04:53,106
+Ama olan bu değildir.
+
+94
+00:04:53,486 --> 00:04:55,749
+Her yol, gerilimin kendi direncine
+
+95
+00:04:55,749 --> 00:04:58,612
+bölümüne eşit bir akım alır.
+
+96
+00:04:58,992 --> 00:05:02,441
+Bir ohmluk yol akımın yaklaşık yüzde doksan birini taşır, on
+
+97
+00:05:02,441 --> 00:05:06,315
+ohmluk yol ise yine de yaklaşık yüzde dokuzunu taşır.
+
+98
+00:05:06,695 --> 00:05:09,642
+Elektrik mevcut her yolu, her birinin
+
+99
+00:05:09,642 --> 00:05:12,109
+ne kadar kolay olduğuyla orantılı olarak kullanır.
+
+100
+00:05:12,489 --> 00:05:15,384
+Ve kaynak binlerce amper itebiliyorsa, bunun
+
+101
+00:05:15,384 --> 00:05:17,732
+yüzde dokuzu öldürmek için fazlasıyla yeterlidir.
+
+102
+00:05:18,112 --> 00:05:21,181
+Hüküm: tasarımcılar için kullanışlı bir kısaltma,
+
+103
+00:05:21,181 --> 00:05:23,205
+ama bir güvenlik kuralı olarak efsane.
+
+104
+00:05:23,585 --> 00:05:26,577
+Doğrusu şu: elektrik bütün yolları kullanır
+
+105
+00:05:26,577 --> 00:05:28,337
+ve siz de bunlardan biri olabilirsiniz.
+
+106
+00:05:29,283 --> 00:05:30,448
+Üç numaralı efsane.
+
+107
+00:05:30,828 --> 00:05:33,412
+Sizi öldüren volt değil, amperdir.
+
+108
+00:05:33,792 --> 00:05:38,154
+Bunu elektrik güvenliğiyle ilgili her forumda duyarsınız; genellikle
+
+109
+00:05:38,154 --> 00:05:41,710
+ardından biri, yani yüksek gerilim sorun değil der.
+
+110
+00:05:42,090 --> 00:05:43,938
+İlk yarısı aslında doğrudur.
+
+111
+00:05:44,318 --> 00:05:47,217
+Vücudunuzdaki hasar, içinden akan akımdan gelir.
+
+112
+00:05:47,597 --> 00:05:49,483
+Ve miktarlar şaşırtıcı derecede küçüktür.
+
+113
+00:05:49,863 --> 00:05:54,300
+Amerikan iş güvenliği eğitimlerinde kullanılan rakamlara göre,
+
+114
+00:05:54,300 --> 00:05:56,937
+elden ayağa altmış hertzlik bir saniyelik bir
+
+115
+00:05:56,937 --> 00:06:00,410
+çarpmada, yaklaşık bir miliamper sadece bir karıncalanmadır.
+
+116
+00:06:00,790 --> 00:06:05,157
+Altı ile on altı miliamper arasında bir yerde kaslarınız kilitlenmeye başlar.
+
+117
+00:06:05,537 --> 00:06:08,924
+Buna bırakma eşiği denir, çünkü bunun
+
+118
+00:06:08,924 --> 00:06:12,138
+üzerinde eliniz sizi çarpan şeyi sıkıca kavrayabilir.
+
+119
+00:06:12,518 --> 00:06:15,689
+Yaklaşık on yedi miliamperin üzerinde nefes durabilir.
+
+120
+00:06:16,069 --> 00:06:19,747
+Ve yaklaşık yüz miliamperden itibaren kalp ventriküler fibrilasyona
+
+121
+00:06:19,747 --> 00:06:24,122
+girebilir; hiç kan pompalamayan kaotik bir titreme.
+
+122
+00:06:24,502 --> 00:06:25,820
+Amperin onda biri.
+
+123
+00:06:26,200 --> 00:06:28,846
+Bir telefon şarj cihazı bunun yirmi katını verebilir.
+
+124
+00:06:29,226 --> 00:06:31,971
+Yani evet, hasarı veren akımdır.
+
+125
+00:06:32,351 --> 00:06:33,939
+Ama bu hikâyenin sadece yarısı.
+
+126
+00:06:34,917 --> 00:06:36,132
+İşte diğer yarısı.
+
+127
+00:06:36,512 --> 00:06:38,807
+Akım kendi kendine akmaya karar vermez.
+
+128
+00:06:39,187 --> 00:06:42,990
+Onu gerilim iter ve vücudunuzun direnci karşı koyar.
+
+129
+00:06:43,370 --> 00:06:47,199
+Akım basitçe gerilimin dirence bölümüdür.
+
+130
+00:06:47,579 --> 00:06:50,145
+Kuru, sağlam deri şaşırtıcı derecede iyi
+
+131
+00:06:50,145 --> 00:06:53,475
+bir bariyerdir; yaklaşık yüz bin ohm.
+
+132
+00:06:53,855 --> 00:06:56,383
+Yüz yirmi volta kuru ellerle
+
+133
+00:06:56,383 --> 00:06:58,975
+dokunursanız yaklaşık bir miliamper akar.
+
+134
+00:06:59,355 --> 00:07:00,463
+Bir karıncalanma hissedersiniz.
+
+135
+00:07:00,843 --> 00:07:03,554
+Şimdi ellerinizi ıslatın; direnç
+
+136
+00:07:03,554 --> 00:07:05,950
+yaklaşık bin ohma düşebilir.
+
+137
+00:07:06,330 --> 00:07:08,717
+Aynı yüz yirmi volt, ama
+
+138
+00:07:08,717 --> 00:07:11,410
+artık yaklaşık yüz yirmi miliamper.
+
+139
+00:07:11,790 --> 00:07:13,530
+Bu, fibrilasyon bölgesidir.
+
+140
+00:07:13,910 --> 00:07:17,702
+Ve yüksek gerilimde deri bariyerinin kendisi delinir, yani
+
+141
+00:07:17,702 --> 00:07:21,560
+direnç tam en çok ihtiyacınız olduğu anda çöker.
+
+142
+00:07:21,940 --> 00:07:24,299
+Peki kapı kolundan gelen statik elektrik çarpmasına ne demeli?
+
+143
+00:07:24,679 --> 00:07:29,128
+O birkaç bin volt olabilir, ama arkasında o kadar az
+
+144
+00:07:29,128 --> 00:07:32,835
+yük vardır ki akım saniyenin çok küçük bir kesri kadar sürer.
+
+145
+00:07:33,215 --> 00:07:35,214
+Üçüncü efsanenin hükmü: yarı doğru.
+
+146
+00:07:35,594 --> 00:07:39,835
+Hasarı akım verir, ama ne kadar akım alacağınıza gerilim karar verir.
+
+147
+00:07:40,215 --> 00:07:41,244
+İkisine de saygı duyun.
+
+148
+00:07:42,183 --> 00:07:46,192
+Dört numaralı efsane dünyanın en bariz gerçeği gibi geliyor.
+
+149
+00:07:46,573 --> 00:07:48,313
+Su elektriği iletir.
+
+150
+00:07:48,693 --> 00:07:49,929
+İşte sürpriz.
+
+151
+00:07:50,309 --> 00:07:53,903
+Tamamen saf su aslında çok zayıf bir iletkendir.
+
+152
+00:07:54,283 --> 00:08:00,034
+Laboratuvarlar bunu özdirençle ölçer ve saf su için teorik üst sınır,
+
+153
+00:08:00,034 --> 00:08:04,537
+bir santimetrelik bir küp boyunca on sekiz virgül iki milyon ohmdur.
+
+154
+00:08:04,917 --> 00:08:08,645
+Sudaki elektriği su molekülleri taşımaz.
+
+155
+00:08:09,025 --> 00:08:12,136
+Onu çözünmüş iyonlar taşır: tuzlar, mineraller
+
+156
+00:08:12,136 --> 00:08:14,738
+ve içinde dolaşan diğer her şey.
+
+157
+00:08:15,118 --> 00:08:17,123
+Saf suda bunlardan neredeyse hiç yoktur.
+
+158
+00:08:17,503 --> 00:08:20,781
+Sıradan musluk suyu, saf sudan binlerce kat
+
+159
+00:08:20,781 --> 00:08:23,996
+daha iyi iletecek kadar çözünmüş mineral içerir.
+
+160
+00:08:24,376 --> 00:08:27,011
+Deniz suyu ise yaklaşık bir milyon kat daha iyidir.
+
+161
+00:08:27,391 --> 00:08:31,297
+Aslında ultra saf su iyonları yakalamada o kadar
+
+162
+00:08:31,297 --> 00:08:34,943
+iştahlıdır ki çip fabrikaları silikon plakaları onunla durular
+
+163
+00:08:34,943 --> 00:08:39,892
+ve elektronikler içlerinden deiyonize su dolaştırılarak bile soğutulabilir.
+
+164
+00:08:40,272 --> 00:08:41,417
+Ama işin püf noktası şu.
+
+165
+00:08:41,797 --> 00:08:45,387
+O saf su cildinize, bir zemine ya da bir
+
+166
+00:08:45,387 --> 00:08:49,172
+küvete değdiği anda tuzları çözer ve iletken hale gelir.
+
+167
+00:08:50,150 --> 00:08:52,208
+Yani gerçek dünyada elektriğin yakınında güvenli
+
+168
+00:08:52,208 --> 00:08:54,889
+su diye bir şey yoktur.
+
+169
+00:08:55,269 --> 00:08:57,743
+Ve su, iletmekten daha kötü bir şey yapar.
+
+170
+00:08:58,123 --> 00:09:00,661
+Bir önceki efsanedeki deri direncini hatırlayın.
+
+171
+00:09:01,041 --> 00:09:04,227
+Islak deri direncinizi yüz kat düşürebilir ve
+
+172
+00:09:04,227 --> 00:09:08,413
+suyun içinde durmak tüm vücudunuzu toprağa bağlar.
+
+173
+00:09:08,793 --> 00:09:12,234
+Bu yüzden banyolara ve mutfaklara özel bir cihaz takılır.
+
+174
+00:09:12,614 --> 00:09:15,503
+Kuzey Amerika'da buna toprak arızası devre
+
+175
+00:09:15,503 --> 00:09:19,573
+kesicisi, Avrupa'da ise kaçak akım rölesi denir.
+
+176
+00:09:19,953 --> 00:09:22,199
+Bir telden giden akımı diğer
+
+177
+00:09:22,199 --> 00:09:24,828
+telden geri dönen akımla karşılaştırır.
+
+178
+00:09:25,208 --> 00:09:27,547
+Birkaç miliamper kaybolursa, başka bir şeyin
+
+179
+00:09:27,547 --> 00:09:30,170
+içinden sızıyor olmalıdır, belki de sizin.
+
+180
+00:09:30,550 --> 00:09:34,853
+Kuzey Amerika'daki bir banyo cihazı, bırakma eşiğinin altında, yaklaşık
+
+181
+00:09:34,853 --> 00:09:39,156
+beş miliamperde ve saniyenin bir kesrinde açacak şekilde tasarlanmıştır.
+
+182
+00:09:39,536 --> 00:09:41,720
+Dördüncü efsanenin hükmü: teknik olarak efsane,
+
+183
+00:09:41,720 --> 00:09:44,269
+çünkü saf su bir yalıtkandır.
+
+184
+00:09:44,649 --> 00:09:47,619
+Ama pratikte her su damlasını iletken
+
+185
+00:09:47,619 --> 00:09:51,209
+sayın, çünkü size ulaştığında artık iletkendir.
+
+186
+00:09:52,183 --> 00:09:53,452
+Beş numaralı efsane.
+
+187
+00:09:53,832 --> 00:09:57,111
+Fırtınada bir arabadaysanız güvendesiniz, çünkü
+
+188
+00:09:57,111 --> 00:10:00,451
+lastik tekerlekler sizi yerden yalıtır.
+
+189
+00:10:00,831 --> 00:10:02,387
+Bunu sayılarla test edelim.
+
+190
+00:10:02,767 --> 00:10:04,960
+Bir yıldırım yere ulaşmak için birkaç
+
+191
+00:10:04,960 --> 00:10:07,097
+kilometre havayı az önce geçmiştir.
+
+192
+00:10:07,477 --> 00:10:09,045
+Hava çok iyi bir yalıtkandır ve
+
+193
+00:10:09,045 --> 00:10:11,240
+yıldırım onu doğrudan delip geçmiştir.
+
+194
+00:10:11,620 --> 00:10:14,695
+Birkaç santimetrelik lastik onu durdurmayacaktır.
+
+195
+00:10:15,075 --> 00:10:16,460
+Peki sizi ne korur?
+
+196
+00:10:16,840 --> 00:10:18,503
+Arabanın metal gövdesi.
+
+197
+00:10:18,883 --> 00:10:20,727
+Yıldırım bir arabaya çarptığında genellikle antene
+
+198
+00:10:20,727 --> 00:10:23,493
+ya da tavan hattına çarpar.
+
+199
+00:10:23,873 --> 00:10:27,264
+Akım dış metal kabuk boyunca yayılır,
+
+200
+00:10:27,264 --> 00:10:30,120
+yolcuların etrafından aşağı akar ve sonra gövdeden
+
+201
+00:10:30,120 --> 00:10:32,798
+ya da lastiklerin içinden yere atlar.
+
+202
+00:10:33,178 --> 00:10:36,434
+Metal, içerideki insanlardan çok daha kolay bir yoldur,
+
+203
+00:10:36,434 --> 00:10:39,562
+bu yüzden akımın neredeyse tamamı kabukta kalır.
+
+204
+00:10:39,942 --> 00:10:43,120
+Lastikler çoğu zaman hasar görür, elektronik
+
+205
+00:10:43,120 --> 00:10:46,169
+aksam yanabilir ve arka cam parçalanabilir.
+
+206
+00:10:46,549 --> 00:10:49,328
+Ama camları kapalı ve ellerini metalden uzak tutan
+
+207
+00:10:49,328 --> 00:10:52,225
+içerideki insanlar genellikle bir şey olmadan kurtulur.
+
+208
+00:10:53,183 --> 00:10:55,217
+Bunun önemli bir sonucu var.
+
+209
+00:10:55,597 --> 00:10:58,094
+Koruma metal kabuktan geliyorsa, metal kabuğu
+
+210
+00:10:58,094 --> 00:11:00,917
+olmayan hiçbir şey bu korumayı alamaz.
+
+211
+00:11:01,297 --> 00:11:05,582
+Yumuşak tavanlı bir üstü açık araba, bir motosiklet, bir bisiklet ya da
+
+212
+00:11:05,582 --> 00:11:09,794
+bir golf arabası, lastik tekerlekli olsun olmasın, gerçek bir sığınak sunmaz.
+
+213
+00:11:10,174 --> 00:11:12,180
+Aynı fikir uçakları da korur.
+
+214
+00:11:12,560 --> 00:11:16,288
+Yolcu uçaklarına şaşırtıcı sıklıkta yıldırım düşer
+
+215
+00:11:16,288 --> 00:11:19,695
+ve akım iletken gövde yüzeyi boyunca burundan
+
+216
+00:11:19,695 --> 00:11:22,009
+kuyruğa ilerler ve tekrar havaya çıkar.
+
+217
+00:11:22,389 --> 00:11:24,255
+Ve daha önce gördüğümüz helikopterli hat
+
+218
+00:11:24,255 --> 00:11:27,187
+işçilerinin arkasında da aynı fikir vardır.
+
+219
+00:11:27,567 --> 00:11:31,221
+Kapalı iletken bir kabuk içini tek bir gerilimde tutar, bu
+
+220
+00:11:31,221 --> 00:11:34,565
+yüzden içinde oturan kimsenin iki ucu arasında bir fark olmaz.
+
+221
+00:11:34,945 --> 00:11:37,871
+Mühendisler buna Faraday kafesi der ve
+
+222
+00:11:37,871 --> 00:11:40,797
+bir araba bunun kaba, kusurlu bir versiyonudur.
+
+223
+00:11:41,177 --> 00:11:42,981
+Beşinci efsanenin hükmü: efsane.
+
+224
+00:11:43,361 --> 00:11:45,821
+Sert tavanlı metal bir araba fırtınada
+
+225
+00:11:45,821 --> 00:11:48,086
+bulunulabilecek daha güvenli yerlerden biridir, ama
+
+226
+00:11:48,086 --> 00:11:50,999
+bunun lastiklerle neredeyse hiçbir ilgisi yoktur.
+
+227
+00:11:51,950 --> 00:11:55,165
+Son efsane, birini öldürme ihtimali en yüksek olandır.
+
+228
+00:11:55,545 --> 00:11:58,131
+Bir elektrik hattı yerde yatıyorsa ve kıvılcım
+
+229
+00:11:58,131 --> 00:12:00,957
+çıkarmıyor ya da vızıldamıyorsa, enerjisi kesilmiş olmalıdır.
+
+230
+00:12:01,337 --> 00:12:04,589
+Bir fırtınadan sonra insanlar düşmüş hatlara onları yoldan
+
+231
+00:12:04,589 --> 00:12:07,510
+çekmek ya da fotoğraf çekmek için yaklaşır.
+
+232
+00:12:07,890 --> 00:12:09,027
+Sorun şu.
+
+233
+00:12:09,407 --> 00:12:12,516
+Kuru toprağa ya da asfalta değen düşmüş bir
+
+234
+00:12:12,516 --> 00:12:16,132
+hat, yukarıdaki korumayı açtıracak kadar akım çekmeyebilir.
+
+235
+00:12:16,512 --> 00:12:20,529
+Bu yüzden tamamen sessiz bir şekilde orada durup yine de tam enerjili olabilir.
+
+236
+00:12:20,909 --> 00:12:25,516
+Bazı hatlar ayrıca bir arızadan sonra otomatik olarak yeniden bağlanmayı deneyecek şekilde
+
+237
+00:12:25,516 --> 00:12:29,474
+tasarlanmıştır, yani enerjisiz bir hat haber vermeden yeniden enerjili hale gelebilir.
+
+238
+00:12:29,853 --> 00:12:34,801
+Güvenlik kuruluşları açıktır: bir hattın enerjili olup olmadığını ona bakarak
+
+239
+00:12:34,801 --> 00:12:38,564
+anlayamazsınız, bu yüzden düşmüş her hattı enerjili kabul edin.
+
+240
+00:12:38,944 --> 00:12:41,680
+Ama tehlike sadece tele dokunmakta değildir.
+
+241
+00:12:42,060 --> 00:12:43,511
+Etrafındaki zemindedir.
+
+242
+00:12:44,483 --> 00:12:47,263
+Enerjili bir tel yere değdiğinde akım
+
+243
+00:12:47,263 --> 00:12:49,980
+her yöne doğru toprağa yayılır.
+
+244
+00:12:50,360 --> 00:12:52,200
+Telin hemen yanında zemin
+
+245
+00:12:52,200 --> 00:12:54,408
+neredeyse tam hat gerilimindedir.
+
+246
+00:12:54,788 --> 00:12:58,448
+Biraz daha uzakta daha düşüktür ve daha da uzakta yine
+
+247
+00:12:58,448 --> 00:13:01,798
+daha düşüktür; bir gölete atılan taşın etrafındaki halkalar gibi.
+
+248
+00:13:02,178 --> 00:13:05,493
+Güvenlik kılavuzları zeminin otuz beş fit, yani yaklaşık
+
+249
+00:13:05,493 --> 00:13:08,676
+on metre uzaklığa kadar enerjili olabileceği konusunda uyarır.
+
+250
+00:13:09,056 --> 00:13:10,702
+Şimdi kuşu tekrar düşünün.
+
+251
+00:13:11,082 --> 00:13:13,679
+Normal yürürseniz ayaklarınız belki bir metre
+
+252
+00:13:13,679 --> 00:13:16,406
+aralıklı iki farklı halkaya basar.
+
+253
+00:13:16,786 --> 00:13:20,156
+Artık sol ayağınızla sağ ayağınız arasında bir fark vardır
+
+254
+00:13:20,156 --> 00:13:23,099
+ve akım bir bacağınızdan yukarı çıkıp diğerinden aşağı iner.
+
+255
+00:13:23,479 --> 00:13:25,435
+Mühendisler buna adım gerilimi der.
+
+256
+00:13:25,815 --> 00:13:28,916
+Çiftlik hayvanları çoğu zaman bu şekilde ölür, çünkü
+
+257
+00:13:28,916 --> 00:13:31,226
+ön ve arka bacakları birbirinden çok uzaktır.
+
+258
+00:13:31,606 --> 00:13:34,295
+Bu yüzden tavsiye, ayaklar bitişik, ayakları hiç
+
+259
+00:13:34,295 --> 00:13:37,903
+kaldırmadan küçük adımlarla sürünerek uzaklaşmaktır; tıpkı
+
+260
+00:13:37,903 --> 00:13:41,116
+serçe gibi iki ayağı aynı gerilimde tutarak.
+
+261
+00:13:41,496 --> 00:13:43,922
+Ve bir hat arabanızın üzerine düşerse içeride
+
+262
+00:13:43,922 --> 00:13:47,240
+kalın, yardım çağırın ve herkesi uzak tutun.
+
+263
+00:13:47,620 --> 00:13:51,077
+Sadece araba yanıyorsa, arabaya ve yere aynı
+
+264
+00:13:51,077 --> 00:13:55,429
+anda dokunmadan, iki ayağınız bitişik şekilde atlayın.
+
+265
+00:13:55,809 --> 00:13:58,827
+Altıncı efsanenin hükmü: efsane, hem de ölümcül bir efsane.
+
+266
+00:13:59,783 --> 00:14:01,869
+Altısını da yan yana koyalım.
+
+267
+00:14:02,249 --> 00:14:04,231
+Kuşlar yalıtılmıştır: efsane.
+
+268
+00:14:04,611 --> 00:14:07,273
+Güvendedirler çünkü sadece tek bir tele dokunurlar.
+
+269
+00:14:07,653 --> 00:14:11,169
+Elektrik en az dirençli yolu seçer: efsane.
+
+270
+00:14:11,549 --> 00:14:12,881
+Her yolu kullanır.
+
+271
+00:14:13,261 --> 00:14:16,084
+Öldüren volt değil amperdir: yarı doğru.
+
+272
+00:14:16,464 --> 00:14:18,185
+Amperi gerilim belirler.
+
+273
+00:14:18,565 --> 00:14:23,140
+Su elektriği iletir: saf su iletmez, ama gerçek su iletir.
+
+274
+00:14:23,520 --> 00:14:26,380
+Lastik tekerlekler sizi yıldırımdan korur: efsane.
+
+275
+00:14:26,760 --> 00:14:28,014
+Koruyan metal kabuktur.
+
+276
+00:14:28,394 --> 00:14:31,053
+Sessiz bir düşmüş hat enerjisizdir:
+
+277
+00:14:31,053 --> 00:14:33,508
+efsane ve listedeki en tehlikelisi.
+
+278
+00:14:33,888 --> 00:14:36,137
+Bu altı cevaptan beşinin aynı
+
+279
+00:14:36,137 --> 00:14:38,268
+fikre dayandığını fark ettiniz mi?
+
+280
+00:14:39,217 --> 00:14:42,896
+Elektrik tek bir noktadaki gerilimin ne kadar yüksek olduğunu umursamaz.
+
+281
+00:14:43,276 --> 00:14:45,950
+Sadece iki nokta arasındaki farkı ve
+
+282
+00:14:45,950 --> 00:14:48,739
+onları birbirine bağlayan her yolu umursar.
+
+283
+00:14:49,119 --> 00:14:52,556
+Serçe güvendedir çünkü iki ucu arasında bir fark yoktur.
+
+284
+00:14:52,936 --> 00:14:55,538
+Şahin ölür çünkü kanatları bir fark yaratır.
+
+285
+00:14:55,918 --> 00:14:58,558
+Helikopterdeki hat işçisi de
+
+286
+00:14:58,558 --> 00:15:00,821
+serçeyle aynı nedenle güvendedir.
+
+287
+00:15:01,201 --> 00:15:04,803
+Ve düşmüş bir tele doğru normal
+
+288
+00:15:04,803 --> 00:15:07,569
+yürüyen kişi de şahinle aynı nedenle tehlikededir.
+
+289
+00:15:07,949 --> 00:15:11,440
+Elektriği farklar ve yollar olarak görmeye
+
+290
+00:15:11,440 --> 00:15:13,943
+başladığınızda efsanelerin çoğu kendiliğinden çöker.
+
+291
+00:15:14,323 --> 00:15:15,505
+Şimdi merak ediyorum.
+
+292
+00:15:15,885 --> 00:15:18,518
+Bugünden önce bu altısından hangisine inanıyordunuz?
+
+293
+00:15:18,898 --> 00:15:21,435
+Yorumlarda bana söyleyin ve bir sonraki test edilmesini
+
+294
+00:15:21,435 --> 00:15:24,681
+istediğiniz bir elektrik efsanesi varsa onu da yazın.
+
+295
+00:15:25,061 --> 00:15:27,143
+Inside The Machine'i izlediğiniz için teşekkürler.

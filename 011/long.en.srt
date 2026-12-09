@@ -1,0 +1,1179 @@
+1
+00:00:00,150 --> 00:00:02,264
+Look up at almost any street in the
+
+2
+00:00:02,264 --> 00:00:05,319
+world, and you'll see birds sitting on power lines.
+
+3
+00:00:05,699 --> 00:00:08,551
+That wire might be carrying seven thousand volts.
+
+4
+00:00:08,931 --> 00:00:10,934
+Touch it with a ladder and you could
+
+5
+00:00:10,934 --> 00:00:12,612
+die in a fraction of a second.
+
+6
+00:00:12,992 --> 00:00:14,534
+Yet a sparrow lands on it,
+
+7
+00:00:14,534 --> 00:00:16,818
+fluffs its feathers, and goes to sleep.
+
+8
+00:00:17,198 --> 00:00:18,859
+Now here's the strange part.
+
+9
+00:00:19,239 --> 00:00:22,118
+On the same street, on the same kind of pole,
+
+10
+00:00:22,118 --> 00:00:25,749
+a hawk lands, spreads its wings, and is killed instantly.
+
+11
+00:00:26,129 --> 00:00:29,656
+Same wire, same voltage, two very different endings.
+
+12
+00:00:30,036 --> 00:00:32,422
+Most people will tell you the reason with
+
+13
+00:00:32,422 --> 00:00:35,035
+total confidence, and most of them are wrong.
+
+14
+00:00:35,415 --> 00:00:39,571
+Electricity is surrounded by things everybody knows that turn out
+
+15
+00:00:39,571 --> 00:00:41,901
+to be half true, or not true at all.
+
+16
+00:00:42,281 --> 00:00:45,254
+So today we're going to test six of the most
+
+17
+00:00:45,254 --> 00:00:49,020
+common electricity myths, one by one, with real numbers.
+
+18
+00:00:49,400 --> 00:00:52,383
+For each one: the claim, the test, and the verdict.
+
+19
+00:00:52,763 --> 00:00:55,013
+And by the end, you'll know exactly why
+
+20
+00:00:55,013 --> 00:00:57,264
+the sparrow lives and the hawk doesn't.
+
+21
+00:00:58,217 --> 00:00:59,315
+Myth number one.
+
+22
+00:00:59,695 --> 00:01:02,506
+Birds don't get shocked because their feet are
+
+23
+00:01:02,506 --> 00:01:05,615
+insulated, or because they're too small to conduct.
+
+24
+00:01:05,995 --> 00:01:09,313
+It sounds reasonable, but a bird's feet are not rubber.
+
+25
+00:01:09,694 --> 00:01:12,025
+They're living tissue, full of salty
+
+26
+00:01:12,025 --> 00:01:14,797
+fluid, and salty fluid conducts quite well.
+
+27
+00:01:15,177 --> 00:01:17,899
+So the bird is not protected by what it's made of.
+
+28
+00:01:18,279 --> 00:01:21,424
+To understand what really protects it, you need
+
+29
+00:01:21,424 --> 00:01:24,898
+the single most important idea in electrical safety.
+
+30
+00:01:25,277 --> 00:01:28,022
+Voltage is not a property of one point.
+
+31
+00:01:28,402 --> 00:01:31,972
+Voltage is a difference between two points, like the height
+
+32
+00:01:31,972 --> 00:01:35,184
+difference between the top and bottom of a waterfall.
+
+33
+00:01:35,564 --> 00:01:39,434
+Current only flows through something when there's a difference across it.
+
+34
+00:01:39,815 --> 00:01:43,198
+When the bird lands on one wire, both of its feet
+
+35
+00:01:43,198 --> 00:01:47,122
+sit on the same wire, at almost exactly the same voltage.
+
+36
+00:01:47,502 --> 00:01:50,169
+The whole bird rises to seven thousand volts
+
+37
+00:01:50,169 --> 00:01:53,370
+along with the wire, but there's almost no difference
+
+38
+00:01:53,370 --> 00:01:55,860
+between its left foot and its right foot.
+
+39
+00:01:56,240 --> 00:01:58,406
+No difference, no push, no current.
+
+40
+00:01:59,350 --> 00:02:02,184
+But almost isn't zero, so let's calculate it.
+
+41
+00:02:02,564 --> 00:02:06,501
+A typical aluminium distribution conductor has a resistance
+
+42
+00:02:06,501 --> 00:02:09,584
+of roughly two tenths of an ohm per kilometre.
+
+43
+00:02:09,964 --> 00:02:12,850
+Say it's carrying two hundred amps on a busy evening.
+
+44
+00:02:13,230 --> 00:02:16,014
+The bird's feet are about five centimetres apart.
+
+45
+00:02:16,394 --> 00:02:19,283
+Over five centimetres of wire, the resistance
+
+46
+00:02:19,283 --> 00:02:21,482
+is about ten millionths of an ohm.
+
+47
+00:02:21,862 --> 00:02:25,616
+Multiply by two hundred amps, and the voltage between the
+
+48
+00:02:25,616 --> 00:02:28,723
+bird's feet is about two thousandths of a volt.
+
+49
+00:02:29,103 --> 00:02:30,080
+Two millivolts.
+
+50
+00:02:30,460 --> 00:02:34,034
+A single AA battery is seven hundred times stronger.
+
+51
+00:02:34,414 --> 00:02:36,903
+And the wire is a far better path than the
+
+52
+00:02:36,903 --> 00:02:39,683
+bird, so the current simply stays in the metal.
+
+53
+00:02:40,063 --> 00:02:44,301
+This is also why line workers can do something that sounds insane.
+
+54
+00:02:44,681 --> 00:02:49,825
+On high voltage lines, specially trained crews are flown in by helicopter,
+
+55
+00:02:49,825 --> 00:02:55,380
+wearing conductive suits, and they bond themselves directly to a live conductor.
+
+56
+00:02:55,760 --> 00:02:58,513
+Once they're at the same voltage as the wire,
+
+57
+00:02:58,513 --> 00:03:01,086
+they can work on it with their bare hands.
+
+58
+00:03:01,466 --> 00:03:04,718
+They're doing exactly what the sparrow does, on purpose.
+
+59
+00:03:05,683 --> 00:03:07,291
+So what went wrong for the hawk?
+
+60
+00:03:07,671 --> 00:03:09,884
+A large raptor can have a wingspan of
+
+61
+00:03:09,884 --> 00:03:11,805
+more than one and a half metres.
+
+62
+00:03:12,185 --> 00:03:15,899
+On many older poles, two wires sit closer together than
+
+63
+00:03:15,899 --> 00:03:19,613
+that, or a wire sits close to a grounded metal bracket.
+
+64
+00:03:19,993 --> 00:03:22,281
+When a big bird lands and spreads its
+
+65
+00:03:22,281 --> 00:03:24,690
+wings, it can touch two points at once.
+
+66
+00:03:25,070 --> 00:03:28,022
+Now there is a difference across its body, thousands
+
+67
+00:03:28,022 --> 00:03:30,863
+of volts of it, and current goes straight through.
+
+68
+00:03:31,243 --> 00:03:33,317
+Wet feathers make it even worse.
+
+69
+00:03:33,697 --> 00:03:34,852
+This is not rare.
+
+70
+00:03:35,232 --> 00:03:38,770
+A 2014 study estimated that in the United States
+
+71
+00:03:38,770 --> 00:03:42,669
+alone, somewhere between about one million and eleven
+
+72
+00:03:42,669 --> 00:03:46,857
+million birds are electrocuted on power lines every year.
+
+73
+00:03:47,237 --> 00:03:51,839
+That's why utilities now build what engineers call avian safe poles.
+
+74
+00:03:52,219 --> 00:03:56,303
+American guidelines recommend about sixty inches, roughly one
+
+75
+00:03:56,303 --> 00:04:00,058
+and a half metres, between conductors where eagles live.
+
+76
+00:04:00,438 --> 00:04:03,539
+Where that isn't possible, they add plastic covers
+
+77
+00:04:03,539 --> 00:04:05,971
+over the wires and perch guards on top.
+
+78
+00:04:06,351 --> 00:04:07,990
+So, verdict on myth one.
+
+79
+00:04:08,370 --> 00:04:10,003
+Birds are not insulated.
+
+80
+00:04:10,383 --> 00:04:13,910
+They're safe only while they touch one wire, and nothing else.
+
+81
+00:04:14,290 --> 00:04:14,862
+Myth.
+
+82
+00:04:15,817 --> 00:04:19,027
+Myth number two is something even electricians say.
+
+83
+00:04:19,407 --> 00:04:22,802
+Electricity always takes the path of least resistance.
+
+84
+00:04:23,182 --> 00:04:27,430
+It sounds like physics, and it leads people to a dangerous conclusion.
+
+85
+00:04:27,810 --> 00:04:30,977
+If there's a better path nearby, like a metal pipe
+
+86
+00:04:30,977 --> 00:04:34,578
+or a ground wire, then surely nothing will go through me.
+
+87
+00:04:34,958 --> 00:04:35,985
+Let's test it.
+
+88
+00:04:36,365 --> 00:04:41,449
+Imagine two paths side by side, both connected across the same voltage.
+
+89
+00:04:41,829 --> 00:04:43,754
+One path has a resistance of
+
+90
+00:04:43,754 --> 00:04:45,944
+one ohm, the other has ten ohms.
+
+91
+00:04:46,324 --> 00:04:48,936
+If electricity only took the easiest path,
+
+92
+00:04:48,936 --> 00:04:51,245
+the ten ohm path would carry nothing.
+
+93
+00:04:51,625 --> 00:04:53,106
+But that's not what happens.
+
+94
+00:04:53,486 --> 00:04:55,749
+Each path gets a current equal to
+
+95
+00:04:55,749 --> 00:04:58,612
+the voltage divided by its own resistance.
+
+96
+00:04:58,992 --> 00:05:02,441
+The one ohm path carries about ninety one percent of the
+
+97
+00:05:02,441 --> 00:05:06,315
+current, and the ten ohm path still carries about nine percent.
+
+98
+00:05:06,695 --> 00:05:09,642
+Electricity takes every available path, in
+
+99
+00:05:09,642 --> 00:05:12,109
+proportion to how easy each one is.
+
+100
+00:05:12,489 --> 00:05:15,384
+And when the source can push thousands of amps, nine
+
+101
+00:05:15,384 --> 00:05:17,732
+percent of it is more than enough to kill.
+
+102
+00:05:18,112 --> 00:05:21,181
+Verdict: a useful shorthand for designers, but
+
+103
+00:05:21,181 --> 00:05:23,205
+as a safety rule, it's a myth.
+
+104
+00:05:23,585 --> 00:05:26,577
+The right version is: electricity takes all paths,
+
+105
+00:05:26,577 --> 00:05:28,337
+and you might be one of them.
+
+106
+00:05:29,283 --> 00:05:30,448
+Myth number three.
+
+107
+00:05:30,828 --> 00:05:33,412
+It's not the volts that kill you, it's the amps.
+
+108
+00:05:33,792 --> 00:05:38,154
+You'll hear this on every forum about electrical safety, usually
+
+109
+00:05:38,154 --> 00:05:41,710
+followed by someone saying, so high voltage is fine.
+
+110
+00:05:42,090 --> 00:05:43,938
+The first half is actually right.
+
+111
+00:05:44,318 --> 00:05:47,217
+Damage to your body comes from current flowing through it.
+
+112
+00:05:47,597 --> 00:05:49,483
+And the amounts are shockingly small.
+
+113
+00:05:49,863 --> 00:05:54,300
+According to the figures used in American workplace safety training,
+
+114
+00:05:54,300 --> 00:05:56,937
+for a one second shock from hand to foot
+
+115
+00:05:56,937 --> 00:06:00,410
+at sixty hertz, around one milliamp is just a tingle.
+
+116
+00:06:00,790 --> 00:06:05,157
+Somewhere between six and sixteen milliamps, your muscles start to lock.
+
+117
+00:06:05,537 --> 00:06:08,924
+That's called the let go threshold, because above it, your
+
+118
+00:06:08,924 --> 00:06:12,138
+hand can clamp onto the very thing that's shocking you.
+
+119
+00:06:12,518 --> 00:06:15,689
+Above about seventeen milliamps, breathing can stop.
+
+120
+00:06:16,069 --> 00:06:19,747
+And from around one hundred milliamps, the heart can fall
+
+121
+00:06:19,747 --> 00:06:24,122
+into ventricular fibrillation, a chaotic quiver that pumps no blood.
+
+122
+00:06:24,502 --> 00:06:25,820
+One tenth of an amp.
+
+123
+00:06:26,200 --> 00:06:28,846
+A phone charger can deliver twenty times that.
+
+124
+00:06:29,226 --> 00:06:31,971
+So yes, it's the current that does the damage.
+
+125
+00:06:32,351 --> 00:06:33,939
+But that's only half the story.
+
+126
+00:06:34,917 --> 00:06:36,132
+Here's the other half.
+
+127
+00:06:36,512 --> 00:06:38,807
+Current doesn't decide to flow on its own.
+
+128
+00:06:39,187 --> 00:06:42,990
+Voltage pushes it, and your body's resistance pushes back.
+
+129
+00:06:43,370 --> 00:06:47,199
+The current is simply the voltage divided by the resistance.
+
+130
+00:06:47,579 --> 00:06:50,145
+Dry, unbroken skin is a surprisingly
+
+131
+00:06:50,145 --> 00:06:53,475
+good barrier, around one hundred thousand ohms.
+
+132
+00:06:53,855 --> 00:06:56,383
+Touch one hundred and twenty volts with
+
+133
+00:06:56,383 --> 00:06:58,975
+dry hands, and about one milliamp flows.
+
+134
+00:06:59,355 --> 00:07:00,463
+You feel a tingle.
+
+135
+00:07:00,843 --> 00:07:03,554
+Now get your hands wet, and the resistance
+
+136
+00:07:03,554 --> 00:07:05,950
+can fall to around one thousand ohms.
+
+137
+00:07:06,330 --> 00:07:08,717
+Same one hundred and twenty volts, but
+
+138
+00:07:08,717 --> 00:07:11,410
+now about one hundred and twenty milliamps.
+
+139
+00:07:11,790 --> 00:07:13,530
+That's fibrillation territory.
+
+140
+00:07:13,910 --> 00:07:17,702
+And at high voltage, the skin barrier itself breaks down,
+
+141
+00:07:17,702 --> 00:07:21,560
+so the resistance collapses exactly when you need it most.
+
+142
+00:07:21,940 --> 00:07:24,299
+What about the static shock from a door handle?
+
+143
+00:07:24,679 --> 00:07:29,128
+That can be several thousand volts, but there's so little charge behind
+
+144
+00:07:29,128 --> 00:07:32,835
+it that the current lasts only a tiny fraction of a second.
+
+145
+00:07:33,215 --> 00:07:35,214
+Verdict on myth three: half true.
+
+146
+00:07:35,594 --> 00:07:39,835
+Current does the damage, but voltage decides how much current you get.
+
+147
+00:07:40,215 --> 00:07:41,244
+Respect both.
+
+148
+00:07:42,183 --> 00:07:46,192
+Myth number four sounds like the most obvious fact in the world.
+
+149
+00:07:46,573 --> 00:07:48,313
+Water conducts electricity.
+
+150
+00:07:48,693 --> 00:07:49,929
+Here's the surprise.
+
+151
+00:07:50,309 --> 00:07:53,903
+Perfectly pure water is actually a very poor conductor.
+
+152
+00:07:54,283 --> 00:08:00,034
+Laboratories measure it by resistivity, and the theoretical maximum for pure water
+
+153
+00:08:00,034 --> 00:08:04,537
+is eighteen point two million ohms across a one centimetre cube.
+
+154
+00:08:04,917 --> 00:08:08,645
+Electricity in water isn't carried by the water molecules.
+
+155
+00:08:09,025 --> 00:08:12,136
+It's carried by dissolved ions: salts, minerals,
+
+156
+00:08:12,136 --> 00:08:14,738
+and anything else floating around in it.
+
+157
+00:08:15,118 --> 00:08:17,123
+Pure water has almost none of them.
+
+158
+00:08:17,503 --> 00:08:20,781
+Ordinary tap water has enough dissolved minerals to
+
+159
+00:08:20,781 --> 00:08:23,996
+conduct thousands of times better than pure water.
+
+160
+00:08:24,376 --> 00:08:27,011
+Seawater is around a million times better.
+
+161
+00:08:27,391 --> 00:08:31,297
+In fact, ultra pure water is so aggressive at grabbing ions
+
+162
+00:08:31,297 --> 00:08:34,943
+that chip factories use it to rinse silicon wafers, and
+
+163
+00:08:34,943 --> 00:08:39,892
+electronics can even be cooled by circulating deionised water through them.
+
+164
+00:08:40,272 --> 00:08:41,417
+But here's the catch.
+
+165
+00:08:41,797 --> 00:08:45,387
+The moment that pure water touches your skin, a floor,
+
+166
+00:08:45,387 --> 00:08:49,172
+or a bathtub, it dissolves salts and becomes a conductor.
+
+167
+00:08:50,150 --> 00:08:52,208
+So in the real world, there's no
+
+168
+00:08:52,208 --> 00:08:54,889
+such thing as safe water near electricity.
+
+169
+00:08:55,269 --> 00:08:57,743
+And water does something worse than conduct.
+
+170
+00:08:58,123 --> 00:09:00,661
+Remember the skin resistance from the last myth.
+
+171
+00:09:01,041 --> 00:09:04,227
+Wet skin can drop your resistance by a factor of a
+
+172
+00:09:04,227 --> 00:09:08,413
+hundred, and standing in water connects your whole body to ground.
+
+173
+00:09:08,793 --> 00:09:12,234
+That's why bathrooms and kitchens get a special device.
+
+174
+00:09:12,614 --> 00:09:15,503
+In North America it's called a ground fault
+
+175
+00:09:15,503 --> 00:09:19,573
+circuit interrupter, and in Europe a residual current device.
+
+176
+00:09:19,953 --> 00:09:22,199
+It compares the current going out on one
+
+177
+00:09:22,199 --> 00:09:24,828
+wire with the current coming back on the other.
+
+178
+00:09:25,208 --> 00:09:27,547
+If a few milliamps go missing, they must
+
+179
+00:09:27,547 --> 00:09:30,170
+be leaking through something else, maybe you.
+
+180
+00:09:30,550 --> 00:09:34,853
+A North American bathroom unit is designed to trip at around five
+
+181
+00:09:34,853 --> 00:09:39,156
+milliamps, below the let go threshold, in a fraction of a second.
+
+182
+00:09:39,536 --> 00:09:41,720
+Verdict on myth four: technically a
+
+183
+00:09:41,720 --> 00:09:44,269
+myth, because pure water is an insulator.
+
+184
+00:09:44,649 --> 00:09:47,619
+But in practice, treat every drop of water as a
+
+185
+00:09:47,619 --> 00:09:51,209
+conductor, because by the time it reaches you, it is one.
+
+186
+00:09:52,183 --> 00:09:53,452
+Myth number five.
+
+187
+00:09:53,832 --> 00:09:57,111
+If you're in a car during a thunderstorm, you're safe
+
+188
+00:09:57,111 --> 00:10:00,451
+because the rubber tyres insulate you from the ground.
+
+189
+00:10:00,831 --> 00:10:02,387
+Let's test it with numbers.
+
+190
+00:10:02,767 --> 00:10:04,960
+A lightning bolt has just crossed a few
+
+191
+00:10:04,960 --> 00:10:07,097
+kilometres of air to reach the ground.
+
+192
+00:10:07,477 --> 00:10:09,045
+Air is a very good insulator,
+
+193
+00:10:09,045 --> 00:10:11,240
+and the bolt punched straight through it.
+
+194
+00:10:11,620 --> 00:10:14,695
+A few centimetres of rubber are not going to stop it.
+
+195
+00:10:15,075 --> 00:10:16,460
+So what does protect you?
+
+196
+00:10:16,840 --> 00:10:18,503
+The metal body of the car.
+
+197
+00:10:18,883 --> 00:10:20,727
+When lightning hits a car, it
+
+198
+00:10:20,727 --> 00:10:23,493
+usually strikes the antenna or the roofline.
+
+199
+00:10:23,873 --> 00:10:27,264
+The current spreads through the outer metal shell, flows
+
+200
+00:10:27,264 --> 00:10:30,120
+down around the passengers, and then jumps from
+
+201
+00:10:30,120 --> 00:10:32,798
+the body or through the tyres to the ground.
+
+202
+00:10:33,178 --> 00:10:36,434
+Metal is a far easier path than the people inside,
+
+203
+00:10:36,434 --> 00:10:39,562
+so almost all of the current stays in the shell.
+
+204
+00:10:39,942 --> 00:10:43,120
+The tyres often get damaged, the electronics can
+
+205
+00:10:43,120 --> 00:10:46,169
+be fried, and the rear windscreen can shatter.
+
+206
+00:10:46,549 --> 00:10:49,328
+But the people inside, with the windows closed
+
+207
+00:10:49,328 --> 00:10:52,225
+and their hands off the metal, are usually fine.
+
+208
+00:10:53,183 --> 00:10:55,217
+This has an important consequence.
+
+209
+00:10:55,597 --> 00:10:58,094
+If the protection comes from the metal shell,
+
+210
+00:10:58,094 --> 00:11:00,917
+then anything without a metal shell doesn't get it.
+
+211
+00:11:01,297 --> 00:11:05,582
+A soft top convertible, a motorbike, a bicycle, or a golf
+
+212
+00:11:05,582 --> 00:11:09,794
+cart offers no real shelter at all, rubber tyres or not.
+
+213
+00:11:10,174 --> 00:11:12,180
+The same idea protects aircraft.
+
+214
+00:11:12,560 --> 00:11:16,288
+Airliners are struck by lightning surprisingly often, and
+
+215
+00:11:16,288 --> 00:11:19,695
+the current runs along the conductive skin from nose
+
+216
+00:11:19,695 --> 00:11:22,009
+to tail and out into the air again.
+
+217
+00:11:22,389 --> 00:11:24,255
+And the same idea is behind
+
+218
+00:11:24,255 --> 00:11:27,187
+the helicopter line workers we met earlier.
+
+219
+00:11:27,567 --> 00:11:31,221
+A closed conductive shell keeps the inside at one voltage,
+
+220
+00:11:31,221 --> 00:11:34,565
+so there's no difference across anyone sitting in it.
+
+221
+00:11:34,945 --> 00:11:37,871
+Engineers call that a Faraday cage, and a
+
+222
+00:11:37,871 --> 00:11:40,797
+car is a rough, imperfect version of one.
+
+223
+00:11:41,177 --> 00:11:42,981
+Verdict on myth five: myth.
+
+224
+00:11:43,361 --> 00:11:45,821
+A hard topped metal car is one of the
+
+225
+00:11:45,821 --> 00:11:48,086
+safer places to be in a storm, but
+
+226
+00:11:48,086 --> 00:11:50,999
+the tyres have almost nothing to do with it.
+
+227
+00:11:51,950 --> 00:11:55,165
+The last myth is the one most likely to kill someone.
+
+228
+00:11:55,545 --> 00:11:58,131
+If a power line is lying on the ground and
+
+229
+00:11:58,131 --> 00:12:00,957
+it isn't sparking or buzzing, it must be dead.
+
+230
+00:12:01,337 --> 00:12:04,589
+After a storm, people walk up to fallen lines to
+
+231
+00:12:04,589 --> 00:12:07,510
+move them off the road, or to take a photo.
+
+232
+00:12:07,890 --> 00:12:09,027
+Here's the problem.
+
+233
+00:12:09,407 --> 00:12:12,516
+A fallen line touching dry ground or asphalt may
+
+234
+00:12:12,516 --> 00:12:16,132
+not draw enough current to trip the protection upstream.
+
+235
+00:12:16,512 --> 00:12:20,529
+So it can sit there completely silent and still fully energised.
+
+236
+00:12:20,909 --> 00:12:25,516
+Some lines are also designed to try reconnecting automatically after a
+
+237
+00:12:25,516 --> 00:12:29,474
+fault, so a dead line can become live again without warning.
+
+238
+00:12:29,853 --> 00:12:34,801
+Safety organisations are clear: you cannot tell whether a line is live
+
+239
+00:12:34,801 --> 00:12:38,564
+by looking at it, so treat every downed line as live.
+
+240
+00:12:38,944 --> 00:12:41,680
+But the danger isn't only in touching the wire.
+
+241
+00:12:42,060 --> 00:12:43,511
+It's in the ground around it.
+
+242
+00:12:44,483 --> 00:12:47,263
+When a live wire touches the ground, current
+
+243
+00:12:47,263 --> 00:12:49,980
+pours out into the soil in every direction.
+
+244
+00:12:50,360 --> 00:12:52,200
+Right at the wire, the ground
+
+245
+00:12:52,200 --> 00:12:54,408
+is at almost the full line voltage.
+
+246
+00:12:54,788 --> 00:12:58,448
+A little further out, it's lower, and further still, lower
+
+247
+00:12:58,448 --> 00:13:01,798
+again, like ripples around a stone dropped in a pond.
+
+248
+00:13:02,178 --> 00:13:05,493
+Safety guidance warns the ground can be energised
+
+249
+00:13:05,493 --> 00:13:08,676
+up to thirty five feet, about ten metres, away.
+
+250
+00:13:09,056 --> 00:13:10,702
+Now think about the bird again.
+
+251
+00:13:11,082 --> 00:13:13,679
+If you walk normally, your feet land on
+
+252
+00:13:13,679 --> 00:13:16,406
+two different rings, maybe a metre apart.
+
+253
+00:13:16,786 --> 00:13:20,156
+Now there's a difference between your left foot and your right
+
+254
+00:13:20,156 --> 00:13:23,099
+foot, and current flows up one leg and down the other.
+
+255
+00:13:23,479 --> 00:13:25,435
+Engineers call this step potential.
+
+256
+00:13:25,815 --> 00:13:28,916
+Livestock are often killed this way, because their
+
+257
+00:13:28,916 --> 00:13:31,226
+front and back legs are so far apart.
+
+258
+00:13:31,606 --> 00:13:34,295
+So the advice is to shuffle away in tiny
+
+259
+00:13:34,295 --> 00:13:37,903
+steps, feet together, never lifting them, keeping both
+
+260
+00:13:37,903 --> 00:13:41,116
+feet at the same voltage, just like the sparrow.
+
+261
+00:13:41,496 --> 00:13:43,922
+And if a line falls on your car, stay
+
+262
+00:13:43,922 --> 00:13:47,240
+inside, call for help, and keep everyone else away.
+
+263
+00:13:47,620 --> 00:13:51,077
+Only if the car is on fire, jump clear with both feet
+
+264
+00:13:51,077 --> 00:13:55,429
+together, without touching the car and the ground at the same time.
+
+265
+00:13:55,809 --> 00:13:58,827
+Verdict on myth six: myth, and a deadly one.
+
+266
+00:13:59,783 --> 00:14:01,869
+Let's put all six side by side.
+
+267
+00:14:02,249 --> 00:14:04,231
+Birds are insulated: myth.
+
+268
+00:14:04,611 --> 00:14:07,273
+They're safe because they touch only one wire.
+
+269
+00:14:07,653 --> 00:14:11,169
+Electricity takes the path of least resistance: myth.
+
+270
+00:14:11,549 --> 00:14:12,881
+It takes every path.
+
+271
+00:14:13,261 --> 00:14:16,084
+It's the amps that kill, not the volts: half true.
+
+272
+00:14:16,464 --> 00:14:18,185
+Voltage decides the amps.
+
+273
+00:14:18,565 --> 00:14:23,140
+Water conducts electricity: pure water doesn't, but real water does.
+
+274
+00:14:23,520 --> 00:14:26,380
+Rubber tyres protect you from lightning: myth.
+
+275
+00:14:26,760 --> 00:14:28,014
+The metal shell does.
+
+276
+00:14:28,394 --> 00:14:31,053
+A quiet downed line is dead: myth, and
+
+277
+00:14:31,053 --> 00:14:33,508
+the most dangerous one on the list.
+
+278
+00:14:33,888 --> 00:14:36,137
+Did you notice that five of those six
+
+279
+00:14:36,137 --> 00:14:38,268
+answers come down to the same idea?
+
+280
+00:14:39,217 --> 00:14:42,896
+Electricity doesn't care how high the voltage is on one point.
+
+281
+00:14:43,276 --> 00:14:45,950
+It only cares about the difference between two
+
+282
+00:14:45,950 --> 00:14:48,739
+points, and about every path that connects them.
+
+283
+00:14:49,119 --> 00:14:52,556
+The sparrow is safe because it has no difference across it.
+
+284
+00:14:52,936 --> 00:14:55,538
+The hawk dies because its wings create one.
+
+285
+00:14:55,918 --> 00:14:58,558
+The line worker in the helicopter is safe
+
+286
+00:14:58,558 --> 00:15:00,821
+for the same reason as the sparrow.
+
+287
+00:15:01,201 --> 00:15:04,803
+And the person walking normally toward a fallen wire is
+
+288
+00:15:04,803 --> 00:15:07,569
+in danger for the same reason as the hawk.
+
+289
+00:15:07,949 --> 00:15:11,440
+Once you start seeing electricity as differences and paths,
+
+290
+00:15:11,440 --> 00:15:13,943
+most of the myths fall apart on their own.
+
+291
+00:15:14,323 --> 00:15:15,505
+Now I'm curious.
+
+292
+00:15:15,885 --> 00:15:18,518
+Which of these six did you believe before today?
+
+293
+00:15:18,898 --> 00:15:21,435
+Tell me in the comments, and if there's an
+
+294
+00:15:21,435 --> 00:15:24,681
+electricity myth you want tested next, write that too.
+
+295
+00:15:25,061 --> 00:15:27,143
+Thanks for watching Inside The Machine.
