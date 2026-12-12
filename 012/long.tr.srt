@@ -1,0 +1,1083 @@
+1
+00:00:00,150 --> 00:00:03,015
+İki köprü, aynı nehir, aynı trafik
+
+2
+00:00:03,015 --> 00:00:05,514
+ve tek bir soru: hangisi daha güçlü?
+
+3
+00:00:05,894 --> 00:00:10,061
+Solda, iki dev halattan sarkan bir asma köprü.
+
+4
+00:00:10,441 --> 00:00:13,411
+Sağda, doğrudan kulelerine uzanan düz halatlarla
+
+5
+00:00:13,411 --> 00:00:16,776
+taşınan eğik askılı bir köprü.
+
+6
+00:00:17,156 --> 00:00:19,058
+Bu tasarımlardan biri dünyadaki en uzun
+
+7
+00:00:19,058 --> 00:00:21,248
+açıklık rekorlarının hepsini elinde tutuyor.
+
+8
+00:00:21,628 --> 00:00:24,425
+Diğeri ise orta açıklıklarda neredeyse her
+
+9
+00:00:24,425 --> 00:00:26,857
+yeni köprü yarışmasını sessizce kazanıyor.
+
+10
+00:00:27,237 --> 00:00:31,355
+Ve 1940'ta bunlardan biri, sert bir esintiden fazlası
+
+11
+00:00:31,355 --> 00:00:35,401
+olmayan bir günde, bir kalabalığın gözü önünde burularak parçalandı.
+
+12
+00:00:35,781 --> 00:00:39,772
+Onları altı rauntta karşı karşıya getireceğiz: rijitlik, açıklık,
+
+13
+00:00:39,772 --> 00:00:44,142
+yapım, maliyet, rüzgâr ve bir halat koptuğunda ne olduğu.
+
+14
+00:00:44,522 --> 00:00:47,740
+Ve sonunda, hangisinin daha güçlü olduğu sorusunun dürüst
+
+15
+00:00:47,740 --> 00:00:51,268
+cevabının çoğu insanın beklediği cevap olmadığını göreceksiniz.
+
+16
+00:00:52,217 --> 00:00:57,251
+Tacoma, Washington, 7 Kasım 1940 sabahı.
+
+17
+00:00:57,631 --> 00:01:01,659
+Yeni Tacoma Narrows Köprüsü açılalı daha dört ay bile olmamış.
+
+18
+00:01:02,039 --> 00:01:05,247
+Ana açıklığı iki bin sekiz yüz fit, o
+
+19
+00:01:05,247 --> 00:01:08,757
+zamanın dünyadaki en uzun asma açıklıklarından biri.
+
+20
+00:01:09,137 --> 00:01:11,274
+Başka bir şeyle de ünlü.
+
+21
+00:01:11,654 --> 00:01:15,104
+Rüzgâr ne zaman artsa tabliyesi uzun dalgalar halinde inip kalkıyor;
+
+22
+00:01:15,104 --> 00:01:19,150
+o kadar ki yerliler ona Dörtnala Giden Gertie diyor.
+
+23
+00:01:19,530 --> 00:01:22,912
+O sabah rüzgâr saatte yaklaşık otuz sekiz mil.
+
+24
+00:01:23,292 --> 00:01:26,811
+Birkaç saat sonra mühendisler yaklaşık kırk iki ölçüyor.
+
+25
+00:01:27,191 --> 00:01:31,635
+Leonard Coatsworth adında bir gazete editörü, kızının köpeği,
+
+26
+00:01:31,635 --> 00:01:35,641
+Tubby adında siyah bir spanyel arka koltukta, köprüden geçiyor.
+
+27
+00:01:36,021 --> 00:01:39,675
+Sonra, saat onu yaklaşık üç geçe, hareket değişiyor.
+
+28
+00:01:40,055 --> 00:01:43,137
+Tabliye aşağı yukarı sekmeyi bırakıp burulmaya başlıyor.
+
+29
+00:01:43,517 --> 00:01:45,861
+Bir kenar yükselirken diğer kenar düşüyor,
+
+30
+00:01:45,861 --> 00:01:48,466
+sonra yer değiştiriyorlar, tekrar tekrar.
+
+31
+00:01:48,846 --> 00:01:51,876
+Coatsworth'ün arabası eğilen yolda kayıyor.
+
+32
+00:01:52,256 --> 00:01:54,322
+Arabayı bırakıp elleri ve
+
+33
+00:01:54,322 --> 00:01:56,387
+dizleri üzerinde kuleye geri sürünüyor.
+
+34
+00:01:56,767 --> 00:01:59,416
+Sonra ne olduğuna geri döneceğiz, çünkü
+
+35
+00:01:59,416 --> 00:02:02,064
+o burulma tüm karşılaştırmanın anahtarı.
+
+36
+00:02:03,017 --> 00:02:06,029
+Her köprünün tek bir işi vardır: tabliyenin
+
+37
+00:02:06,029 --> 00:02:09,778
+ve trafiğin ağırlığını alıp güvenle zemine iletmek.
+
+38
+00:02:10,158 --> 00:02:14,084
+İki köprümüz arasındaki fark, o ağırlığın izlediği yoldur.
+
+39
+00:02:14,464 --> 00:02:16,533
+Bir asma köprüde tabliye, askı
+
+40
+00:02:16,533 --> 00:02:19,543
+denilen ince düşey halatlardan sarkar.
+
+41
+00:02:19,923 --> 00:02:22,774
+Askılar iki büyük ana halatı aşağı çeker.
+
+42
+00:02:23,154 --> 00:02:26,562
+Ana halatlar kulelerin tepesinden geçip ta
+
+43
+00:02:26,562 --> 00:02:29,466
+kıyıya kadar uzanır ve orada ankraj denilen
+
+44
+00:02:29,466 --> 00:02:33,884
+devasa beton ve kaya bloklarına bağlanır.
+
+45
+00:02:34,264 --> 00:02:36,757
+Yani ağırlık aşağı, sonra yukarı, sonra
+
+46
+00:02:36,757 --> 00:02:39,429
+yana gider ve iki uçta zemine girer.
+
+47
+00:02:39,809 --> 00:02:42,858
+Eğik askılı köprüde yol çok daha kısadır.
+
+48
+00:02:43,238 --> 00:02:45,287
+Her halat tabliyeden doğrudan kuleye
+
+49
+00:02:45,287 --> 00:02:47,454
+düz bir çizgi halinde uzanır.
+
+50
+00:02:47,834 --> 00:02:51,147
+Kule yükü doğrudan aşağı, temeline taşır.
+
+51
+00:02:51,527 --> 00:02:53,739
+Ana halat yok, askı yok ve
+
+52
+00:02:53,739 --> 00:02:56,078
+kıyıda dev bir ankraj yok.
+
+53
+00:02:56,458 --> 00:02:59,045
+Aynı hedef, tamamen farklı iki yol.
+
+54
+00:02:59,425 --> 00:03:02,116
+Ve güç, maliyet ve davranıştaki neredeyse
+
+55
+00:03:02,116 --> 00:03:04,398
+her fark bu tek gerçekten kaynaklanır.
+
+56
+00:03:05,350 --> 00:03:08,061
+Önce asma köprüye daha yakından bakalım.
+
+57
+00:03:08,441 --> 00:03:11,702
+Bir ana halat tek parça çelik bir çubuk değildir.
+
+58
+00:03:12,082 --> 00:03:15,588
+Yan yana dizilip yuvarlak bir demet halinde sıkıştırılmış
+
+59
+00:03:15,588 --> 00:03:18,950
+binlerce kurşun kalem inceliğinde çelik telden oluşur.
+
+60
+00:03:19,330 --> 00:03:22,760
+Çelik tel çekildiğinde inanılmaz güçlüdür ve
+
+61
+00:03:22,760 --> 00:03:25,414
+halat çeliği kullanmanın en verimli yoludur, çünkü
+
+62
+00:03:25,414 --> 00:03:29,168
+her tel saf çekme altında çalışır.
+
+63
+00:03:29,548 --> 00:03:32,144
+Yükün altında halat, paraboleye çok
+
+64
+00:03:32,144 --> 00:03:34,677
+yakın düzgün bir eğriye oturur.
+
+65
+00:03:35,057 --> 00:03:37,860
+Ama halat aynı zamanda nehrin ortasına doğru,
+
+66
+00:03:37,860 --> 00:03:41,109
+büyük bir yatay kuvvetle içeri de çeker.
+
+67
+00:03:41,489 --> 00:03:44,081
+O kuvvetin bir yerde durdurulması
+
+68
+00:03:44,081 --> 00:03:46,143
+gerekir ve bu ankrajların işidir.
+
+69
+00:03:46,523 --> 00:03:49,081
+İnsanların inşa ettiği en ağır nesnelerden
+
+70
+00:03:49,081 --> 00:03:51,753
+bazılarıdır ve arkalarında sağlam zemin gerekir.
+
+71
+00:03:52,133 --> 00:03:55,822
+1937'de açılan Golden Gate Köprüsü bu sistemle
+
+72
+00:03:55,822 --> 00:03:59,953
+bin iki yüz seksen metrelik açıklık geçti ve
+
+73
+00:03:59,953 --> 00:04:03,420
+on yıllarca dünyanın en uzun açıklığı oldu.
+
+74
+00:04:03,800 --> 00:04:06,013
+Halatı kalınlaştırın, kuleleri yükseltin
+
+75
+00:04:06,013 --> 00:04:08,284
+ve açıklık büyümeye devam edebilir.
+
+76
+00:04:09,250 --> 00:04:11,011
+Şimdi eğik askılı köprü.
+
+77
+00:04:11,391 --> 00:04:13,001
+Burada yıldız kuledir.
+
+78
+00:04:13,381 --> 00:04:16,861
+Halatlar kuleden farklı yüksekliklerde çıkar ve tabliyeye
+
+79
+00:04:16,861 --> 00:04:20,713
+düzenli aralıklarla iner, bir dizi üçgen oluşturur.
+
+80
+00:04:21,093 --> 00:04:23,363
+Halatlar tepeden bir yelpaze gibi açılıyorsa
+
+81
+00:04:23,363 --> 00:04:25,992
+mühendisler buna yelpaze düzeni der.
+
+82
+00:04:26,372 --> 00:04:28,742
+Bir arpın telleri gibi paralel
+
+83
+00:04:28,742 --> 00:04:30,717
+uzanıyorlarsa buna arp düzeni denir.
+
+84
+00:04:31,097 --> 00:04:32,935
+Her halat tabliyeyi aynı anda hem
+
+85
+00:04:32,935 --> 00:04:34,885
+yukarı hem kuleye doğru çeker.
+
+86
+00:04:35,265 --> 00:04:37,206
+Yukarı yöndeki bileşen ağırlığı taşır.
+
+87
+00:04:37,586 --> 00:04:40,294
+Yana doğru bileşen tabliyeyi sıkıştırır, böylece
+
+88
+00:04:40,294 --> 00:04:43,187
+tabliyenin kendisi uzun bir basınç elemanı olur.
+
+89
+00:04:43,567 --> 00:04:46,741
+Simetrik bir köprüde kulenin
+
+90
+00:04:46,741 --> 00:04:49,676
+solundaki halatlar sağdaki halatları dengeler.
+
+91
+00:04:50,056 --> 00:04:53,752
+Yatay kuvvetler köprünün kendi içinde birbirini
+
+92
+00:04:53,752 --> 00:04:56,507
+götürür, bu yüzden dev ankrajlara gerek kalmaz.
+
+93
+00:04:56,887 --> 00:05:01,596
+Fikir eski, ama ilk modern eğik askılı
+
+94
+00:05:01,596 --> 00:05:05,919
+köprü genellikle 1955 tarihli, yüz seksen iki metre
+
+95
+00:05:05,919 --> 00:05:10,319
+ana açıklıklı İsveç'teki Strömsund Köprüsü kabul edilir.
+
+96
+00:05:11,283 --> 00:05:12,614
+Birinci raunt: rijitlik.
+
+97
+00:05:12,994 --> 00:05:16,870
+Her köprünün ortasına ağır bir kamyonun girdiğini hayal edin.
+
+98
+00:05:17,250 --> 00:05:20,511
+Asma köprüde kamyon birkaç askıya bastırır,
+
+99
+00:05:20,511 --> 00:05:23,465
+askılar da ana halatı aşağı çeker.
+
+100
+00:05:23,845 --> 00:05:25,649
+Ama sarkan bir halat esnektir.
+
+101
+00:05:26,029 --> 00:05:29,436
+Bir noktaya bastırın, tüm eğri biraz şekil değiştirir:
+
+102
+00:05:29,436 --> 00:05:32,963
+yükün altında çöker ve başka bir yerde yükselir.
+
+103
+00:05:33,343 --> 00:05:37,655
+Bu yüzden asma köprünün tabliyesinin yükü dağıtmak için kendi rijitliğine,
+
+104
+00:05:37,655 --> 00:05:41,142
+genellikle derin bir kafes ya da kutu kesite ihtiyacı vardır.
+
+105
+00:05:41,522 --> 00:05:44,690
+Eğik askılı köprüde kamyon, düz halatlarla
+
+106
+00:05:44,690 --> 00:05:47,918
+doğrudan kuleye bağlı bir tabliye üzerinde durur.
+
+107
+00:05:48,297 --> 00:05:51,108
+Düz ve gergin bir halat ancak çeliğin
+
+108
+00:05:51,108 --> 00:05:54,755
+kendisi uzayarak uzayabilir ve çelik pek uzamaz.
+
+109
+00:05:55,135 --> 00:05:57,435
+Bu yüzden aynı kamyonun altında tabliye daha az çöker.
+
+110
+00:05:57,815 --> 00:06:02,316
+Bu, eğik askılı köprülerin, sallanan bir tabliyenin gerçek sorun olduğu
+
+111
+00:06:02,316 --> 00:06:06,817
+demiryolları ve ağır trafik için popüler olmasının ana nedenlerinden biridir.
+
+112
+00:06:07,198 --> 00:06:09,811
+Birinci raunt eğik askılı köprünün.
+
+113
+00:06:10,750 --> 00:06:13,865
+İkinci raunt: açıklık, yani kuleler arasındaki mesafe.
+
+114
+00:06:14,245 --> 00:06:16,463
+Burada skor tablosu hiç de yakın değil.
+
+115
+00:06:16,843 --> 00:06:22,337
+Bugün en uzun asma açıklık, 2022'de açılan iki
+
+116
+00:06:22,337 --> 00:06:27,230
+bin yirmi üç metrelik 1915 Çanakkale Köprüsü.
+
+117
+00:06:27,610 --> 00:06:32,052
+Ondan önce rekoru 1998'den beri bin dokuz yüz
+
+118
+00:06:32,052 --> 00:06:36,414
+doksan bir metreyle Japonya'daki Akashi Kaikyo Köprüsü tutuyordu.
+
+119
+00:06:36,794 --> 00:06:42,555
+En uzun eğik askılı açıklık, Eylül 2025'te açılan bin
+
+120
+00:06:42,555 --> 00:06:47,997
+yüz yetmiş altı metrelik Çin'deki Changtai Yangtze Nehri Köprüsü.
+
+121
+00:06:48,377 --> 00:06:51,331
+2012'de bin yüz dört metreye
+
+122
+00:06:51,331 --> 00:06:54,628
+ulaşan Rusya'daki Russky Köprüsü'nü geçti.
+
+123
+00:06:55,008 --> 00:06:59,220
+Peki eğik askılı köprü neden yaklaşık bir kilometrede takılıp kalıyor?
+
+124
+00:06:59,600 --> 00:07:03,313
+En uzun halatların açıklığın ortasına ulaşması gerekir, bu yüzden kulenin
+
+125
+00:07:03,313 --> 00:07:07,459
+yükselmesi gerekir ya da halatlar giderek daha yatık kalır.
+
+126
+00:07:07,839 --> 00:07:09,850
+Yatık bir halat ağırlığı tutmakta kötüdür
+
+127
+00:07:09,850 --> 00:07:12,990
+ve yana daha sert iter.
+
+128
+00:07:13,370 --> 00:07:16,345
+Tüm bu yana itmeler tabliyede toplanır
+
+129
+00:07:16,345 --> 00:07:19,498
+ve basınç kulenin hemen yanında en büyüktür.
+
+130
+00:07:19,878 --> 00:07:22,844
+Changtai rekoruna ulaşmak için üç yüz elli
+
+131
+00:07:22,844 --> 00:07:25,131
+iki metre yüksekliğinde bir yapıya ihtiyaç duydu.
+
+132
+00:07:25,511 --> 00:07:28,965
+Asma köprü bu sorunları aynı şekilde
+
+133
+00:07:28,965 --> 00:07:31,995
+yaşamaz, çünkü tabliyesi halatlar tarafından
+
+134
+00:07:31,995 --> 00:07:35,085
+sıkıştırılmaz ve ana halatı basitçe kalınlaşabilir.
+
+135
+00:07:35,465 --> 00:07:38,950
+İkinci raunt asma köprünün ve bu bir nakavt.
+
+136
+00:07:39,917 --> 00:07:43,367
+Üçüncü raunt: onları derin suyun üzerine gerçekte nasıl inşa ettiğiniz.
+
+137
+00:07:43,747 --> 00:07:46,489
+Bir asma köprü katı bir sırayla inşa edilir.
+
+138
+00:07:46,869 --> 00:07:49,019
+Önce ankrajlar ve kuleler.
+
+139
+00:07:49,399 --> 00:07:52,613
+Sonra ana halatlar yerinde oluşturulur, çoğu
+
+140
+00:07:52,613 --> 00:07:56,168
+zaman teller boşluk boyunca tek tek ileri
+
+141
+00:07:56,168 --> 00:07:59,518
+geri çekilerek; buna halat örme denir.
+
+142
+00:07:59,898 --> 00:08:02,277
+Ancak halatlar bittiğinde tabliye
+
+143
+00:08:02,277 --> 00:08:04,938
+parçaları kaldırılıp onlara asılabilir.
+
+144
+00:08:05,318 --> 00:08:09,302
+Eğik askılı köprü kulelerinden iki kol gibi büyür.
+
+145
+00:08:09,682 --> 00:08:13,040
+İşçiler her iki yana bir tabliye parçası ekler,
+
+146
+00:08:13,040 --> 00:08:16,581
+bir çift halat bağlar, gerer ve sonraki parçaya geçer.
+
+147
+00:08:16,961 --> 00:08:20,635
+İki tarafı aynı anda inşa etmek kuleyi dengede tutar.
+
+148
+00:08:21,015 --> 00:08:25,237
+Buna dengeli konsol yapım denir ve halatlar hem
+
+149
+00:08:25,237 --> 00:08:30,265
+inşaat sırasında geçici, hem sonrasında kalıcı destek görevi görür.
+
+150
+00:08:30,645 --> 00:08:33,000
+Nehirde iskele yok, halat örme yok
+
+151
+00:08:33,000 --> 00:08:35,616
+ve beklenecek bir ankraj yok.
+
+152
+00:08:35,996 --> 00:08:38,711
+Üçüncü raunt eğik askılı köprünün.
+
+153
+00:08:39,650 --> 00:08:40,876
+Dördüncü raunt: maliyet.
+
+154
+00:08:41,256 --> 00:08:45,071
+Kısa geçişlerde basit kirişler kolayca kazanır.
+
+155
+00:08:45,451 --> 00:08:47,850
+En uzun geçişlerde asma
+
+156
+00:08:47,850 --> 00:08:51,049
+köprü tek gerçekçi seçenektir.
+
+157
+00:08:51,429 --> 00:08:54,403
+Ama arada, birkaç yüz metreden yaklaşık bir
+
+158
+00:08:54,403 --> 00:08:57,564
+kilometreye kadar, büyük bir orta alan vardır.
+
+159
+00:08:57,944 --> 00:09:00,883
+O aralıkta kiriş köprü imkânsız derecede ağırlaşmak
+
+160
+00:09:00,883 --> 00:09:04,672
+zorunda kalır, asma köprü ise pek ihtiyaç
+
+161
+00:09:04,672 --> 00:09:08,266
+duymadığı ana halatlara ve ankrajlara para öder.
+
+162
+00:09:08,646 --> 00:09:12,049
+Eğik askılı köprü bu boşluğu neredeyse mükemmel doldurur.
+
+163
+00:09:12,429 --> 00:09:14,881
+Daha az halat çeliği kullanır, ankraj
+
+164
+00:09:14,881 --> 00:09:18,237
+gerektirmez ve parça parça inşa edilebilir.
+
+165
+00:09:18,617 --> 00:09:21,280
+Bu yüzden bugün yükselen yeni bir nehir
+
+166
+00:09:21,280 --> 00:09:24,580
+geçişi gördüğünüzde, eğik askılı olma ihtimali yüksektir.
+
+167
+00:09:24,960 --> 00:09:27,437
+Üç, beş ya da sekiz yüz metrelik açıklıklardır
+
+168
+00:09:27,437 --> 00:09:31,213
+ve bu tasarım tam da orada parlar.
+
+169
+00:09:31,593 --> 00:09:34,251
+Dördüncü raunt eğik askılı köprünün.
+
+170
+00:09:34,631 --> 00:09:36,802
+Yani dört rauntun sonunda skor üçe bir.
+
+171
+00:09:37,182 --> 00:09:41,248
+Ama sonraki raunt, köprü mühendisliğini sonsuza dek değiştiren raunt.
+
+172
+00:09:42,217 --> 00:09:43,519
+Beşinci raunt: rüzgâr.
+
+173
+00:09:43,899 --> 00:09:47,090
+Tacoma'ya dönelim, Kasım 1940.
+
+174
+00:09:47,470 --> 00:09:49,916
+Köprünün çok narin bir tabliyesi vardı; derin, açık
+
+175
+00:09:49,916 --> 00:09:53,199
+bir kafes yerine sığ, dolu bir kiriş.
+
+176
+00:09:53,579 --> 00:09:56,100
+Zarif, hafif ve ucuzdu, ama aynı
+
+177
+00:09:56,100 --> 00:09:59,125
+zamanda çok esnekti, özellikle burulmada.
+
+178
+00:09:59,505 --> 00:10:03,326
+O sabah burulma başladığında tehlikeli bir şey oldu.
+
+179
+00:10:03,706 --> 00:10:07,369
+Tabliye dönerken rüzgâr ona biraz farklı bir açıyla
+
+180
+00:10:07,369 --> 00:10:10,972
+çarptı ve hava onu aynı yönde daha da itti.
+
+181
+00:10:11,352 --> 00:10:13,735
+Her salınım bir sonrakine enerji verdi.
+
+182
+00:10:14,115 --> 00:10:16,896
+Mühendisler bugün buna aeroelastik çırpınma diyor.
+
+183
+00:10:17,276 --> 00:10:19,939
+Rüzgâr güçlü olduğu için değil; köprü
+
+184
+00:10:19,939 --> 00:10:23,472
+ve rüzgâr yapıya karşı birlikte çalıştığı için.
+
+185
+00:10:23,852 --> 00:10:27,914
+Tanıklar yolun bir yanda, sonra diğer yanda yirmi sekiz
+
+186
+00:10:27,914 --> 00:10:31,715
+fite kadar, kırk beş dereceye varan açılarla eğildiğini gördü.
+
+187
+00:10:32,095 --> 00:10:36,127
+Saat on biri iki geçe, orta açıklığın yaklaşık
+
+188
+00:10:36,127 --> 00:10:39,776
+altı yüz fit uzunluğundaki bir bölümü koparak suya düştü.
+
+189
+00:10:40,156 --> 00:10:42,317
+On biri on geçe her şey bitmişti.
+
+190
+00:10:42,697 --> 00:10:45,048
+Leonard Coatsworth köprüden çıkmayı başarmıştı.
+
+191
+00:10:45,428 --> 00:10:48,198
+Arabası ve Tubby onunla birlikte suya düştü.
+
+192
+00:10:48,578 --> 00:10:51,474
+Hiç kimse ölmedi, ama bu çöküş şimdiye kadar
+
+193
+00:10:51,474 --> 00:10:54,634
+çekilmiş en ünlü mühendislik hatası filmi oldu.
+
+194
+00:10:55,583 --> 00:10:59,138
+Tacoma, mühendisleri köprüleri sadece mesnetler üzerindeki ağırlıklar değil,
+
+195
+00:10:59,138 --> 00:11:02,215
+hareket eden havadaki nesneler olarak görmeye zorladı.
+
+196
+00:11:02,595 --> 00:11:06,767
+O zamandan beri neredeyse her büyük uzun açıklıklı köprü, inşa
+
+197
+00:11:06,767 --> 00:11:10,256
+edilmeden önce rüzgâr tünelinde ölçekli model olarak test ediliyor.
+
+198
+00:11:10,636 --> 00:11:12,104
+Tabliyelerin şekli de değişti.
+
+199
+00:11:12,484 --> 00:11:17,589
+Birçok asma köprü artık sivri kenarlı, yere yatırılmış bir
+
+200
+00:11:17,589 --> 00:11:21,417
+uçak kanadına biraz benzeyen aerodinamik çelik kutular kullanıyor; böylece
+
+201
+00:11:21,417 --> 00:11:25,783
+hava büyük girdaplar halinde kopmak yerine etraflarından düzgünce akıyor.
+
+202
+00:11:26,163 --> 00:11:27,846
+Peki rüzgâr rauntunu kim kazanıyor?
+
+203
+00:11:28,226 --> 00:11:32,137
+Eğik askılı köprü avantajlı başlar: üçgenleri
+
+204
+00:11:32,137 --> 00:11:35,922
+tabliyeyi burulmada çok daha rijit yapar, özellikle
+
+205
+00:11:35,922 --> 00:11:38,886
+halatlar tabliyenin iki kenarına da bağlandığında.
+
+206
+00:11:39,266 --> 00:11:41,096
+Ama kendine has bir rüzgâr sorunu var.
+
+207
+00:11:41,476 --> 00:11:45,195
+Uzun ve ince halatları, su halattan aşağı akıp
+
+208
+00:11:45,195 --> 00:11:49,252
+şeklini değiştirdiğinde, rüzgâr ve yağmurda titremeye başlayabilir.
+
+209
+00:11:49,632 --> 00:11:53,390
+Mühendisler bununla dokulu halat yüzeyleri, tabliyeye yakın küçük
+
+210
+00:11:53,390 --> 00:11:57,544
+sönümleyiciler ve halatları birbirine bağlayan çapraz bağlarla mücadele ediyor.
+
+211
+00:11:57,924 --> 00:12:02,066
+Burulmaya karşı rijitlikte eğik askılı köprü üstün.
+
+212
+00:12:02,446 --> 00:12:04,923
+Ama en uzun açıklıklarda iyi şekillendirilmiş bir
+
+213
+00:12:04,923 --> 00:12:07,159
+asma köprü tabliyesi aynı derecede güvenli olabilir.
+
+214
+00:12:07,539 --> 00:12:12,141
+Beşinci raunt berabere, 1940'ta yazılmış bir dersle.
+
+215
+00:12:13,083 --> 00:12:15,939
+Altıncı raunt: bir halat koptuğunda ne olur?
+
+216
+00:12:16,319 --> 00:12:18,973
+Eğik askılı bir köprüde onlarca hatta
+
+217
+00:12:18,973 --> 00:12:21,566
+yüzlerce ayrı askı halatı vardır.
+
+218
+00:12:21,946 --> 00:12:25,709
+Tasarımcılar genellikle köprünün bunlardan birini kaybetmeye dayanabildiğini, yükün
+
+219
+00:12:25,709 --> 00:12:29,303
+tabliye üzerinden komşu halatlara aktarıldığını kontrol eder.
+
+220
+00:12:29,683 --> 00:12:32,879
+Asma köprüde hikâye iki parçalıdır.
+
+221
+00:12:33,259 --> 00:12:35,681
+Tek bir askıyı kaybetmek genellikle yerel bir
+
+222
+00:12:35,681 --> 00:12:38,373
+sorundur, tıpkı bir eğik askıyı kaybetmek gibi.
+
+223
+00:12:38,753 --> 00:12:41,361
+Ama sonuçta her şey iki ana
+
+224
+00:12:41,361 --> 00:12:44,096
+halattan sarkar ve bunlar değiştirilemez.
+
+225
+00:12:44,476 --> 00:12:47,667
+Bu bir zayıflık gibi görünüyor ama ana
+
+226
+00:12:47,667 --> 00:12:50,926
+halatın ne olduğunu hatırlayın: binlerce ayrı tel.
+
+227
+00:12:51,306 --> 00:12:54,886
+Birkaç tel paslanıp kopsa bile geri kalanlar işini
+
+228
+00:12:54,886 --> 00:12:58,736
+sürdürür ve halat büyük bir güvenlik payıyla tasarlanır.
+
+229
+00:12:59,116 --> 00:13:03,679
+Asıl risk demetin içindeki yavaş, gizli korozyondur; bu yüzden
+
+230
+00:13:03,679 --> 00:13:07,891
+mühendisler artık eski halatları açıp telleri muayene ediyor,
+
+231
+00:13:07,891 --> 00:13:11,893
+hatta nemi dışarıda tutmak için içlerinden kuru hava üflüyor.
+
+232
+00:13:12,273 --> 00:13:14,968
+İki tasarım da kendi yolunda yedekli.
+
+233
+00:13:15,348 --> 00:13:19,125
+Eğik askılı köprü riski birçok halata,
+
+234
+00:13:19,125 --> 00:13:22,841
+asma köprü ise binlerce tele yayar.
+
+235
+00:13:23,221 --> 00:13:27,629
+Altıncı raunt da berabere, yeter ki birileri onları muayene etmeye devam etsin.
+
+236
+00:13:28,583 --> 00:13:30,744
+Tüm dövüşü tek bir karta koyalım.
+
+237
+00:13:31,124 --> 00:13:32,703
+Rijitlik: eğik askılı.
+
+238
+00:13:33,083 --> 00:13:35,965
+Açıklık: asma, neredeyse bir kilometre farkla.
+
+239
+00:13:36,345 --> 00:13:38,052
+Yapım: eğik askılı.
+
+240
+00:13:38,432 --> 00:13:40,946
+Orta aralıkta maliyet: eğik askılı.
+
+241
+00:13:41,326 --> 00:13:44,412
+Rüzgâr: Tacoma'da öğrendiklerimiz sayesinde berabere.
+
+242
+00:13:44,792 --> 00:13:48,313
+Kopan halatlar: köprü muayene edilirse berabere.
+
+243
+00:13:48,693 --> 00:13:52,424
+Sayıyla eğik askılı köprü üçe bir kazanıyor.
+
+244
+00:13:52,804 --> 00:13:56,640
+Ama asma köprünün kazandığı tek raunt hakkında bir şeye dikkat edin.
+
+245
+00:13:57,020 --> 00:14:00,766
+Diğer köprünün yarışamadığı tek raunt o.
+
+246
+00:14:01,146 --> 00:14:02,941
+Yaklaşık bin iki yüz elli metrenin
+
+247
+00:14:02,941 --> 00:14:06,099
+ötesinde hiç eğik askılı seçenek yok.
+
+248
+00:14:06,479 --> 00:14:09,724
+Yani skor kartı size çoğu zaman hangi köprünün daha
+
+249
+00:14:09,724 --> 00:14:12,320
+iyi olduğunu söyler ama hangisinin daha güçlü olduğunu söylemez.
+
+250
+00:14:13,283 --> 00:14:14,686
+Peki hangisi daha güçlü?
+
+251
+00:14:15,066 --> 00:14:18,893
+İşte dürüst mühendislik cevabı: hiçbiri, çünkü
+
+252
+00:14:18,893 --> 00:14:21,106
+güç köprü tipinin bir özelliği değildir.
+
+253
+00:14:21,486 --> 00:14:25,153
+Bugün trafiğe açılan her köprü, şekli ne olursa
+
+254
+00:14:25,153 --> 00:14:29,499
+olsun yüklerini büyük bir güvenlik payıyla taşıyacak şekilde tasarlanır.
+
+255
+00:14:29,879 --> 00:14:32,673
+Asıl soru, belirli bir mesafede
+
+256
+00:14:32,673 --> 00:14:35,596
+yükü hangisinin en verimli taşıdığıdır.
+
+257
+00:14:35,976 --> 00:14:39,228
+Yaklaşık bir kilometreye kadar eğik askılı köprü genellikle
+
+258
+00:14:39,228 --> 00:14:42,415
+daha rijit, daha ucuz ve daha hızlı inşa edilir.
+
+259
+00:14:42,795 --> 00:14:45,778
+Bunun ötesinde, devam edebildiğini
+
+260
+00:14:45,778 --> 00:14:48,063
+bildiğimiz tek tasarım asma köprüdür.
+
+261
+00:14:48,443 --> 00:14:49,693
+Ya Dörtnala Giden Gertie?
+
+262
+00:14:50,073 --> 00:14:52,744
+Çoğu insanın hayal ettiği şekilde zayıf değildi.
+
+263
+00:14:53,124 --> 00:14:55,365
+Henüz kimse onun hareket eden havada
+
+264
+00:14:55,365 --> 00:14:57,377
+nasıl davranacağını sormadığı için çöktü.
+
+265
+00:14:57,757 --> 00:15:02,015
+Yerine yapılan köprü 1950'de derin, açık, rijit bir kafes
+
+266
+00:15:02,015 --> 00:15:07,244
+tabliyeyle açıldı ve bugün hâlâ Narrows boğazında trafik taşıyor.
+
+267
+00:15:07,624 --> 00:15:09,243
+Şimdi sizden duymak istiyorum.
+
+268
+00:15:09,623 --> 00:15:12,695
+Yakınınızdaki en etkileyici köprü hangisi ve şeklinden asma
+
+269
+00:15:12,695 --> 00:15:16,393
+mı yoksa eğik askılı mı olduğunu anlayabiliyor musunuz?
+
+270
+00:15:16,773 --> 00:15:18,123
+Yorumlara yazın.
+
+271
+00:15:18,503 --> 00:15:20,585
+Inside The Machine'i izlediğiniz için teşekkürler.

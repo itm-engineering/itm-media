@@ -1,0 +1,1083 @@
+1
+00:00:00,150 --> 00:00:03,015
+Two bridges, the same river, the same traffic,
+
+2
+00:00:03,015 --> 00:00:05,514
+and one question: which one is stronger?
+
+3
+00:00:05,894 --> 00:00:10,061
+On the left, a suspension bridge, hanging from two giant cables.
+
+4
+00:00:10,441 --> 00:00:13,411
+On the right, a cable-stayed bridge, held up
+
+5
+00:00:13,411 --> 00:00:16,776
+by straight cables running directly to its towers.
+
+6
+00:00:17,156 --> 00:00:19,058
+One of these designs holds every
+
+7
+00:00:19,058 --> 00:00:21,248
+record for the longest span on Earth.
+
+8
+00:00:21,628 --> 00:00:24,425
+The other one is quietly winning almost every
+
+9
+00:00:24,425 --> 00:00:26,857
+new bridge contest in the middle range.
+
+10
+00:00:27,237 --> 00:00:31,355
+And in 1940, one of them twisted itself apart in front of
+
+11
+00:00:31,355 --> 00:00:35,401
+a crowd, on a day with nothing more than a stiff breeze.
+
+12
+00:00:35,781 --> 00:00:39,772
+We're going to put them head to head in six rounds: stiffness,
+
+13
+00:00:39,772 --> 00:00:44,142
+span, construction, cost, wind and what happens when a cable breaks.
+
+14
+00:00:44,522 --> 00:00:47,740
+And at the end, you'll see why the honest answer to
+
+15
+00:00:47,740 --> 00:00:51,268
+which one is stronger is not the one most people expect.
+
+16
+00:00:52,217 --> 00:00:57,251
+Tacoma, Washington, the morning of November seventh, 1940.
+
+17
+00:00:57,631 --> 00:01:01,659
+The new Tacoma Narrows Bridge has been open for barely four months.
+
+18
+00:01:02,039 --> 00:01:05,247
+Its main span is twenty eight hundred feet long, one
+
+19
+00:01:05,247 --> 00:01:08,757
+of the longest suspension spans in the world at the time.
+
+20
+00:01:09,137 --> 00:01:11,274
+It is also famous for something else.
+
+21
+00:01:11,654 --> 00:01:15,104
+Its deck rises and falls in long waves whenever the
+
+22
+00:01:15,104 --> 00:01:19,150
+wind picks up, so much that locals call it Galloping Gertie.
+
+23
+00:01:19,530 --> 00:01:22,912
+That morning, the wind is about thirty eight miles per hour.
+
+24
+00:01:23,292 --> 00:01:26,811
+A few hours later, engineers measure around forty two.
+
+25
+00:01:27,191 --> 00:01:31,635
+A newspaper editor named Leonard Coatsworth is driving across with his
+
+26
+00:01:31,635 --> 00:01:35,641
+daughter's dog, a black spaniel called Tubby, in the back seat.
+
+27
+00:01:36,021 --> 00:01:39,675
+Then, at about three minutes past ten, the motion changes.
+
+28
+00:01:40,055 --> 00:01:43,137
+The deck stops bouncing up and down and starts to twist.
+
+29
+00:01:43,517 --> 00:01:45,861
+One edge rises while the other edge
+
+30
+00:01:45,861 --> 00:01:48,466
+drops, then they swap, again and again.
+
+31
+00:01:48,846 --> 00:01:51,876
+Coatsworth's car slides across the tilting road.
+
+32
+00:01:52,256 --> 00:01:54,322
+He abandons it and crawls back to
+
+33
+00:01:54,322 --> 00:01:56,387
+the tower on his hands and knees.
+
+34
+00:01:56,767 --> 00:01:59,416
+We'll come back to what happened next, because
+
+35
+00:01:59,416 --> 00:02:02,064
+that twist is the key to the whole comparison.
+
+36
+00:02:03,017 --> 00:02:06,029
+Every bridge has one job: take the weight of the
+
+37
+00:02:06,029 --> 00:02:09,778
+deck and the traffic, and deliver it safely into the ground.
+
+38
+00:02:10,158 --> 00:02:14,084
+The difference between our two bridges is the path that weight takes.
+
+39
+00:02:14,464 --> 00:02:16,533
+In a suspension bridge, the deck
+
+40
+00:02:16,533 --> 00:02:19,543
+hangs from thin vertical cables called hangers.
+
+41
+00:02:19,923 --> 00:02:22,774
+The hangers pull down on two huge main cables.
+
+42
+00:02:23,154 --> 00:02:26,562
+The main cables drape over the tops of the towers and
+
+43
+00:02:26,562 --> 00:02:29,466
+run all the way back to the shore, where they
+
+44
+00:02:29,466 --> 00:02:33,884
+are tied into enormous blocks of concrete and rock called anchorages.
+
+45
+00:02:34,264 --> 00:02:36,757
+So the weight travels down, then up, then
+
+46
+00:02:36,757 --> 00:02:39,429
+sideways, then into the ground at both ends.
+
+47
+00:02:39,809 --> 00:02:42,858
+In a cable-stayed bridge, the path is much shorter.
+
+48
+00:02:43,238 --> 00:02:45,287
+Each cable runs in a straight line
+
+49
+00:02:45,287 --> 00:02:47,454
+from the deck directly to the tower.
+
+50
+00:02:47,834 --> 00:02:51,147
+The tower carries the load straight down into its foundation.
+
+51
+00:02:51,527 --> 00:02:53,739
+There's no main cable, no hangers,
+
+52
+00:02:53,739 --> 00:02:56,078
+and no giant anchorage on the shore.
+
+53
+00:02:56,458 --> 00:02:59,045
+Same goal, two completely different routes.
+
+54
+00:02:59,425 --> 00:03:02,116
+And almost every difference in strength, cost
+
+55
+00:03:02,116 --> 00:03:04,398
+and behavior comes from that one fact.
+
+56
+00:03:05,350 --> 00:03:08,061
+Let's look closer at the suspension bridge first.
+
+57
+00:03:08,441 --> 00:03:11,702
+A main cable is not one solid bar of steel.
+
+58
+00:03:12,082 --> 00:03:15,588
+It is thousands of pencil-thin steel wires, laid
+
+59
+00:03:15,588 --> 00:03:18,950
+side by side and squeezed into a round bundle.
+
+60
+00:03:19,330 --> 00:03:22,760
+Steel wire is incredibly strong when you pull on it,
+
+61
+00:03:22,760 --> 00:03:25,414
+and a cable is the most efficient way to
+
+62
+00:03:25,414 --> 00:03:29,168
+use steel, because every wire is working in pure tension.
+
+63
+00:03:29,548 --> 00:03:32,144
+Under its load, the cable settles into a
+
+64
+00:03:32,144 --> 00:03:34,677
+smooth curve, very close to a parabola.
+
+65
+00:03:35,057 --> 00:03:37,860
+But the cable also pulls inward, toward the
+
+66
+00:03:37,860 --> 00:03:41,109
+middle of the river, with a huge horizontal force.
+
+67
+00:03:41,489 --> 00:03:44,081
+That force has to be stopped somewhere, and
+
+68
+00:03:44,081 --> 00:03:46,143
+that is the job of the anchorages.
+
+69
+00:03:46,523 --> 00:03:49,081
+They are some of the heaviest objects humans
+
+70
+00:03:49,081 --> 00:03:51,753
+build, and they need solid ground behind them.
+
+71
+00:03:52,133 --> 00:03:55,822
+The Golden Gate Bridge, opened in 1937, used this
+
+72
+00:03:55,822 --> 00:03:59,953
+system to span twelve hundred and eighty meters, and it
+
+73
+00:03:59,953 --> 00:04:03,420
+was the longest span in the world for decades.
+
+74
+00:04:03,800 --> 00:04:06,013
+Make the cable thicker and the towers
+
+75
+00:04:06,013 --> 00:04:08,284
+taller, and the span can keep growing.
+
+76
+00:04:09,250 --> 00:04:11,011
+Now the cable-stayed bridge.
+
+77
+00:04:11,391 --> 00:04:13,001
+Here the tower is the star.
+
+78
+00:04:13,381 --> 00:04:16,861
+Cables leave the tower at different heights and land on
+
+79
+00:04:16,861 --> 00:04:20,713
+the deck at regular intervals, forming a series of triangles.
+
+80
+00:04:21,093 --> 00:04:23,363
+If the cables spread out from the top
+
+81
+00:04:23,363 --> 00:04:25,992
+like a fan, engineers call it a fan layout.
+
+82
+00:04:26,372 --> 00:04:28,742
+If they run parallel, like the strings of
+
+83
+00:04:28,742 --> 00:04:30,717
+a harp, it's called a harp layout.
+
+84
+00:04:31,097 --> 00:04:32,935
+Each cable pulls the deck up and
+
+85
+00:04:32,935 --> 00:04:34,885
+toward the tower at the same time.
+
+86
+00:04:35,265 --> 00:04:37,206
+The upward part holds the weight.
+
+87
+00:04:37,586 --> 00:04:40,294
+The sideways part squeezes the deck, so the
+
+88
+00:04:40,294 --> 00:04:43,187
+deck itself becomes a long compression member.
+
+89
+00:04:43,567 --> 00:04:46,741
+On a symmetrical bridge, the cables on the left side
+
+90
+00:04:46,741 --> 00:04:49,676
+of a tower balance the cables on the right side.
+
+91
+00:04:50,056 --> 00:04:53,752
+The horizontal forces cancel inside the bridge itself,
+
+92
+00:04:53,752 --> 00:04:56,507
+so there's no need for giant anchorages.
+
+93
+00:04:56,887 --> 00:05:01,596
+The idea is old, but the first modern cable-stayed bridge is
+
+94
+00:05:01,596 --> 00:05:05,919
+usually said to be the Strömsund Bridge in Sweden, from
+
+95
+00:05:05,919 --> 00:05:10,319
+1955, with a main span of one hundred eighty two meters.
+
+96
+00:05:11,283 --> 00:05:12,614
+Round one: stiffness.
+
+97
+00:05:12,994 --> 00:05:16,870
+Imagine a heavy truck rolling onto the middle of each bridge.
+
+98
+00:05:17,250 --> 00:05:20,511
+On the suspension bridge, the truck pushes down on a
+
+99
+00:05:20,511 --> 00:05:23,465
+few hangers, which pull down on the main cable.
+
+100
+00:05:23,845 --> 00:05:25,649
+But a hanging cable is flexible.
+
+101
+00:05:26,029 --> 00:05:29,436
+Push down on one point and the whole curve changes shape
+
+102
+00:05:29,436 --> 00:05:32,963
+a little: it dips under the load and rises somewhere else.
+
+103
+00:05:33,343 --> 00:05:37,655
+That's why the deck of a suspension bridge needs its own stiffness,
+
+104
+00:05:37,655 --> 00:05:41,142
+usually a deep truss or a box, to spread the load out.
+
+105
+00:05:41,522 --> 00:05:44,690
+On the cable-stayed bridge, the truck sits on a deck
+
+106
+00:05:44,690 --> 00:05:47,918
+that's tied directly to the tower by straight cables.
+
+107
+00:05:48,297 --> 00:05:51,108
+A straight, tight cable can only get longer by
+
+108
+00:05:51,108 --> 00:05:54,755
+stretching the steel itself, and steel doesn't stretch much.
+
+109
+00:05:55,135 --> 00:05:57,435
+So the deck dips less under the same truck.
+
+110
+00:05:57,815 --> 00:06:02,316
+This is one of the main reasons cable-stayed bridges are popular for
+
+111
+00:06:02,316 --> 00:06:06,817
+railways and heavy traffic, where a bouncing deck is a real problem.
+
+112
+00:06:07,198 --> 00:06:09,811
+Round one goes to the cable-stayed bridge.
+
+113
+00:06:10,750 --> 00:06:13,865
+Round two: span, the distance between the towers.
+
+114
+00:06:14,245 --> 00:06:16,463
+Here the scoreboard is not even close.
+
+115
+00:06:16,843 --> 00:06:22,337
+The longest suspension span today is the 1915 Çanakkale Bridge,
+
+116
+00:06:22,337 --> 00:06:27,230
+opened in 2022, at two thousand and twenty three meters.
+
+117
+00:06:27,610 --> 00:06:32,052
+Before it, Japan's Akashi Kaikyo Bridge held the record
+
+118
+00:06:32,052 --> 00:06:36,414
+since 1998, at nineteen hundred and ninety one meters.
+
+119
+00:06:36,794 --> 00:06:42,555
+The longest cable-stayed span is China's Changtai Yangtze River Bridge,
+
+120
+00:06:42,555 --> 00:06:47,997
+opened in September 2025, at eleven hundred and seventy six meters.
+
+121
+00:06:48,377 --> 00:06:51,331
+It beat the Russky Bridge in Russia, which
+
+122
+00:06:51,331 --> 00:06:54,628
+reached eleven hundred and four meters in 2012.
+
+123
+00:06:55,008 --> 00:06:59,220
+So why does the cable-stayed bridge stall at around one kilometer?
+
+124
+00:06:59,600 --> 00:07:03,313
+The longest cables have to reach the middle of the span, so
+
+125
+00:07:03,313 --> 00:07:07,459
+the tower must grow taller, or the cables lie flatter and flatter.
+
+126
+00:07:07,839 --> 00:07:09,850
+A flat cable does a poor job of
+
+127
+00:07:09,850 --> 00:07:12,990
+holding weight up, and it pushes harder sideways.
+
+128
+00:07:13,370 --> 00:07:16,345
+All those sideways pushes add up in the deck, and
+
+129
+00:07:16,345 --> 00:07:19,498
+the compression is greatest right next to the tower.
+
+130
+00:07:19,878 --> 00:07:22,844
+Changtai needed a structure three hundred fifty
+
+131
+00:07:22,844 --> 00:07:25,131
+two meters tall to reach its record.
+
+132
+00:07:25,511 --> 00:07:28,965
+The suspension bridge doesn't have these problems in the
+
+133
+00:07:28,965 --> 00:07:31,995
+same way, because its deck is not squeezed by the
+
+134
+00:07:31,995 --> 00:07:35,085
+cables, and its main cable can simply get thicker.
+
+135
+00:07:35,465 --> 00:07:38,950
+Round two goes to the suspension bridge, and it's a knockout.
+
+136
+00:07:39,917 --> 00:07:43,367
+Round three: how you actually build them over deep water.
+
+137
+00:07:43,747 --> 00:07:46,489
+A suspension bridge is built in a strict order.
+
+138
+00:07:46,869 --> 00:07:49,019
+First the anchorages and the towers.
+
+139
+00:07:49,399 --> 00:07:52,613
+Then the main cables are built in place, often
+
+140
+00:07:52,613 --> 00:07:56,168
+by pulling wires back and forth across the gap, one
+
+141
+00:07:56,168 --> 00:07:59,518
+pass at a time, a process called cable spinning.
+
+142
+00:07:59,898 --> 00:08:02,277
+Only when the cables are finished can the
+
+143
+00:08:02,277 --> 00:08:04,938
+deck sections be lifted up and hung from them.
+
+144
+00:08:05,318 --> 00:08:09,302
+A cable-stayed bridge grows out from its towers like two arms.
+
+145
+00:08:09,682 --> 00:08:13,040
+Workers add a deck segment on each side, attach a pair
+
+146
+00:08:13,040 --> 00:08:16,581
+of cables, tighten them, and move on to the next segment.
+
+147
+00:08:16,961 --> 00:08:20,635
+Building both sides at the same time keeps the tower balanced.
+
+148
+00:08:21,015 --> 00:08:25,237
+This is called balanced cantilever construction, and the cables act
+
+149
+00:08:25,237 --> 00:08:30,265
+as both temporary supports during construction and permanent supports afterward.
+
+150
+00:08:30,645 --> 00:08:33,000
+No falsework in the river, no cable
+
+151
+00:08:33,000 --> 00:08:35,616
+spinning, and no anchorage to wait for.
+
+152
+00:08:35,996 --> 00:08:38,711
+Round three goes to the cable-stayed bridge.
+
+153
+00:08:39,650 --> 00:08:40,876
+Round four: cost.
+
+154
+00:08:41,256 --> 00:08:45,071
+For short crossings, simple beams or girders win easily.
+
+155
+00:08:45,451 --> 00:08:47,850
+For the very longest crossings, the
+
+156
+00:08:47,850 --> 00:08:51,049
+suspension bridge is the only realistic option.
+
+157
+00:08:51,429 --> 00:08:54,403
+But in between, from a few hundred meters up to
+
+158
+00:08:54,403 --> 00:08:57,564
+around a kilometer, there is a huge middle ground.
+
+159
+00:08:57,944 --> 00:09:00,883
+In that range, a girder bridge would have to
+
+160
+00:09:00,883 --> 00:09:04,672
+become impossibly heavy, and a suspension bridge would be
+
+161
+00:09:04,672 --> 00:09:08,266
+paying for main cables and anchorages it barely needs.
+
+162
+00:09:08,646 --> 00:09:12,049
+The cable-stayed bridge fits that gap almost perfectly.
+
+163
+00:09:12,429 --> 00:09:14,881
+It uses less cable steel, it needs no
+
+164
+00:09:14,881 --> 00:09:18,237
+anchorages, and it can be built segment by segment.
+
+165
+00:09:18,617 --> 00:09:21,280
+That's why, when you see a new river crossing
+
+166
+00:09:21,280 --> 00:09:24,580
+going up today, there's a good chance it's cable-stayed.
+
+167
+00:09:24,960 --> 00:09:27,437
+They are spans of three, five, or eight
+
+168
+00:09:27,437 --> 00:09:31,213
+hundred meters, and that's exactly where this design shines.
+
+169
+00:09:31,593 --> 00:09:34,251
+Round four goes to the cable-stayed bridge.
+
+170
+00:09:34,631 --> 00:09:36,802
+So after four rounds, it's three to one.
+
+171
+00:09:37,182 --> 00:09:41,248
+But the next round is the one that changed bridge engineering forever.
+
+172
+00:09:42,217 --> 00:09:43,519
+Round five: wind.
+
+173
+00:09:43,899 --> 00:09:47,090
+Back to Tacoma, November 1940.
+
+174
+00:09:47,470 --> 00:09:49,916
+The bridge had a very slender deck, a
+
+175
+00:09:49,916 --> 00:09:53,199
+shallow solid girder instead of a deep open truss.
+
+176
+00:09:53,579 --> 00:09:56,100
+It was elegant, light and cheap, but it
+
+177
+00:09:56,100 --> 00:09:59,125
+was also very flexible, especially in twisting.
+
+178
+00:09:59,505 --> 00:10:03,326
+When the twisting started that morning, something dangerous happened.
+
+179
+00:10:03,706 --> 00:10:07,369
+As the deck rotated, the wind hit it at a slightly different
+
+180
+00:10:07,369 --> 00:10:10,972
+angle, and the air pushed it further in the same direction.
+
+181
+00:10:11,352 --> 00:10:13,735
+Each swing fed energy into the next one.
+
+182
+00:10:14,115 --> 00:10:16,896
+Engineers today call this aeroelastic flutter.
+
+183
+00:10:17,276 --> 00:10:19,939
+It's not that the wind was strong; it's that the
+
+184
+00:10:19,939 --> 00:10:23,472
+bridge and the wind were working together against the structure.
+
+185
+00:10:23,852 --> 00:10:27,914
+Witnesses saw the roadway tilt up to twenty eight feet on one
+
+186
+00:10:27,914 --> 00:10:31,715
+side, then the other, at angles up to forty five degrees.
+
+187
+00:10:32,095 --> 00:10:36,127
+At two minutes past eleven, a section of the center span about
+
+188
+00:10:36,127 --> 00:10:39,776
+six hundred feet long tore free and fell into the water.
+
+189
+00:10:40,156 --> 00:10:42,317
+By ten past eleven, it was over.
+
+190
+00:10:42,697 --> 00:10:45,048
+Leonard Coatsworth had made it off the bridge.
+
+191
+00:10:45,428 --> 00:10:48,198
+His car, and Tubby, went into the water with it.
+
+192
+00:10:48,578 --> 00:10:51,474
+No person died, but the collapse became the
+
+193
+00:10:51,474 --> 00:10:54,634
+most famous engineering failure film ever made.
+
+194
+00:10:55,583 --> 00:10:59,138
+Tacoma forced engineers to treat bridges as objects
+
+195
+00:10:59,138 --> 00:11:02,215
+in moving air, not just weights on supports.
+
+196
+00:11:02,595 --> 00:11:06,767
+Since then, almost every major long-span bridge is tested as
+
+197
+00:11:06,767 --> 00:11:10,256
+a scale model in a wind tunnel before it is built.
+
+198
+00:11:10,636 --> 00:11:12,104
+Decks changed shape too.
+
+199
+00:11:12,484 --> 00:11:17,589
+Many suspension bridges now use streamlined steel boxes with pointed edges,
+
+200
+00:11:17,589 --> 00:11:21,417
+shaped a bit like an aircraft wing laid flat, so the air
+
+201
+00:11:21,417 --> 00:11:25,783
+flows smoothly around them instead of tearing off in big swirls.
+
+202
+00:11:26,163 --> 00:11:27,846
+So who wins the wind round?
+
+203
+00:11:28,226 --> 00:11:32,137
+A cable-stayed bridge starts with an advantage: its triangles
+
+204
+00:11:32,137 --> 00:11:35,922
+make the deck much stiffer in twisting, especially when the
+
+205
+00:11:35,922 --> 00:11:38,886
+cables are attached to both edges of the deck.
+
+206
+00:11:39,266 --> 00:11:41,096
+But it has its own wind problem.
+
+207
+00:11:41,476 --> 00:11:45,195
+Its long, slim cables can start to vibrate in wind and
+
+208
+00:11:45,195 --> 00:11:49,252
+rain, when water runs down the cable and changes its shape.
+
+209
+00:11:49,632 --> 00:11:53,390
+Engineers fight this with textured cable surfaces, small
+
+210
+00:11:53,390 --> 00:11:57,544
+dampers near the deck, and cross-ties linking cables together.
+
+211
+00:11:57,924 --> 00:12:02,066
+For stiffness against twisting, the cable-stayed bridge has the edge.
+
+212
+00:12:02,446 --> 00:12:04,923
+But for the longest spans, a well-shaped
+
+213
+00:12:04,923 --> 00:12:07,159
+suspension deck can be just as safe.
+
+214
+00:12:07,539 --> 00:12:12,141
+Round five is a draw, with a lesson written in 1940.
+
+215
+00:12:13,083 --> 00:12:15,939
+Round six: what happens when a cable breaks?
+
+216
+00:12:16,319 --> 00:12:18,973
+On a cable-stayed bridge, there are dozens
+
+217
+00:12:18,973 --> 00:12:21,566
+or even hundreds of separate stay cables.
+
+218
+00:12:21,946 --> 00:12:25,709
+Designers commonly check that the bridge can survive losing one of
+
+219
+00:12:25,709 --> 00:12:29,303
+them, with the load shifting to the neighbors through the deck.
+
+220
+00:12:29,683 --> 00:12:32,879
+On a suspension bridge, the story has two parts.
+
+221
+00:12:33,259 --> 00:12:35,681
+Losing a single hanger is usually a
+
+222
+00:12:35,681 --> 00:12:38,373
+local problem, much like losing a stay.
+
+223
+00:12:38,753 --> 00:12:41,361
+But everything ultimately hangs from two
+
+224
+00:12:41,361 --> 00:12:44,096
+main cables, and those cannot be replaced.
+
+225
+00:12:44,476 --> 00:12:47,667
+That sounds like a weakness, but remember what
+
+226
+00:12:47,667 --> 00:12:50,926
+a main cable is: thousands of individual wires.
+
+227
+00:12:51,306 --> 00:12:54,886
+If a few wires corrode and break, the rest carry on,
+
+228
+00:12:54,886 --> 00:12:58,736
+and the cable is designed with a large margin of safety.
+
+229
+00:12:59,116 --> 00:13:03,679
+The real risk is slow, hidden corrosion inside the bundle, which
+
+230
+00:13:03,679 --> 00:13:07,891
+is why engineers now open up old cables, inspect the wires,
+
+231
+00:13:07,891 --> 00:13:11,893
+and even blow dry air through them to keep moisture out.
+
+232
+00:13:12,273 --> 00:13:14,968
+Both designs are redundant in their own way.
+
+233
+00:13:15,348 --> 00:13:19,125
+The cable-stayed bridge spreads the risk across many cables;
+
+234
+00:13:19,125 --> 00:13:22,841
+the suspension bridge spreads it across thousands of wires.
+
+235
+00:13:23,221 --> 00:13:27,629
+Round six is another draw, as long as someone keeps inspecting them.
+
+236
+00:13:28,583 --> 00:13:30,744
+Let's put the whole fight on one card.
+
+237
+00:13:31,124 --> 00:13:32,703
+Stiffness: cable-stayed.
+
+238
+00:13:33,083 --> 00:13:35,965
+Span: suspension, by almost a kilometer.
+
+239
+00:13:36,345 --> 00:13:38,052
+Construction: cable-stayed.
+
+240
+00:13:38,432 --> 00:13:40,946
+Cost in the middle range: cable-stayed.
+
+241
+00:13:41,326 --> 00:13:44,412
+Wind: a draw, thanks to what we learned at Tacoma.
+
+242
+00:13:44,792 --> 00:13:48,313
+Broken cables: a draw, if the bridge is inspected.
+
+243
+00:13:48,693 --> 00:13:52,424
+On points, the cable-stayed bridge wins three rounds to one.
+
+244
+00:13:52,804 --> 00:13:56,640
+But notice something about the one round the suspension bridge wins.
+
+245
+00:13:57,020 --> 00:14:00,766
+It's the only round where the other bridge can't even compete.
+
+246
+00:14:01,146 --> 00:14:02,941
+Past about one and a quarter
+
+247
+00:14:02,941 --> 00:14:06,099
+kilometers, there's no cable-stayed option at all.
+
+248
+00:14:06,479 --> 00:14:09,724
+So the scorecard tells you which bridge is better most
+
+249
+00:14:09,724 --> 00:14:12,320
+of the time, but not which one is stronger.
+
+250
+00:14:13,283 --> 00:14:14,686
+So which one is stronger?
+
+251
+00:14:15,066 --> 00:14:18,893
+Here's the honest engineering answer: neither, because strength
+
+252
+00:14:18,893 --> 00:14:21,106
+isn't a property of the bridge type.
+
+253
+00:14:21,486 --> 00:14:25,153
+Any bridge that opens to traffic today is designed to
+
+254
+00:14:25,153 --> 00:14:29,499
+carry its loads with a large safety margin, whatever its shape.
+
+255
+00:14:29,879 --> 00:14:32,673
+The real question is which one carries the
+
+256
+00:14:32,673 --> 00:14:35,596
+load most efficiently over a given distance.
+
+257
+00:14:35,976 --> 00:14:39,228
+Up to around a kilometer, the cable-stayed bridge
+
+258
+00:14:39,228 --> 00:14:42,415
+is usually stiffer, cheaper and faster to build.
+
+259
+00:14:42,795 --> 00:14:45,778
+Beyond that, the suspension bridge is the only
+
+260
+00:14:45,778 --> 00:14:48,063
+design we know that can keep going.
+
+261
+00:14:48,443 --> 00:14:49,693
+And Galloping Gertie?
+
+262
+00:14:50,073 --> 00:14:52,744
+It wasn't weak in the way most people imagine.
+
+263
+00:14:53,124 --> 00:14:55,365
+It failed because nobody had yet asked
+
+264
+00:14:55,365 --> 00:14:57,377
+how it would behave in moving air.
+
+265
+00:14:57,757 --> 00:15:02,015
+Its replacement opened in 1950, with a deep, open, stiff
+
+266
+00:15:02,015 --> 00:15:07,244
+truss deck, and it's still carrying traffic across the Narrows today.
+
+267
+00:15:07,624 --> 00:15:09,243
+Now I want to hear from you.
+
+268
+00:15:09,623 --> 00:15:12,695
+Which bridge near you is the most impressive, and can
+
+269
+00:15:12,695 --> 00:15:16,393
+you tell from its shape whether it's suspension or cable-stayed?
+
+270
+00:15:16,773 --> 00:15:18,123
+Write it in the comments.
+
+271
+00:15:18,503 --> 00:15:20,585
+Thanks for watching Inside The Machine.
