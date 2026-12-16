@@ -1,0 +1,59 @@
+1
+00:00:00,150 --> 00:00:02,660
+Goa havalimanında bir yolcu hareket eden yürüyen
+
+2
+00:00:02,660 --> 00:00:05,434
+merdivende dengesini kaybedip düştü ve tek
+
+3
+00:00:05,434 --> 00:00:08,207
+bir kırmızı düğme merdiveni saniyeler içinde durdurdu.
+
+4
+00:00:08,657 --> 00:00:09,648
+Yolcu yaralanmadı.
+
+5
+00:00:10,098 --> 00:00:12,234
+Her yürüyen merdivende bu
+
+6
+00:00:12,234 --> 00:00:13,836
+düğme var: üstte ve altta.
+
+7
+00:00:14,286 --> 00:00:16,387
+Basınca motorun elektriği kesilir.
+
+8
+00:00:16,837 --> 00:00:19,192
+Ardından yaylar freni sıkıca kapatır; böylece
+
+9
+00:00:19,192 --> 00:00:21,185
+elektrik gitse bile merdiven durur.
+
+10
+00:00:21,635 --> 00:00:23,898
+Ama kurallar anında durmasına izin vermez.
+
+11
+00:00:24,348 --> 00:00:26,362
+Çok sert durursa basamaklardaki
+
+12
+00:00:26,362 --> 00:00:28,071
+diğer herkes öne düşer.
+
+13
+00:00:28,521 --> 00:00:30,078
+Peki düğmeye basacak kimse
+
+14
+00:00:30,078 --> 00:00:31,689
+yokken merdiveni ne durdurur?
+
+15
+00:00:32,139 --> 00:00:34,010
+Videonun tamamı: aşağıdaki bağlantıya dokunun.
