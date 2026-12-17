@@ -1,0 +1,955 @@
+1
+00:00:00,150 --> 00:00:03,863
+February 2017, northern California.
+
+2
+00:00:04,313 --> 00:00:08,078
+About one hundred eighty eight thousand people are told to
+
+3
+00:00:08,078 --> 00:00:11,141
+leave their homes, right now, because of a dam.
+
+4
+00:00:11,591 --> 00:00:14,645
+Oroville Dam, the tallest dam in the United
+
+5
+00:00:14,645 --> 00:00:17,768
+States, two hundred thirty five meters high.
+
+6
+00:00:18,218 --> 00:00:19,869
+And here's the strange part.
+
+7
+00:00:20,319 --> 00:00:21,967
+The dam itself was fine.
+
+8
+00:00:22,417 --> 00:00:24,765
+What was failing was the part built to
+
+9
+00:00:24,765 --> 00:00:27,113
+save the dam in a flood: the spillway.
+
+10
+00:00:27,563 --> 00:00:29,301
+A dam can hold back a lake,
+
+11
+00:00:29,301 --> 00:00:31,287
+but it can't hold back a flood.
+
+12
+00:00:31,737 --> 00:00:34,706
+The spillway is how a dam lets a flood pass
+
+13
+00:00:34,706 --> 00:00:38,146
+safely, without the water ever going over the top.
+
+14
+00:00:38,596 --> 00:00:41,892
+So how does it work, and how did a hidden problem
+
+15
+00:00:41,892 --> 00:00:45,649
+under a slab of concrete nearly turn it into the danger?
+
+16
+00:00:46,099 --> 00:00:50,463
+The answer to that second question is not what most people expect.
+
+17
+00:01:00,338 --> 00:01:04,062
+Think of a dam as a bathtub with no overflow hole.
+
+18
+00:01:04,512 --> 00:01:06,799
+As long as the tap runs slowly, you
+
+19
+00:01:06,799 --> 00:01:09,339
+can drain it and keep the level steady.
+
+20
+00:01:09,789 --> 00:01:12,427
+But in a big storm, the rivers feeding
+
+21
+00:01:12,427 --> 00:01:15,403
+a reservoir can deliver more water in a day
+
+22
+00:01:15,403 --> 00:01:18,109
+than the dam's turbines use in a month.
+
+23
+00:01:18,559 --> 00:01:21,879
+If the level keeps rising, the water eventually
+
+24
+00:01:21,879 --> 00:01:24,784
+flows over the crest, the top of the dam.
+
+25
+00:01:25,234 --> 00:01:28,491
+Engineers call that overtopping, and for many dams
+
+26
+00:01:28,491 --> 00:01:30,919
+it's the worst thing that can happen.
+
+27
+00:01:31,369 --> 00:01:33,174
+Most dams in the world are
+
+28
+00:01:33,174 --> 00:01:35,715
+made of earth and rock, not concrete.
+
+29
+00:01:36,165 --> 00:01:40,428
+When water pours over an earth dam, it starts cutting a channel
+
+30
+00:01:40,428 --> 00:01:44,757
+in the downstream face, and the channel grows faster and faster.
+
+31
+00:01:45,207 --> 00:01:50,692
+In the United States, overtopping, mostly because a spillway was too small
+
+32
+00:01:50,692 --> 00:01:55,666
+or blocked, causes roughly thirty four percent of all dam failures.
+
+33
+00:01:56,116 --> 00:01:58,302
+That's why the rule is simple: the
+
+34
+00:01:58,302 --> 00:02:00,425
+water must never go over the top.
+
+35
+00:02:00,875 --> 00:02:03,372
+It needs a planned exit, built to carry
+
+36
+00:02:03,372 --> 00:02:06,182
+the biggest flood the river could ever send.
+
+37
+00:02:07,538 --> 00:02:09,356
+How big is the biggest flood?
+
+38
+00:02:09,806 --> 00:02:11,244
+Engineers don't guess.
+
+39
+00:02:11,694 --> 00:02:15,715
+They study the heaviest storms ever recorded in the region,
+
+40
+00:02:15,715 --> 00:02:19,067
+then imagine one of them parking over the river's
+
+41
+00:02:19,067 --> 00:02:23,155
+catchment, on top of melting snow and already soaked ground.
+
+42
+00:02:23,605 --> 00:02:25,583
+For a large dam above towns,
+
+43
+00:02:25,583 --> 00:02:28,855
+that's often called the probable maximum flood.
+
+44
+00:02:29,305 --> 00:02:32,140
+It's a flood so rare that nobody expects
+
+45
+00:02:32,140 --> 00:02:35,182
+to see it, maybe not in ten thousand years.
+
+46
+00:02:35,632 --> 00:02:37,964
+But the dam has to survive it anyway.
+
+47
+00:02:38,414 --> 00:02:39,837
+The reservoir helps.
+
+48
+00:02:40,287 --> 00:02:43,803
+When the flood arrives, the lake rises and stores part
+
+49
+00:02:43,803 --> 00:02:46,743
+of it, like a sponge, so the peak that leaves
+
+50
+00:02:46,743 --> 00:02:49,619
+the dam is lower than the peak that came in.
+
+51
+00:02:50,069 --> 00:02:52,387
+Engineers call this routing the flood.
+
+52
+00:02:52,837 --> 00:02:56,386
+Then they size the spillway to carry whatever is left,
+
+53
+00:02:56,386 --> 00:03:00,387
+with the water staying safely below the crest the whole time.
+
+54
+00:03:01,738 --> 00:03:05,675
+The simplest spillway is just a low point in the dam, a
+
+55
+00:03:05,675 --> 00:03:10,386
+wide concrete lip where water can pour over in a controlled place.
+
+56
+00:03:10,836 --> 00:03:12,538
+But look closely at its shape.
+
+57
+00:03:12,988 --> 00:03:14,953
+It's not a sharp edge, it's a
+
+58
+00:03:14,953 --> 00:03:17,899
+smooth S-shaped curve, called an ogee crest.
+
+59
+00:03:18,349 --> 00:03:20,420
+Here's the clever idea behind it.
+
+60
+00:03:20,870 --> 00:03:24,136
+If you let water fall over a thin sharp plate, the
+
+61
+00:03:24,136 --> 00:03:27,724
+sheet of water curves through the air in a natural arc.
+
+62
+00:03:28,174 --> 00:03:32,004
+The ogee curve is shaped to match the underside of that arc.
+
+63
+00:03:32,454 --> 00:03:35,406
+So the water hugs the concrete, without pushing
+
+64
+00:03:35,406 --> 00:03:38,174
+hard on it and without pulling away from it.
+
+65
+00:03:38,624 --> 00:03:41,469
+If the curve were too sharp, the water would
+
+66
+00:03:41,469 --> 00:03:43,999
+try to leap off, and the pressure under
+
+67
+00:03:43,999 --> 00:03:47,160
+it would drop, which, as we'll see, is dangerous.
+
+68
+00:03:47,610 --> 00:03:51,374
+A spillway with no gates like this is completely passive.
+
+69
+00:03:51,824 --> 00:03:55,744
+When the lake rises above the lip, water simply flows,
+
+70
+00:03:55,744 --> 00:03:59,307
+day or night, with no power and no person needed.
+
+71
+00:04:00,671 --> 00:04:03,925
+Many big dams add gates on top of the spillway,
+
+72
+00:04:03,925 --> 00:04:07,315
+so they can keep the lake higher for water supply
+
+73
+00:04:07,315 --> 00:04:10,434
+and power, and still open the way in a flood.
+
+74
+00:04:10,884 --> 00:04:14,736
+The most common type looks a bit odd: a curved steel wall
+
+75
+00:04:14,736 --> 00:04:18,057
+held by two long arms that swing up around a pin.
+
+76
+00:04:18,507 --> 00:04:21,139
+It's called a radial gate, or a Tainter
+
+77
+00:04:21,139 --> 00:04:23,903
+gate, after the engineer who invented it.
+
+78
+00:04:24,353 --> 00:04:25,388
+Why that shape?
+
+79
+00:04:25,838 --> 00:04:28,513
+Water pushes straight out against any surface.
+
+80
+00:04:28,963 --> 00:04:32,384
+On a curved gate shaped as part of a circle, every one
+
+81
+00:04:32,384 --> 00:04:35,990
+of those pushes points at the center, right at the pivot.
+
+82
+00:04:36,440 --> 00:04:39,319
+So the enormous force of the lake goes into
+
+83
+00:04:39,319 --> 00:04:42,589
+the pin and the concrete pier, and almost none of
+
+84
+00:04:42,589 --> 00:04:45,271
+it tries to twist the gate shut or open.
+
+85
+00:04:45,721 --> 00:04:49,102
+That's why a gate holding back thousands of tonnes
+
+86
+00:04:49,102 --> 00:04:52,482
+of water can be lifted by relatively small hoists.
+
+87
+00:04:52,932 --> 00:04:57,373
+When it opens, water rushes out underneath, and the operators
+
+88
+00:04:57,373 --> 00:05:00,668
+can control the flow almost like a giant tap.
+
+89
+00:05:04,959 --> 00:05:08,374
+Getting the water over the dam is the easy part.
+
+90
+00:05:08,824 --> 00:05:11,819
+The hard part is what happens on the way down.
+
+91
+00:05:12,269 --> 00:05:16,174
+Drop anything a hundred meters and, ignoring friction,
+
+92
+00:05:16,174 --> 00:05:19,510
+it reaches about forty four meters per second.
+
+93
+00:05:19,960 --> 00:05:23,070
+That's around one hundred sixty kilometers an hour.
+
+94
+00:05:23,520 --> 00:05:28,361
+Now imagine not a stone, but three thousand cubic meters of water
+
+95
+00:05:28,361 --> 00:05:33,055
+every second, enough to fill an Olympic pool in under a second.
+
+96
+00:05:33,505 --> 00:05:38,620
+Falling a hundred meters, that flow carries roughly three gigawatts of power.
+
+97
+00:05:39,070 --> 00:05:41,972
+That's about the output of three large nuclear
+
+98
+00:05:41,972 --> 00:05:44,874
+reactors, and none of it is turning a turbine.
+
+99
+00:05:45,324 --> 00:05:48,423
+All of that energy arrives at the bottom of
+
+100
+00:05:48,423 --> 00:05:50,959
+the dam, in a jet of water that can
+
+101
+00:05:50,959 --> 00:05:54,974
+rip apart rock, riverbanks and the dam's own foundation.
+
+102
+00:05:55,424 --> 00:05:58,155
+So a spillway is really two machines in one.
+
+103
+00:05:58,605 --> 00:06:02,640
+A slide that carries the water down without breaking itself,
+
+104
+00:06:02,640 --> 00:06:06,543
+and a brake at the bottom that destroys the energy safely.
+
+105
+00:06:09,893 --> 00:06:14,073
+At those speeds, water attacks concrete in a surprising way.
+
+106
+00:06:14,523 --> 00:06:17,375
+Where fast water passes over even a small
+
+107
+00:06:17,375 --> 00:06:20,498
+bump, the pressure just behind it can drop so
+
+108
+00:06:20,498 --> 00:06:23,757
+low that the water boils, at river temperature.
+
+109
+00:06:24,207 --> 00:06:27,104
+Tiny vapor bubbles form, get carried a few
+
+110
+00:06:27,104 --> 00:06:31,685
+centimeters, and then collapse violently when the pressure returns.
+
+111
+00:06:32,135 --> 00:06:36,657
+Each collapse fires a tiny jet into the surface, and millions of
+
+112
+00:06:36,657 --> 00:06:41,598
+them every second chip the concrete away, a process called cavitation.
+
+113
+00:06:42,048 --> 00:06:46,795
+In 1983, record snowmelt forced Glen Canyon Dam in Arizona
+
+114
+00:06:46,795 --> 00:06:51,140
+to send water through its spillway tunnels for weeks.
+
+115
+00:06:51,590 --> 00:06:55,842
+Cavitation tore through the concrete lining of a tunnel twelve
+
+116
+00:06:55,842 --> 00:06:58,879
+and a half meters wide, and dug a hole about
+
+117
+00:06:58,879 --> 00:07:02,659
+eleven meters deep and forty meters long into the rock.
+
+118
+00:07:03,109 --> 00:07:05,655
+The fix was surprisingly simple: air.
+
+119
+00:07:06,105 --> 00:07:09,488
+Engineers added a small ramp and an air slot, so
+
+120
+00:07:09,488 --> 00:07:13,423
+the flow sucks in air before it reaches the danger zone.
+
+121
+00:07:13,873 --> 00:07:17,219
+With as little as eight percent air mixed in, the
+
+122
+00:07:17,219 --> 00:07:21,167
+bubbles collapse softly, like a cushion, and in a test the
+
+123
+00:07:21,167 --> 00:07:24,780
+next year the tunnel ran at full flow without damage.
+
+124
+00:07:29,047 --> 00:07:30,067
+Now the bottom.
+
+125
+00:07:30,517 --> 00:07:34,622
+Watch a tap running into a flat kitchen sink: right where the
+
+126
+00:07:34,622 --> 00:07:38,529
+stream lands, the water spreads out in a thin, fast layer.
+
+127
+00:07:38,979 --> 00:07:42,491
+Then, suddenly, it jumps up into a thicker, slower ring.
+
+128
+00:07:42,941 --> 00:07:45,698
+That step is called a hydraulic jump, and
+
+129
+00:07:45,698 --> 00:07:48,258
+it's the main brake of most spillways.
+
+130
+00:07:48,708 --> 00:07:51,799
+In a stilling basin, a long concrete pool at
+
+131
+00:07:51,799 --> 00:07:55,576
+the foot of the spillway, the fast shallow water slams
+
+132
+00:07:55,576 --> 00:07:58,736
+into slower deep water and is forced to jump.
+
+133
+00:07:59,186 --> 00:08:01,681
+A strong jump can destroy more than half
+
+134
+00:08:01,681 --> 00:08:04,603
+of the energy the water brought down the slope.
+
+135
+00:08:05,053 --> 00:08:09,647
+Concrete blocks on the floor, called baffle blocks, hold the jump in
+
+136
+00:08:09,647 --> 00:08:14,174
+place, so it can't wander downstream and start eating the riverbed.
+
+137
+00:08:15,514 --> 00:08:17,694
+Some dams use the opposite trick.
+
+138
+00:08:18,144 --> 00:08:21,797
+Instead of braking the water at the bottom, they throw it away.
+
+139
+00:08:22,247 --> 00:08:25,027
+At the end of the chute, the concrete curves
+
+140
+00:08:25,027 --> 00:08:27,869
+upward like a ski jump, called a flip bucket.
+
+141
+00:08:28,319 --> 00:08:31,513
+The water leaves it as a huge arc, spreads out
+
+142
+00:08:31,513 --> 00:08:35,251
+and mixes with air, and lands far from the dam's foot.
+
+143
+00:08:35,701 --> 00:08:37,925
+Where it lands, it digs a deep hole
+
+144
+00:08:37,925 --> 00:08:40,334
+in the riverbed, called a plunge pool.
+
+145
+00:08:40,784 --> 00:08:44,980
+This only works where the rock below is strong, and engineers
+
+146
+00:08:44,980 --> 00:08:49,108
+watch those pools closely for decades, because a plunge pool
+
+147
+00:08:49,108 --> 00:08:53,439
+that keeps growing back toward the dam is a slow-motion threat.
+
+148
+00:08:53,889 --> 00:08:56,515
+Get the energy out of the water before
+
+149
+00:08:56,515 --> 00:08:59,613
+it reaches anything you can't afford to lose.
+
+150
+00:09:02,981 --> 00:09:06,365
+When a spillway needs to carry more water but there's
+
+151
+00:09:06,365 --> 00:09:09,186
+no room to make it wider, engineers fold it.
+
+152
+00:09:09,636 --> 00:09:14,062
+A labyrinth weir zigzags back and forth, like a folded paper
+
+153
+00:09:14,062 --> 00:09:18,343
+fan, so a short channel gets a crest several times longer.
+
+154
+00:09:18,793 --> 00:09:22,247
+More edge means more water over it at the same depth.
+
+155
+00:09:22,697 --> 00:09:26,837
+Other reservoirs use a giant funnel, a bell-mouth or morning
+
+156
+00:09:26,837 --> 00:09:30,502
+glory spillway, where the lake drains straight down a
+
+157
+00:09:30,502 --> 00:09:34,234
+vertical shaft and out through a tunnel under the dam.
+
+158
+00:09:34,684 --> 00:09:37,375
+And many big dams have a second line
+
+159
+00:09:37,375 --> 00:09:40,865
+of defense, an emergency or auxiliary spillway.
+
+160
+00:09:41,315 --> 00:09:44,455
+It's usually set a bit higher than the main
+
+161
+00:09:44,455 --> 00:09:47,095
+one and is expected to run only in a
+
+162
+00:09:47,095 --> 00:09:51,090
+truly extreme flood, maybe never in the dam's lifetime.
+
+163
+00:09:51,540 --> 00:09:56,131
+Because it's rarely used, it's often built more simply, sometimes
+
+164
+00:09:56,131 --> 00:09:59,956
+just a concrete wall at the top of a natural hillside.
+
+165
+00:10:04,235 --> 00:10:05,446
+Back to Oroville.
+
+166
+00:10:05,896 --> 00:10:09,146
+Its main spillway is a concrete chute about the
+
+167
+00:10:09,146 --> 00:10:13,142
+length of fifteen football fields, running down a hillside
+
+168
+00:10:13,142 --> 00:10:16,257
+beside the dam, with radial gates at the top.
+
+169
+00:10:16,707 --> 00:10:19,577
+Next to it sits an emergency spillway:
+
+170
+00:10:19,577 --> 00:10:22,521
+a concrete wall on an unlined hillside.
+
+171
+00:10:22,971 --> 00:10:27,407
+In early 2017, after years of drought, a series of
+
+172
+00:10:27,407 --> 00:10:32,799
+huge storms hit northern California and the lake filled fast.
+
+173
+00:10:33,249 --> 00:10:37,713
+On February seventh, with the chute carrying about fifteen hundred
+
+174
+00:10:37,713 --> 00:10:41,977
+cubic meters per second, part of the concrete floor broke away.
+
+175
+00:10:42,427 --> 00:10:45,594
+The water tore a huge hole in the hillside underneath.
+
+176
+00:10:46,044 --> 00:10:49,203
+Now the operators faced an impossible choice.
+
+177
+00:10:49,653 --> 00:10:53,399
+Keep using the broken chute and watch it erode further,
+
+178
+00:10:53,399 --> 00:10:56,208
+or reduce the flow and let the lake rise.
+
+179
+00:10:56,658 --> 00:11:00,990
+They reduced it, and on February eleventh, for the first time in
+
+180
+00:11:00,990 --> 00:11:06,255
+the dam's nearly fifty-year life, the lake poured over the emergency spillway.
+
+181
+00:11:07,602 --> 00:11:10,875
+The emergency spillway was carrying less than four
+
+182
+00:11:10,875 --> 00:11:13,249
+percent of what it was designed for.
+
+183
+00:11:13,699 --> 00:11:17,439
+But the water running down the bare hillside below the wall
+
+184
+00:11:17,439 --> 00:11:21,490
+began cutting into the soil and rock, much faster than expected.
+
+185
+00:11:21,940 --> 00:11:27,133
+The erosion did something dangerous: it moved uphill, back toward the wall,
+
+186
+00:11:27,133 --> 00:11:32,121
+like a waterfall eating its way upstream, what engineers call a headcut.
+
+187
+00:11:32,571 --> 00:11:35,991
+If it reached the wall and undermined it, a section of the
+
+188
+00:11:35,991 --> 00:11:39,122
+top of the lake could have been released all at once.
+
+189
+00:11:39,572 --> 00:11:43,661
+On February twelfth, the authorities ordered the evacuation
+
+190
+00:11:43,661 --> 00:11:47,886
+of about one hundred eighty eight thousand people downstream.
+
+191
+00:11:48,336 --> 00:11:52,452
+They opened the gates on the broken main chute to about twenty
+
+192
+00:11:52,452 --> 00:11:57,221
+eight hundred cubic meters per second, sacrificing it to drain the lake.
+
+193
+00:11:57,671 --> 00:12:01,218
+The lake dropped, the emergency spillway stopped flowing,
+
+194
+00:12:01,218 --> 00:12:03,664
+and the headcut never reached the wall.
+
+195
+00:12:04,115 --> 00:12:08,036
+Nobody was killed by the spillway failure, and the dam held.
+
+196
+00:12:09,402 --> 00:12:10,845
+So what broke the chute?
+
+197
+00:12:11,295 --> 00:12:14,666
+An independent forensic team spent a year on it
+
+198
+00:12:14,666 --> 00:12:18,318
+and published a report of almost six hundred pages.
+
+199
+00:12:18,768 --> 00:12:22,373
+The physical mechanism was hiding under the concrete.
+
+200
+00:12:22,823 --> 00:12:25,563
+Water from the chute leaked through cracks and
+
+201
+00:12:25,563 --> 00:12:28,362
+joints in the floor slab and got underneath it.
+
+202
+00:12:28,812 --> 00:12:32,449
+Picture a garden hose pushing water under a heavy rug.
+
+203
+00:12:32,899 --> 00:12:38,264
+With fast water rushing over the top and pressurized water underneath, the
+
+204
+00:12:38,264 --> 00:12:42,700
+slab was lifted up like a lid, a force engineers call uplift.
+
+205
+00:12:43,150 --> 00:12:45,927
+Once a piece was gone, the fast water hit
+
+206
+00:12:45,927 --> 00:12:49,300
+the weak, weathered rock below and carved it away.
+
+207
+00:12:49,750 --> 00:12:52,756
+But the team said there was no single root cause.
+
+208
+00:12:53,206 --> 00:12:58,910
+They called it a long-term systemic failure: weak as-built details and repairs
+
+209
+00:12:58,910 --> 00:13:04,398
+that didn't last, which decades of inspections never recognized as serious.
+
+210
+00:13:04,848 --> 00:13:09,150
+Rebuilding both spillways cost about one point one billion dollars.
+
+211
+00:13:10,535 --> 00:13:13,799
+Here's why this matters to anyone who lives near a river.
+
+212
+00:13:14,249 --> 00:13:17,783
+There are tens of thousands of large dams in the
+
+213
+00:13:17,783 --> 00:13:22,327
+world, and many were designed decades ago, with older rainfall
+
+214
+00:13:22,327 --> 00:13:26,582
+records and older ideas about what a spillway floor needs.
+
+215
+00:13:27,032 --> 00:13:32,350
+Today, engineers re-check them against new flood estimates, add drains
+
+216
+00:13:32,350 --> 00:13:37,293
+and steel anchors under spillway slabs, armor emergency spillways
+
+217
+00:13:37,293 --> 00:13:41,038
+with concrete, and watch for the small signs that
+
+218
+00:13:41,038 --> 00:13:46,056
+came before Oroville: cracks, wet spots, drains that stop flowing.
+
+219
+00:13:46,506 --> 00:13:49,427
+If you live below a dam, it's worth knowing
+
+220
+00:13:49,427 --> 00:13:53,343
+two things: how your local authority sends flood warnings,
+
+221
+00:13:53,343 --> 00:13:56,462
+and which way you'd go to reach higher ground.
+
+222
+00:13:56,912 --> 00:14:00,881
+The people below Oroville did, with only hours of warning.
+
+223
+00:14:02,235 --> 00:14:05,796
+So, how does a spillway stop a flood from destroying a dam?
+
+224
+00:14:06,246 --> 00:14:08,740
+It gives the flood a planned way out,
+
+225
+00:14:08,740 --> 00:14:11,430
+sized for a storm nobody expects to see.
+
+226
+00:14:11,880 --> 00:14:14,689
+A curved crest that lets water hug the concrete.
+
+227
+00:14:15,139 --> 00:14:17,976
+Gates that send the lake's push into a single pin.
+
+228
+00:14:18,426 --> 00:14:21,360
+Air that turns destructive bubbles into a cushion.
+
+229
+00:14:21,810 --> 00:14:25,006
+And at the bottom, a hydraulic jump or a ski
+
+230
+00:14:25,006 --> 00:14:30,048
+jump that destroys gigawatts of energy before it reaches the riverbed.
+
+231
+00:14:30,498 --> 00:14:32,979
+Oroville shows the other half of the lesson.
+
+232
+00:14:33,429 --> 00:14:36,998
+The spillway is not a backup part of the dam, it is
+
+233
+00:14:36,998 --> 00:14:40,911
+the part that saves it, and it only works if every slab,
+
+234
+00:14:40,911 --> 00:14:45,098
+drain and hillside around it is as strong as the dam itself.
+
+235
+00:14:45,548 --> 00:14:47,584
+Is there a dam near where you live,
+
+236
+00:14:47,584 --> 00:14:50,129
+and have you ever seen its spillway running?
+
+237
+00:14:50,579 --> 00:14:51,885
+Tell me in the comments.
+
+238
+00:14:52,335 --> 00:14:54,403
+Thanks for watching, and the next
+
+239
+00:14:54,403 --> 00:14:56,592
+video is waiting for you on screen.
