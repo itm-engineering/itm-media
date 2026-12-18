@@ -1,0 +1,67 @@
+1
+00:00:00,150 --> 00:00:01,113
+Koca bir ülke saniyeler
+
+2
+00:00:01,113 --> 00:00:02,700
+içinde nasıl karanlığa gömülür?
+
+3
+00:00:03,150 --> 00:00:05,380
+Bu hafta Nijerya'nın ulusal elektrik şebekesi
+
+4
+00:00:05,380 --> 00:00:07,228
+iki günde iki kez çöktü.
+
+5
+00:00:07,678 --> 00:00:09,649
+Şebeke işletmecisine göre ilkinde dört büyük iletim
+
+6
+00:00:09,649 --> 00:00:12,360
+hattı aynı anda devre dışı kaldı
+
+7
+00:00:12,360 --> 00:00:15,071
+ve sekiz yüz megavattan fazla güç kesildi.
+
+8
+00:00:15,521 --> 00:00:17,608
+Şebekede neredeyse hiç depolama yoktur: üretim
+
+9
+00:00:17,608 --> 00:00:20,599
+her saniye tüketime eşit olmalıdır.
+
+10
+00:00:21,049 --> 00:00:22,447
+Büyük bir parça kaybolunca
+
+11
+00:00:22,447 --> 00:00:24,734
+kalan jeneratörler yavaşlar.
+
+12
+00:00:25,184 --> 00:00:26,845
+Kendilerini korumak için birbiri
+
+13
+00:00:26,845 --> 00:00:28,801
+ardına devreden çıkarlar.
+
+14
+00:00:29,251 --> 00:00:32,765
+Araştırmacılar ikinci çöküşü hâlâ inceliyor.
+
+15
+00:00:33,215 --> 00:00:34,483
+Peki şebeke çöktüğünde hastaneleri
+
+16
+00:00:34,483 --> 00:00:36,015
+ne çalışır durumda tutar?
+
+17
+00:00:36,465 --> 00:00:38,336
+Videonun tamamı: aşağıdaki bağlantıya dokunun.
