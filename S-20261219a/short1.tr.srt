@@ -1,0 +1,55 @@
+1
+00:00:00,150 --> 00:00:02,136
+Üç pimli bir fişe yakından bakın.
+
+2
+00:00:02,586 --> 00:00:04,743
+Neden bir pim diğerlerinden daha uzun?
+
+3
+00:00:05,193 --> 00:00:07,474
+Bu topraklama pimi, toprak hattı da denir.
+
+4
+00:00:07,924 --> 00:00:10,040
+Daha uzun olduğu için fişi
+
+5
+00:00:10,040 --> 00:00:11,711
+takarken ilk o temas eder, çekerken
+
+6
+00:00:11,711 --> 00:00:13,215
+de en son o ayrılır.
+
+7
+00:00:13,665 --> 00:00:15,326
+Böylece fiş takılı olduğu sürece,
+
+8
+00:00:15,326 --> 00:00:17,664
+arızalı metal bir gövdenin toprağa
+
+9
+00:00:17,664 --> 00:00:19,326
+giden güvenli bir yolu olur.
+
+10
+00:00:19,776 --> 00:00:22,603
+Birçok prizde bu uzun pim, gerilimli
+
+11
+00:00:22,603 --> 00:00:25,758
+delikleri kapatan küçük kapakları da iterek açar.
+
+12
+00:00:26,208 --> 00:00:27,709
+Ama bir arıza olduğunda
+
+13
+00:00:27,709 --> 00:00:29,440
+elektriği gerçekte ne keser?
+
+14
+00:00:29,890 --> 00:00:31,761
+Videonun tamamı: aşağıdaki bağlantıya dokunun.
