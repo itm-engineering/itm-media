@@ -1,0 +1,75 @@
+1
+00:00:00,150 --> 00:00:02,086
+Elektrik kesildiğinde televizyonunuzun ve
+
+2
+00:00:02,086 --> 00:00:03,719
+bilgisayarınızın fişini çekin.
+
+3
+00:00:04,169 --> 00:00:04,709
+Neden?
+
+4
+00:00:05,159 --> 00:00:07,221
+Çünkü elektrik geri geldiğinde her
+
+5
+00:00:07,221 --> 00:00:09,342
+zaman yumuşak bir şekilde gelmez.
+
+6
+00:00:09,792 --> 00:00:11,825
+Bütün sokağınız aynı anda açılır.
+
+7
+00:00:12,275 --> 00:00:15,068
+Binlerce buzdolabı, klima ve motor
+
+8
+00:00:15,068 --> 00:00:17,666
+birlikte çalışmaya başlar ve her biri
+
+9
+00:00:17,666 --> 00:00:19,550
+büyük bir akım darbesi çeker.
+
+10
+00:00:20,000 --> 00:00:21,990
+Bu, hassas elektroniklerin sevmediği gerilim
+
+11
+00:00:21,990 --> 00:00:24,852
+düşmelerine ve sıçramalarına yol açabilir.
+
+12
+00:00:25,302 --> 00:00:27,429
+Elektriğin ne zaman geldiğini anlamak
+
+13
+00:00:27,429 --> 00:00:29,799
+için bir lambayı açık bırakın,
+
+14
+00:00:29,799 --> 00:00:31,440
+sonra cihazları birkaçar birkaçar takın.
+
+15
+00:00:31,890 --> 00:00:33,182
+Elektrik şirketleri de aynısını
+
+16
+00:00:33,182 --> 00:00:35,542
+mahalle mahalle yapar.
+
+17
+00:00:35,992 --> 00:00:37,196
+Peki neden her şeyi
+
+18
+00:00:37,196 --> 00:00:38,662
+bir anda açamıyorlar?
+
+19
+00:00:39,112 --> 00:00:40,983
+Videonun tamamı: aşağıdaki bağlantıya dokunun.
