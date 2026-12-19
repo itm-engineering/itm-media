@@ -1,0 +1,955 @@
+1
+00:00:00,150 --> 00:00:05,030
+August fourteenth, two thousand three, just after four in the afternoon.
+
+2
+00:00:05,480 --> 00:00:08,652
+In about seven minutes, fifty million people in
+
+3
+00:00:08,652 --> 00:00:12,155
+the United States and Canada lose their electricity.
+
+4
+00:00:12,605 --> 00:00:15,940
+New York, Detroit, Cleveland, Toronto, Ottawa.
+
+5
+00:00:16,390 --> 00:00:21,005
+Trains stop in tunnels, people are stuck in elevators, and traffic
+
+6
+00:00:21,005 --> 00:00:25,413
+lights go dark across eight states and the province of Ontario.
+
+7
+00:00:25,863 --> 00:00:27,141
+Nothing exploded.
+
+8
+00:00:27,591 --> 00:00:29,120
+No storm, no attack.
+
+9
+00:00:29,570 --> 00:00:33,033
+It started hours earlier, with a few trees in Ohio
+
+10
+00:00:33,033 --> 00:00:37,174
+and an alarm in a control room that quietly stopped working.
+
+11
+00:00:37,624 --> 00:00:39,996
+So how can a problem that small spread
+
+12
+00:00:39,996 --> 00:00:43,403
+across half a continent faster than anyone could react?
+
+13
+00:00:43,853 --> 00:00:47,899
+The surprising answer is that much of the damage was done by
+
+14
+00:00:47,899 --> 00:00:52,941
+the safety systems themselves, doing exactly what they were designed to do.
+
+15
+00:01:02,838 --> 00:01:04,845
+To understand that, you have to
+
+16
+00:01:04,845 --> 00:01:07,041
+see the grid the way engineers do.
+
+17
+00:01:07,491 --> 00:01:10,728
+It's not a bunch of separate power plants and cables.
+
+18
+00:01:11,178 --> 00:01:15,598
+It's one enormous machine, spread over thousands of kilometers.
+
+19
+00:01:16,048 --> 00:01:20,463
+Every big generator in the eastern half of North America spins
+
+20
+00:01:20,463 --> 00:01:24,668
+in perfect step with every other one, sixty times a second.
+
+21
+00:01:25,118 --> 00:01:26,912
+And there's almost no storage.
+
+22
+00:01:27,362 --> 00:01:29,928
+The electricity you use right now was
+
+23
+00:01:29,928 --> 00:01:32,426
+produced a fraction of a second ago.
+
+24
+00:01:32,876 --> 00:01:35,390
+Picture a long line of cyclists on a
+
+25
+00:01:35,390 --> 00:01:38,379
+tandem bike, all pedaling one shared chain.
+
+26
+00:01:38,829 --> 00:01:40,238
+The load is the hill.
+
+27
+00:01:40,688 --> 00:01:42,561
+If the hill gets steeper and
+
+28
+00:01:42,561 --> 00:01:45,919
+nobody pedals harder, everyone slows down together.
+
+29
+00:01:46,369 --> 00:01:48,960
+On the grid, that slowing shows up as
+
+30
+00:01:48,960 --> 00:01:52,234
+frequency, and operators watch it every second.
+
+31
+00:01:52,684 --> 00:01:55,463
+Supply and demand have to match, all the
+
+32
+00:01:55,463 --> 00:01:58,513
+time, or the whole machine starts to wobble.
+
+33
+00:01:59,871 --> 00:02:02,375
+Here's the second thing most people don't know.
+
+34
+00:02:02,825 --> 00:02:05,482
+You can't tell electricity which wire to take.
+
+35
+00:02:05,932 --> 00:02:09,228
+It's like water poured onto a field full of channels.
+
+36
+00:02:09,678 --> 00:02:12,754
+It spreads through every possible path at once,
+
+37
+00:02:12,754 --> 00:02:15,189
+and the easiest paths carry the most.
+
+38
+00:02:15,639 --> 00:02:20,048
+So when one transmission line switches off, its power doesn't wait.
+
+39
+00:02:20,498 --> 00:02:22,137
+In a few thousandths of a
+
+40
+00:02:22,137 --> 00:02:24,911
+second it jumps onto the neighboring lines.
+
+41
+00:02:25,361 --> 00:02:26,708
+Usually that's fine.
+
+42
+00:02:27,158 --> 00:02:29,871
+Grids are planned so that any single line
+
+43
+00:02:29,871 --> 00:02:33,359
+or generator can fail and everything else carries on.
+
+44
+00:02:33,809 --> 00:02:36,442
+Engineers call it the N minus one rule.
+
+45
+00:02:36,892 --> 00:02:40,709
+But after that first loss, the system is a little closer
+
+46
+00:02:40,709 --> 00:02:44,391
+to its limits, and operators are supposed to adjust it
+
+47
+00:02:44,391 --> 00:02:48,475
+within about thirty minutes, so it can survive the next one.
+
+48
+00:02:48,925 --> 00:02:51,268
+Keep that thirty minute window in mind.
+
+49
+00:02:51,718 --> 00:02:54,252
+On August fourteenth, it kept getting missed.
+
+50
+00:02:55,605 --> 00:02:58,357
+The third piece is simple physics, and you
+
+51
+00:02:58,357 --> 00:03:00,085
+can see it on any hot day.
+
+52
+00:03:00,535 --> 00:03:05,684
+A high voltage line is bare aluminum and steel, hanging between towers.
+
+53
+00:03:06,134 --> 00:03:09,284
+Current heats the metal, and hot metal expands.
+
+54
+00:03:09,734 --> 00:03:12,369
+The line gets slightly longer, so it droops
+
+55
+00:03:12,369 --> 00:03:14,404
+lower in the middle of each span.
+
+56
+00:03:14,854 --> 00:03:18,469
+More current, hotter air, less wind, and the line can
+
+57
+00:03:18,469 --> 00:03:21,750
+sag several meters lower than on a cool morning.
+
+58
+00:03:22,200 --> 00:03:24,297
+That's why the strip of land under
+
+59
+00:03:24,297 --> 00:03:26,036
+a line has to be kept clear.
+
+60
+00:03:26,486 --> 00:03:29,302
+A line at three hundred forty five thousand
+
+61
+00:03:29,302 --> 00:03:31,926
+volts doesn't even need to touch a tree.
+
+62
+00:03:32,376 --> 00:03:35,983
+If it gets close enough, the electricity jumps the gap
+
+63
+00:03:35,983 --> 00:03:38,738
+as an arc, a short circuit to the ground.
+
+64
+00:03:39,188 --> 00:03:43,464
+And August fourteenth was hot, over thirty one degrees Celsius
+
+65
+00:03:43,464 --> 00:03:47,875
+in much of the region, with air conditioners running everywhere.
+
+66
+00:03:52,159 --> 00:03:53,229
+Now the story.
+
+67
+00:03:53,679 --> 00:03:57,799
+Northern Ohio, served by a utility called FirstEnergy,
+
+68
+00:03:57,799 --> 00:04:00,944
+around the cities of Cleveland and Akron.
+
+69
+00:04:01,395 --> 00:04:05,823
+At twelve fifteen, a computer tool at the regional reliability
+
+70
+00:04:05,823 --> 00:04:10,744
+coordinator, the organization that watches the bigger picture, starts
+
+71
+00:04:10,744 --> 00:04:14,258
+giving bad results and is switched off for a fix.
+
+72
+00:04:14,708 --> 00:04:17,595
+That tool, a state estimator, is what tells
+
+73
+00:04:17,595 --> 00:04:21,072
+engineers what would happen if the next line failed.
+
+74
+00:04:21,522 --> 00:04:25,385
+It's not working properly again until just before the end.
+
+75
+00:04:25,835 --> 00:04:28,571
+At one thirty one, a large generator
+
+76
+00:04:28,571 --> 00:04:32,343
+near Cleveland, Eastlake unit five, trips offline.
+
+77
+00:04:32,793 --> 00:04:34,920
+That's not a disaster by itself.
+
+78
+00:04:35,370 --> 00:04:38,674
+But now the Cleveland area has to import more
+
+79
+00:04:38,674 --> 00:04:41,834
+power over its transmission lines, on a hot
+
+80
+00:04:41,834 --> 00:04:45,137
+day, so those lines run warmer and sag lower.
+
+81
+00:04:45,587 --> 00:04:47,558
+The machine has taken its first hit.
+
+82
+00:04:48,926 --> 00:04:52,656
+Then, at two fourteen, something much quieter happens.
+
+83
+00:04:53,106 --> 00:04:57,475
+In FirstEnergy's control room, the alarm system stops working.
+
+84
+00:04:57,925 --> 00:04:59,985
+No siren, no error message.
+
+85
+00:05:00,435 --> 00:05:01,783
+It just goes silent.
+
+86
+00:05:02,233 --> 00:05:04,574
+Investigators later traced it to a
+
+87
+00:05:04,574 --> 00:05:07,450
+rare software bug called a race condition.
+
+88
+00:05:07,900 --> 00:05:10,798
+Imagine two people trying to write on the same
+
+89
+00:05:10,798 --> 00:05:13,695
+line of the same notebook at the same instant.
+
+90
+00:05:14,145 --> 00:05:16,188
+Their words get tangled, and the
+
+91
+00:05:16,188 --> 00:05:19,098
+program waiting to read that notebook freezes.
+
+92
+00:05:19,548 --> 00:05:23,161
+New alarms stop appearing, but the screens look normal.
+
+93
+00:05:23,611 --> 00:05:25,560
+The operators have no idea.
+
+94
+00:05:26,010 --> 00:05:29,749
+For more than an hour, they believe that no news is good
+
+95
+00:05:29,749 --> 00:05:34,078
+news, while their system is sending them warnings nobody can see.
+
+96
+00:05:34,528 --> 00:05:37,700
+Neighboring utilities even call to ask about line
+
+97
+00:05:37,700 --> 00:05:41,505
+trips, and the answers don't match what's really happening.
+
+98
+00:05:44,893 --> 00:05:48,118
+At three oh five, south of Cleveland, a major
+
+99
+00:05:48,118 --> 00:05:51,763
+line called Harding to Chamberlin sags into a tree.
+
+100
+00:05:52,213 --> 00:05:55,155
+There's a flash, and protective relays switch the
+
+101
+00:05:55,155 --> 00:05:57,273
+line off in a fraction of a second.
+
+102
+00:05:57,723 --> 00:05:59,735
+That's the protection working correctly.
+
+103
+00:06:00,185 --> 00:06:02,626
+Here's what makes investigators wince.
+
+104
+00:06:03,076 --> 00:06:05,221
+The line was carrying only about
+
+105
+00:06:05,221 --> 00:06:07,951
+forty four percent of its rated capacity.
+
+106
+00:06:08,401 --> 00:06:09,766
+It wasn't overloaded.
+
+107
+00:06:10,216 --> 00:06:12,971
+The trees under it had simply grown too tall.
+
+108
+00:06:13,421 --> 00:06:16,871
+Its power instantly shifts onto the neighboring lines,
+
+109
+00:06:16,871 --> 00:06:19,256
+the way water finds the next channel.
+
+110
+00:06:19,706 --> 00:06:22,335
+In the control room, no alarm sounds.
+
+111
+00:06:22,785 --> 00:06:27,281
+The thirty minute clock starts, and nobody in Ohio knows it's ticking.
+
+112
+00:06:28,626 --> 00:06:32,932
+At three thirty two, a second big line, Hanna to Juniper, now
+
+113
+00:06:32,932 --> 00:06:37,516
+carrying extra power and sagging lower, touches a tree and trips.
+
+114
+00:06:37,966 --> 00:06:42,398
+At three forty one, a third, Star to South Canton, goes too.
+
+115
+00:06:42,848 --> 00:06:47,013
+Each time, the same amount of power is squeezed into fewer paths.
+
+116
+00:06:47,463 --> 00:06:49,906
+Think of a highway where lanes close one
+
+117
+00:06:49,906 --> 00:06:52,826
+by one, but the traffic doesn't get any smaller.
+
+118
+00:06:53,276 --> 00:06:57,843
+Now the smaller, lower voltage lines underneath start to overload,
+
+119
+00:06:57,843 --> 00:07:00,911
+and more than a dozen of them trip in a row.
+
+120
+00:07:01,361 --> 00:07:03,753
+Voltage in the Cleveland area sinks.
+
+121
+00:07:04,203 --> 00:07:06,353
+Lights there would have looked a little dim.
+
+122
+00:07:06,803 --> 00:07:11,800
+Investigators later calculated that cutting power to about one and a half
+
+123
+00:07:11,800 --> 00:07:18,147
+thousand megawatts of customers around Cleveland and Akron, a deliberate, controlled blackout
+
+124
+00:07:18,147 --> 00:07:22,806
+of part of one region, could have stopped everything that came next.
+
+125
+00:07:23,256 --> 00:07:24,854
+But you can't make that call
+
+126
+00:07:24,854 --> 00:07:27,059
+if your screen says everything is fine.
+
+127
+00:07:31,347 --> 00:07:34,264
+At five minutes past four, comes the moment
+
+128
+00:07:34,264 --> 00:07:37,845
+that turns a regional problem into a continental one.
+
+129
+00:07:38,295 --> 00:07:42,942
+A key line called Sammis to Star is still holding Ohio together.
+
+130
+00:07:43,392 --> 00:07:45,480
+It's carrying a huge current at
+
+131
+00:07:45,480 --> 00:07:48,547
+low voltage, and that confuses its protection.
+
+132
+00:07:48,997 --> 00:07:52,597
+Its relay works like a guard measuring how far away
+
+133
+00:07:52,597 --> 00:07:56,475
+a short circuit is, using voltage and current together.
+
+134
+00:07:56,924 --> 00:07:59,873
+Low voltage plus high current is exactly
+
+135
+00:07:59,873 --> 00:08:02,822
+what a distant short circuit looks like.
+
+136
+00:08:03,272 --> 00:08:06,254
+So its long range setting, called zone three,
+
+137
+00:08:06,254 --> 00:08:09,171
+decides there's a fault, and opens the line.
+
+138
+00:08:09,621 --> 00:08:11,021
+There was no short circuit.
+
+139
+00:08:11,471 --> 00:08:13,374
+The line was just overloaded.
+
+140
+00:08:13,824 --> 00:08:17,241
+The relay did exactly what it was set to do, and in
+
+141
+00:08:17,241 --> 00:08:21,315
+doing it, it cut one of the last links feeding northern Ohio.
+
+142
+00:08:21,765 --> 00:08:25,009
+From here, the cascade no longer needs any trees.
+
+143
+00:08:26,381 --> 00:08:29,020
+Now the power that Ohio and Michigan still
+
+144
+00:08:29,020 --> 00:08:31,537
+need starts looking for any path at all.
+
+145
+00:08:31,987 --> 00:08:34,923
+At about ten past four, it surges around
+
+146
+00:08:34,923 --> 00:08:38,862
+Lake Erie, through Pennsylvania, New York and Ontario.
+
+147
+00:08:39,312 --> 00:08:42,140
+On the lines north of the lake, the flow
+
+148
+00:08:42,140 --> 00:08:45,245
+becomes more than ten times bigger in half a
+
+149
+00:08:45,245 --> 00:08:49,039
+minute, and then, for a moment, it reversed direction.
+
+150
+00:08:49,489 --> 00:08:52,478
+Relays all over the region see wild swings
+
+151
+00:08:52,478 --> 00:08:55,744
+of voltage and current, and they do their job.
+
+152
+00:08:56,194 --> 00:08:57,255
+Lines open.
+
+153
+00:08:57,705 --> 00:08:59,338
+Michigan splits in two.
+
+154
+00:08:59,788 --> 00:09:02,221
+Cleveland separates from Pennsylvania.
+
+155
+00:09:02,671 --> 00:09:04,854
+New York disconnects from New England.
+
+156
+00:09:05,304 --> 00:09:09,220
+The giant machine breaks into islands, and each island
+
+157
+00:09:09,220 --> 00:09:12,780
+now has to balance itself, on its own, instantly.
+
+158
+00:09:13,230 --> 00:09:14,516
+Most of them can't.
+
+159
+00:09:17,914 --> 00:09:20,073
+Remember the cyclists on one chain.
+
+160
+00:09:20,523 --> 00:09:23,156
+Inside an island with too much load,
+
+161
+00:09:23,156 --> 00:09:26,428
+the generators slow down and frequency drops.
+
+162
+00:09:26,878 --> 00:09:30,213
+Inside an island with too little load, they speed up.
+
+163
+00:09:30,663 --> 00:09:34,771
+A turbine spinning at the wrong speed can tear itself apart, so
+
+164
+00:09:34,771 --> 00:09:39,521
+every power plant has protection that disconnects it before that happens.
+
+165
+00:09:39,971 --> 00:09:43,375
+Cities also have automatic systems that shed load,
+
+166
+00:09:43,375 --> 00:09:46,778
+cutting neighborhoods on purpose to save the rest.
+
+167
+00:09:47,228 --> 00:09:49,190
+Some islands survive this way.
+
+168
+00:09:49,640 --> 00:09:52,375
+But in most, every generator that drops out
+
+169
+00:09:52,375 --> 00:09:55,730
+makes the imbalance worse for the ones still running.
+
+170
+00:09:56,180 --> 00:09:59,266
+By about four thirteen, it's essentially over.
+
+171
+00:09:59,716 --> 00:10:03,792
+More than five hundred generating units at two hundred sixty
+
+172
+00:10:03,792 --> 00:10:07,133
+five power plants have shut down, and about sixty
+
+173
+00:10:07,133 --> 00:10:11,342
+one thousand eight hundred megawatts of customer load is gone.
+
+174
+00:10:11,792 --> 00:10:14,517
+Almost all of those plants were not damaged.
+
+175
+00:10:14,967 --> 00:10:17,312
+They switched themselves off to stay safe.
+
+176
+00:10:21,602 --> 00:10:25,347
+For people on the ground, it felt like the world just stopped.
+
+177
+00:10:25,797 --> 00:10:28,880
+In New York, hundreds of subway trains halted,
+
+178
+00:10:28,880 --> 00:10:31,963
+and passengers walked out through the tunnels.
+
+179
+00:10:32,413 --> 00:10:36,032
+Office workers walked down dozens of flights of stairs in
+
+180
+00:10:36,032 --> 00:10:39,214
+the heat, and many walked home across the bridges.
+
+181
+00:10:39,664 --> 00:10:43,063
+In Detroit and Cleveland, the pumps that push water
+
+182
+00:10:43,063 --> 00:10:46,461
+up into tanks and through the pipes lost power, and
+
+183
+00:10:46,461 --> 00:10:49,533
+people were told to boil their water for days.
+
+184
+00:10:49,983 --> 00:10:54,355
+Mobile phone networks struggled, and gas stations couldn't pump fuel.
+
+185
+00:10:54,805 --> 00:10:58,205
+And yet, that night, many people remember something
+
+186
+00:10:58,205 --> 00:11:01,996
+else: neighbors outside, cooking together, and a sky full
+
+187
+00:11:01,996 --> 00:11:04,742
+of stars over cities that never see them.
+
+188
+00:11:05,192 --> 00:11:10,471
+Hospitals, airports and emergency services ran on backup generators.
+
+189
+00:11:10,921 --> 00:11:14,299
+The real question for engineers was a different one.
+
+190
+00:11:14,749 --> 00:11:16,831
+If almost nothing was broken, why
+
+191
+00:11:16,831 --> 00:11:19,159
+couldn't they just switch it back on?
+
+192
+00:11:20,502 --> 00:11:22,757
+Because a dead grid can't start itself.
+
+193
+00:11:23,207 --> 00:11:27,082
+Most big power plants need electricity to run their own
+
+194
+00:11:27,082 --> 00:11:30,819
+pumps, fans and controls before they can produce any.
+
+195
+00:11:31,269 --> 00:11:35,662
+So restoration begins with special black start plants, like
+
+196
+00:11:35,662 --> 00:11:38,809
+hydro dams or small gas turbines, that can
+
+197
+00:11:38,809 --> 00:11:42,030
+start with little or no help from the grid.
+
+198
+00:11:42,480 --> 00:11:45,712
+They energize one line, then a substation, then
+
+199
+00:11:45,712 --> 00:11:48,271
+the next power plant, piece by piece.
+
+200
+00:11:48,721 --> 00:11:52,519
+Customers are added in small blocks, because switching on a
+
+201
+00:11:52,519 --> 00:11:55,874
+whole city at once would crash the new island again.
+
+202
+00:11:56,324 --> 00:12:00,079
+Then each island has to be synchronized, matched in speed
+
+203
+00:12:00,079 --> 00:12:03,510
+and timing, before it can be joined to its neighbor.
+
+204
+00:12:03,960 --> 00:12:07,055
+Nuclear plants, once they shut down, typically
+
+205
+00:12:07,055 --> 00:12:09,163
+can't return for a day or more.
+
+206
+00:12:09,613 --> 00:12:12,629
+Some places had power back in a couple of hours.
+
+207
+00:12:13,079 --> 00:12:15,831
+Parts of New York waited until the next
+
+208
+00:12:15,831 --> 00:12:18,858
+day, and some areas waited up to four days.
+
+209
+00:12:20,235 --> 00:12:22,413
+A joint United States and Canada
+
+210
+00:12:22,413 --> 00:12:25,448
+task force spent months on the investigation.
+
+211
+00:12:25,898 --> 00:12:30,775
+Its conclusion was not one villain, but several layers failing together.
+
+212
+00:12:31,225 --> 00:12:32,975
+Trees that hadn't been trimmed.
+
+213
+00:12:33,425 --> 00:12:36,651
+An alarm system that failed without telling anyone.
+
+214
+00:12:37,101 --> 00:12:41,199
+Operators who didn't understand how weak their system had become.
+
+215
+00:12:41,650 --> 00:12:45,010
+And oversight tools that weren't working when they were needed.
+
+216
+00:12:45,460 --> 00:12:48,290
+The cost in the United States alone was
+
+217
+00:12:48,290 --> 00:12:51,899
+estimated at between four and ten billion dollars.
+
+218
+00:12:52,349 --> 00:12:57,255
+Before two thousand three, many grid reliability rules were voluntary.
+
+219
+00:12:57,705 --> 00:13:00,032
+After a new law in two thousand
+
+220
+00:13:00,032 --> 00:13:03,377
+five, they became mandatory, with real fines.
+
+221
+00:13:03,827 --> 00:13:09,640
+Utilities now have strict rules for clearing vegetation under major lines, control
+
+222
+00:13:09,640 --> 00:13:14,752
+rooms must know when their own alarms fail, and protection settings like
+
+223
+00:13:14,752 --> 00:13:20,074
+zone three were reviewed so overloads aren't mistaken for faults as easily.
+
+224
+00:13:21,435 --> 00:13:25,140
+So why did the two thousand three blackout spread so fast?
+
+225
+00:13:25,590 --> 00:13:29,458
+Because the grid is one machine, and power moves at nearly the
+
+226
+00:13:29,458 --> 00:13:34,185
+speed of light, while people need minutes to understand what they're seeing.
+
+227
+00:13:34,635 --> 00:13:38,711
+For over an hour, the operators had time, but no information.
+
+228
+00:13:39,161 --> 00:13:42,903
+In the final seven minutes, the protection systems had
+
+229
+00:13:42,903 --> 00:13:46,713
+information, but each one only saw its own small piece,
+
+230
+00:13:46,713 --> 00:13:49,707
+and each one did the safe thing for itself.
+
+231
+00:13:50,157 --> 00:13:53,384
+Together, those safe choices turned off half a continent.
+
+232
+00:13:53,834 --> 00:13:57,721
+Grids are much better watched today, but large blackouts
+
+233
+00:13:57,721 --> 00:14:00,927
+still happen, like the one that darkened Spain
+
+234
+00:14:00,927 --> 00:14:04,541
+and Portugal in seconds in two thousand twenty five.
+
+235
+00:14:04,991 --> 00:14:09,432
+The lesson engineers took from that August afternoon is simple:
+
+236
+00:14:09,432 --> 00:14:13,180
+the most dangerous failure is the one nobody can see.
+
+237
+00:14:13,630 --> 00:14:14,868
+Thanks for watching.
+
+238
+00:14:15,318 --> 00:14:18,114
+Where were you the last time the power went out,
+
+239
+00:14:18,114 --> 00:14:20,339
+and how long did it take to come back?

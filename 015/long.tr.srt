@@ -1,0 +1,955 @@
+1
+00:00:00,150 --> 00:00:05,030
+On dört Ağustos iki bin üç, öğleden sonra saat dördü biraz geçe.
+
+2
+00:00:05,480 --> 00:00:08,652
+Yaklaşık yedi dakika içinde Amerika Birleşik Devletleri
+
+3
+00:00:08,652 --> 00:00:12,155
+ve Kanada'da elli milyon kişi elektriğini kaybediyor.
+
+4
+00:00:12,605 --> 00:00:15,940
+New York, Detroit, Cleveland, Toronto, Ottawa.
+
+5
+00:00:16,390 --> 00:00:21,005
+Trenler tünellerde duruyor, insanlar asansörlerde mahsur kalıyor ve
+
+6
+00:00:21,005 --> 00:00:25,413
+sekiz eyalette ve Ontario eyaletinde trafik ışıkları sönüyor.
+
+7
+00:00:25,863 --> 00:00:27,141
+Hiçbir şey patlamadı.
+
+8
+00:00:27,591 --> 00:00:29,120
+Fırtına yok, saldırı yok.
+
+9
+00:00:29,570 --> 00:00:33,033
+Saatler önce, Ohio'daki birkaç ağaçla ve bir kontrol
+
+10
+00:00:33,033 --> 00:00:37,174
+odasında sessizce çalışmayı bırakan bir alarmla başladı.
+
+11
+00:00:37,624 --> 00:00:39,996
+Peki bu kadar küçük bir sorun,
+
+12
+00:00:39,996 --> 00:00:43,403
+kimse tepki veremeden nasıl yarım kıtaya yayılabilir?
+
+13
+00:00:43,853 --> 00:00:47,899
+Şaşırtıcı cevap şu: hasarın büyük kısmını, tam da
+
+14
+00:00:47,899 --> 00:00:52,941
+tasarlandıkları işi yapan güvenlik sistemlerinin kendisi yaptı.
+
+15
+00:01:02,838 --> 00:01:04,845
+Bunu anlamak için şebekeyi
+
+16
+00:01:04,845 --> 00:01:07,041
+mühendislerin gördüğü gibi görmeniz gerekir.
+
+17
+00:01:07,491 --> 00:01:10,728
+O, birbirinden ayrı santraller ve kablolar yığını değildir.
+
+18
+00:01:11,178 --> 00:01:15,598
+Binlerce kilometreye yayılmış tek ve devasa bir makinedir.
+
+19
+00:01:16,048 --> 00:01:20,463
+Kuzey Amerika'nın doğu yarısındaki her büyük jeneratör, diğer
+
+20
+00:01:20,463 --> 00:01:24,668
+hepsiyle tam uyum içinde, saniyede altmış kez döner.
+
+21
+00:01:25,118 --> 00:01:26,912
+Ve neredeyse hiç depolama yoktur.
+
+22
+00:01:27,362 --> 00:01:29,928
+Şu anda kullandığınız elektrik, saniyenin küçük
+
+23
+00:01:29,928 --> 00:01:32,426
+bir kesri kadar önce üretildi.
+
+24
+00:01:32,876 --> 00:01:35,390
+Hepsi ortak tek bir zinciri çeviren, uzun bir
+
+25
+00:01:35,390 --> 00:01:38,379
+sıra bisikletçinin bindiği bir tandem bisiklet düşünün.
+
+26
+00:01:38,829 --> 00:01:40,238
+Yük, yokuştur.
+
+27
+00:01:40,688 --> 00:01:42,561
+Yokuş dikleşir ve kimse daha sert
+
+28
+00:01:42,561 --> 00:01:45,919
+pedal çevirmezse, herkes birlikte yavaşlar.
+
+29
+00:01:46,369 --> 00:01:48,960
+Şebekede bu yavaşlama frekans olarak görünür
+
+30
+00:01:48,960 --> 00:01:52,234
+ve operatörler onu her saniye izler.
+
+31
+00:01:52,684 --> 00:01:55,463
+Arz ve talep her an eşleşmek
+
+32
+00:01:55,463 --> 00:01:58,513
+zorundadır, yoksa bütün makine sallanmaya başlar.
+
+33
+00:01:59,871 --> 00:02:02,375
+Çoğu insanın bilmediği ikinci şey şu.
+
+34
+00:02:02,825 --> 00:02:05,482
+Elektriğe hangi teli kullanacağını söyleyemezsiniz.
+
+35
+00:02:05,932 --> 00:02:09,228
+Kanallarla dolu bir tarlaya dökülen su gibidir.
+
+36
+00:02:09,678 --> 00:02:12,754
+Aynı anda mümkün olan her yoldan yayılır ve
+
+37
+00:02:12,754 --> 00:02:15,189
+en kolay yollar en çok yükü taşır.
+
+38
+00:02:15,639 --> 00:02:20,048
+Yani bir iletim hattı devre dışı kaldığında, onun gücü beklemez.
+
+39
+00:02:20,498 --> 00:02:22,137
+Saniyenin birkaç binde biri
+
+40
+00:02:22,137 --> 00:02:24,911
+içinde komşu hatlara atlar.
+
+41
+00:02:25,361 --> 00:02:26,708
+Genellikle bu sorun değildir.
+
+42
+00:02:27,158 --> 00:02:29,871
+Şebekeler, herhangi tek bir hat ya da jeneratör arızalandığında
+
+43
+00:02:29,871 --> 00:02:33,359
+geri kalan her şeyin çalışmaya devam edeceği şekilde planlanır.
+
+44
+00:02:33,809 --> 00:02:36,442
+Mühendisler buna N eksi bir kuralı der.
+
+45
+00:02:36,892 --> 00:02:40,709
+Ama o ilk kayıptan sonra sistem sınırlarına biraz
+
+46
+00:02:40,709 --> 00:02:44,391
+daha yakındır ve operatörlerin, bir sonrakine dayanabilmesi için
+
+47
+00:02:44,391 --> 00:02:48,475
+onu yaklaşık otuz dakika içinde yeniden ayarlaması gerekir.
+
+48
+00:02:48,925 --> 00:02:51,268
+O otuz dakikalık pencereyi aklınızda tutun.
+
+49
+00:02:51,718 --> 00:02:54,252
+On dört Ağustos'ta bu pencere tekrar tekrar kaçırıldı.
+
+50
+00:02:55,605 --> 00:02:58,357
+Üçüncü parça basit fiziktir ve bunu
+
+51
+00:02:58,357 --> 00:03:00,085
+herhangi bir sıcak günde görebilirsiniz.
+
+52
+00:03:00,535 --> 00:03:05,684
+Bir yüksek gerilim hattı, direkler arasında asılı duran çıplak alüminyum ve çeliktir.
+
+53
+00:03:06,134 --> 00:03:09,284
+Akım metali ısıtır ve ısınan metal genleşir.
+
+54
+00:03:09,734 --> 00:03:12,369
+Hat biraz uzar, bu yüzden her
+
+55
+00:03:12,369 --> 00:03:14,404
+açıklığın ortasında daha aşağı sarkar.
+
+56
+00:03:14,854 --> 00:03:18,469
+Daha fazla akım, daha sıcak hava, daha az rüzgâr ve
+
+57
+00:03:18,469 --> 00:03:21,750
+hat serin bir sabaha göre birkaç metre daha aşağı sarkabilir.
+
+58
+00:03:22,200 --> 00:03:24,297
+Bu yüzden bir hattın altındaki
+
+59
+00:03:24,297 --> 00:03:26,036
+arazi şeridinin temiz tutulması gerekir.
+
+60
+00:03:26,486 --> 00:03:29,302
+Üç yüz kırk beş bin voltluk bir
+
+61
+00:03:29,302 --> 00:03:31,926
+hattın bir ağaca dokunmasına bile gerek yoktur.
+
+62
+00:03:32,376 --> 00:03:35,983
+Yeterince yaklaşırsa, elektrik boşluğu bir ark
+
+63
+00:03:35,983 --> 00:03:38,738
+olarak atlar; toprağa giden bir kısa devre.
+
+64
+00:03:39,188 --> 00:03:43,464
+Ve on dört Ağustos sıcaktı; bölgenin çoğunda otuz
+
+65
+00:03:43,464 --> 00:03:47,875
+bir santigrat derecenin üzerinde ve her yerde klimalar çalışıyordu.
+
+66
+00:03:52,159 --> 00:03:53,229
+Şimdi hikâye.
+
+67
+00:03:53,679 --> 00:03:57,799
+Kuzey Ohio, Cleveland ve Akron şehirleri
+
+68
+00:03:57,799 --> 00:04:00,944
+çevresi; FirstEnergy adlı bir elektrik şirketinin bölgesi.
+
+69
+00:04:01,395 --> 00:04:05,823
+Saat on iki on beşte, büyük resmi izleyen
+
+70
+00:04:05,823 --> 00:04:10,744
+kuruluş olan bölgesel güvenilirlik koordinatöründe bir bilgisayar aracı
+
+71
+00:04:10,744 --> 00:04:14,258
+hatalı sonuçlar vermeye başlıyor ve onarım için kapatılıyor.
+
+72
+00:04:14,708 --> 00:04:17,595
+Bir durum tahmincisi olan bu araç, bir sonraki
+
+73
+00:04:17,595 --> 00:04:21,072
+hat arızalanırsa ne olacağını mühendislere söyleyen şeydir.
+
+74
+00:04:21,522 --> 00:04:25,385
+Neredeyse sona kadar yeniden düzgün çalışmıyor.
+
+75
+00:04:25,835 --> 00:04:28,571
+Saat bir otuz birde Cleveland yakınındaki büyük bir
+
+76
+00:04:28,571 --> 00:04:32,343
+jeneratör, Eastlake beş numaralı ünite, devre dışı kalıyor.
+
+77
+00:04:32,793 --> 00:04:34,920
+Bu tek başına bir felaket değil.
+
+78
+00:04:35,370 --> 00:04:38,674
+Ama artık Cleveland bölgesi, sıcak bir günde, iletim hatları
+
+79
+00:04:38,674 --> 00:04:41,834
+üzerinden daha fazla güç ithal etmek zorunda; bu yüzden
+
+80
+00:04:41,834 --> 00:04:45,137
+o hatlar daha sıcak çalışıyor ve daha aşağı sarkıyor.
+
+81
+00:04:45,587 --> 00:04:47,558
+Makine ilk darbesini almış durumda.
+
+82
+00:04:48,926 --> 00:04:52,656
+Sonra, saat iki on dörtte, çok daha sessiz bir şey oluyor.
+
+83
+00:04:53,106 --> 00:04:57,475
+FirstEnergy'nin kontrol odasında alarm sistemi çalışmayı bırakıyor.
+
+84
+00:04:57,925 --> 00:04:59,985
+Siren yok, hata mesajı yok.
+
+85
+00:05:00,435 --> 00:05:01,783
+Sadece susuyor.
+
+86
+00:05:02,233 --> 00:05:04,574
+Müfettişler daha sonra bunu, yarış durumu
+
+87
+00:05:04,574 --> 00:05:07,450
+denen nadir bir yazılım hatasına bağladı.
+
+88
+00:05:07,900 --> 00:05:10,798
+İki kişinin aynı defterin aynı satırına
+
+89
+00:05:10,798 --> 00:05:13,695
+aynı anda yazmaya çalıştığını düşünün.
+
+90
+00:05:14,145 --> 00:05:16,188
+Kelimeleri birbirine karışır ve o
+
+91
+00:05:16,188 --> 00:05:19,098
+defteri okumayı bekleyen program donar.
+
+92
+00:05:19,548 --> 00:05:23,161
+Yeni alarmlar görünmeyi bırakır ama ekranlar normal görünür.
+
+93
+00:05:23,611 --> 00:05:25,560
+Operatörlerin hiçbir fikri yoktur.
+
+94
+00:05:26,010 --> 00:05:29,749
+Bir saatten uzun süre, haber yoksa her şeyin
+
+95
+00:05:29,749 --> 00:05:34,078
+yolunda olduğuna inanırlar; oysa sistemleri kimsenin göremediği uyarılar gönderiyordur.
+
+96
+00:05:34,528 --> 00:05:37,700
+Komşu elektrik şirketleri hat açmalarını sormak için arar
+
+97
+00:05:37,700 --> 00:05:41,505
+bile, ama verilen cevaplar gerçekte olanla örtüşmez.
+
+98
+00:05:44,893 --> 00:05:48,118
+Saat üçü beş geçe, Cleveland'ın güneyinde, Harding ile
+
+99
+00:05:48,118 --> 00:05:51,763
+Chamberlin arasındaki büyük bir hat bir ağaca doğru sarkıyor.
+
+100
+00:05:52,213 --> 00:05:55,155
+Bir parlama oluyor ve koruma röleleri
+
+101
+00:05:55,155 --> 00:05:57,273
+hattı saniyenin küçük bir kesri içinde kapatıyor.
+
+102
+00:05:57,723 --> 00:05:59,735
+Bu, korumanın doğru çalışmasıdır.
+
+103
+00:06:00,185 --> 00:06:02,626
+Müfettişleri irkilten şey şu.
+
+104
+00:06:03,076 --> 00:06:05,221
+Hat, anma kapasitesinin yalnızca
+
+105
+00:06:05,221 --> 00:06:07,951
+yaklaşık yüzde kırk dördünü taşıyordu.
+
+106
+00:06:08,401 --> 00:06:09,766
+Aşırı yüklü değildi.
+
+107
+00:06:10,216 --> 00:06:12,971
+Altındaki ağaçlar sadece fazla uzamıştı.
+
+108
+00:06:13,421 --> 00:06:16,871
+Gücü, suyun bir sonraki kanalı bulması
+
+109
+00:06:16,871 --> 00:06:19,256
+gibi, anında komşu hatlara kayıyor.
+
+110
+00:06:19,706 --> 00:06:22,335
+Kontrol odasında hiçbir alarm çalmıyor.
+
+111
+00:06:22,785 --> 00:06:27,281
+Otuz dakikalık saat işlemeye başlıyor ve Ohio'da kimse onun işlediğini bilmiyor.
+
+112
+00:06:28,626 --> 00:06:32,932
+Saat üç otuz ikide, artık fazladan güç taşıyan ve daha aşağı sarkan
+
+113
+00:06:32,932 --> 00:06:37,516
+ikinci büyük hat, Hanna ile Juniper arası, bir ağaca değip açıyor.
+
+114
+00:06:37,966 --> 00:06:42,398
+Saat üç kırk birde üçüncüsü, Star ile South Canton arası, o da gidiyor.
+
+115
+00:06:42,848 --> 00:06:47,013
+Her seferinde aynı miktarda güç daha az yola sıkıştırılıyor.
+
+116
+00:06:47,463 --> 00:06:49,906
+Şeritlerin birer birer kapandığı ama trafiğin
+
+117
+00:06:49,906 --> 00:06:52,826
+hiç azalmadığı bir otoyol düşünün.
+
+118
+00:06:53,276 --> 00:06:57,843
+Şimdi alttaki daha küçük, daha düşük gerilimli hatlar aşırı
+
+119
+00:06:57,843 --> 00:07:00,911
+yüklenmeye başlıyor ve bir düzineden fazlası art arda açıyor.
+
+120
+00:07:01,361 --> 00:07:03,753
+Cleveland bölgesinde gerilim düşüyor.
+
+121
+00:07:04,203 --> 00:07:06,353
+Oradaki ışıklar biraz sönük görünürdü.
+
+122
+00:07:06,803 --> 00:07:11,800
+Müfettişler daha sonra, Cleveland ve Akron çevresinde yaklaşık bin beş yüz
+
+123
+00:07:11,800 --> 00:07:18,147
+megavatlık müşterinin elektriğini kesmenin, yani tek bir bölgenin bir kısmında
+
+124
+00:07:18,147 --> 00:07:22,806
+kasıtlı ve kontrollü bir kesintinin, ardından gelen her şeyi durdurabileceğini hesapladı.
+
+125
+00:07:23,256 --> 00:07:24,854
+Ama ekranınız her şeyin yolunda
+
+126
+00:07:24,854 --> 00:07:27,059
+olduğunu söylüyorsa bu kararı veremezsiniz.
+
+127
+00:07:31,347 --> 00:07:34,264
+Saat dördü beş geçe, bölgesel bir
+
+128
+00:07:34,264 --> 00:07:37,845
+sorunu kıtasal bir soruna çeviren an geliyor.
+
+129
+00:07:38,295 --> 00:07:42,942
+Sammis ile Star arasındaki kilit bir hat hâlâ Ohio'yu bir arada tutuyor.
+
+130
+00:07:43,392 --> 00:07:45,480
+Düşük gerilimde çok büyük bir akım
+
+131
+00:07:45,480 --> 00:07:48,547
+taşıyor ve bu durum korumasının kafasını karıştırıyor.
+
+132
+00:07:48,997 --> 00:07:52,597
+Rölesi, gerilim ve akımı birlikte kullanarak bir kısa devrenin
+
+133
+00:07:52,597 --> 00:07:56,475
+ne kadar uzakta olduğunu ölçen bir bekçi gibi çalışır.
+
+134
+00:07:56,924 --> 00:07:59,873
+Düşük gerilim artı yüksek akım, uzaktaki
+
+135
+00:07:59,873 --> 00:08:02,822
+bir kısa devrenin tam olarak görünüşüdür.
+
+136
+00:08:03,272 --> 00:08:06,254
+Bu yüzden bölge üç denen uzun menzilli ayarı
+
+137
+00:08:06,254 --> 00:08:09,171
+bir arıza olduğuna karar veriyor ve hattı açıyor.
+
+138
+00:08:09,621 --> 00:08:11,021
+Ortada bir kısa devre yoktu.
+
+139
+00:08:11,471 --> 00:08:13,374
+Hat sadece aşırı yüklüydü.
+
+140
+00:08:13,824 --> 00:08:17,241
+Röle tam olarak ayarlandığı şeyi yaptı ve bunu
+
+141
+00:08:17,241 --> 00:08:21,315
+yaparken kuzey Ohio'yu besleyen son bağlantılardan birini kesti.
+
+142
+00:08:21,765 --> 00:08:25,009
+Buradan sonra çöküşün artık hiçbir ağaca ihtiyacı yok.
+
+143
+00:08:26,381 --> 00:08:29,020
+Şimdi Ohio ve Michigan'ın hâlâ ihtiyaç
+
+144
+00:08:29,020 --> 00:08:31,537
+duyduğu güç, herhangi bir yol aramaya başlıyor.
+
+145
+00:08:31,987 --> 00:08:34,923
+Saat dördü on geçe civarında, Erie Gölü'nün çevresinden,
+
+146
+00:08:34,923 --> 00:08:38,862
+Pennsylvania, New York ve Ontario üzerinden dalga halinde akıyor.
+
+147
+00:08:39,312 --> 00:08:42,140
+Gölün kuzeyindeki hatlarda akış yarım dakikada
+
+148
+00:08:42,140 --> 00:08:45,245
+on kattan fazla büyüyor ve
+
+149
+00:08:45,245 --> 00:08:49,039
+sonra bir anlığına yönünü tersine çeviriyor.
+
+150
+00:08:49,489 --> 00:08:52,478
+Bölgenin her yanındaki röleler gerilim ve
+
+151
+00:08:52,478 --> 00:08:55,744
+akımda vahşi salınımlar görüyor ve işlerini yapıyorlar.
+
+152
+00:08:56,194 --> 00:08:57,255
+Hatlar açıyor.
+
+153
+00:08:57,705 --> 00:08:59,338
+Michigan ikiye bölünüyor.
+
+154
+00:08:59,788 --> 00:09:02,221
+Cleveland, Pennsylvania'dan ayrılıyor.
+
+155
+00:09:02,671 --> 00:09:04,854
+New York, New England'dan kopuyor.
+
+156
+00:09:05,304 --> 00:09:09,220
+Dev makine adalara bölünüyor ve her ada
+
+157
+00:09:09,220 --> 00:09:12,780
+artık kendini kendi başına, anında dengelemek zorunda.
+
+158
+00:09:13,230 --> 00:09:14,516
+Çoğu bunu yapamıyor.
+
+159
+00:09:17,914 --> 00:09:20,073
+Tek zincirdeki bisikletçileri hatırlayın.
+
+160
+00:09:20,523 --> 00:09:23,156
+Yükü fazla olan bir adanın içinde
+
+161
+00:09:23,156 --> 00:09:26,428
+jeneratörler yavaşlar ve frekans düşer.
+
+162
+00:09:26,878 --> 00:09:30,213
+Yükü az olan bir adada ise hızlanırlar.
+
+163
+00:09:30,663 --> 00:09:34,771
+Yanlış hızda dönen bir türbin kendini parçalayabilir, bu yüzden her
+
+164
+00:09:34,771 --> 00:09:39,521
+santralin bu olmadan önce onu şebekeden ayıran bir koruması vardır.
+
+165
+00:09:39,971 --> 00:09:43,375
+Şehirlerde de yük atan otomatik sistemler vardır;
+
+166
+00:09:43,375 --> 00:09:46,778
+geri kalanı kurtarmak için mahalleleri bilerek keserler.
+
+167
+00:09:47,228 --> 00:09:49,190
+Bazı adalar bu şekilde ayakta kalır.
+
+168
+00:09:49,640 --> 00:09:52,375
+Ama çoğunda, devreden çıkan her jeneratör,
+
+169
+00:09:52,375 --> 00:09:55,730
+hâlâ çalışanlar için dengesizliği daha da kötüleştirir.
+
+170
+00:09:56,180 --> 00:09:59,266
+Saat dördü on üç geçe civarında iş büyük ölçüde bitmiştir.
+
+171
+00:09:59,716 --> 00:10:03,792
+İki yüz altmış beş santraldeki beş yüzden
+
+172
+00:10:03,792 --> 00:10:07,133
+fazla üretim ünitesi kapanmış ve yaklaşık altmış bir
+
+173
+00:10:07,133 --> 00:10:11,342
+bin sekiz yüz megavatlık müşteri yükü kaybolmuştur.
+
+174
+00:10:11,792 --> 00:10:14,517
+O santrallerin neredeyse hiçbiri hasar görmemişti.
+
+175
+00:10:14,967 --> 00:10:17,312
+Güvende kalmak için kendilerini kapatmışlardı.
+
+176
+00:10:21,602 --> 00:10:25,347
+Sahadaki insanlar için dünya bir anda durmuş gibiydi.
+
+177
+00:10:25,797 --> 00:10:28,880
+New York'ta yüzlerce metro treni durdu
+
+178
+00:10:28,880 --> 00:10:31,963
+ve yolcular tünellerden yürüyerek çıktı.
+
+179
+00:10:32,413 --> 00:10:36,032
+Ofis çalışanları sıcakta onlarca kat merdiven
+
+180
+00:10:36,032 --> 00:10:39,214
+indi ve birçoğu köprülerden yürüyerek evine gitti.
+
+181
+00:10:39,664 --> 00:10:43,063
+Detroit ve Cleveland'da suyu depolara ve
+
+182
+00:10:43,063 --> 00:10:46,461
+borulara basan pompalar elektriksiz kaldı
+
+183
+00:10:46,461 --> 00:10:49,533
+ve insanlara günlerce suyu kaynatmaları söylendi.
+
+184
+00:10:49,983 --> 00:10:54,355
+Cep telefonu şebekeleri zorlandı ve benzin istasyonları yakıt pompalayamadı.
+
+185
+00:10:54,805 --> 00:10:58,205
+Yine de o gece birçok insan başka bir
+
+186
+00:10:58,205 --> 00:11:01,996
+şeyi hatırlıyor: dışarıda birlikte yemek pişiren komşular ve yıldızları
+
+187
+00:11:01,996 --> 00:11:04,742
+hiç görmeyen şehirlerin üzerinde yıldızlarla dolu bir gökyüzü.
+
+188
+00:11:05,192 --> 00:11:10,471
+Hastaneler, havalimanları ve acil servisler yedek jeneratörlerle çalıştı.
+
+189
+00:11:10,921 --> 00:11:14,299
+Mühendisler için asıl soru farklıydı.
+
+190
+00:11:14,749 --> 00:11:16,831
+Neredeyse hiçbir şey bozulmadıysa, neden
+
+191
+00:11:16,831 --> 00:11:19,159
+her şeyi hemen yeniden açamadılar?
+
+192
+00:11:20,502 --> 00:11:22,757
+Çünkü ölü bir şebeke kendi kendine çalışamaz.
+
+193
+00:11:23,207 --> 00:11:27,082
+Büyük santrallerin çoğu, elektrik üretebilmeden önce kendi pompalarını,
+
+194
+00:11:27,082 --> 00:11:30,819
+fanlarını ve kontrollerini çalıştırmak için elektriğe ihtiyaç duyar.
+
+195
+00:11:31,269 --> 00:11:35,662
+Bu yüzden restorasyon, şebekeden çok az yardımla ya
+
+196
+00:11:35,662 --> 00:11:38,809
+da hiç yardım almadan çalışabilen hidroelektrik barajlar veya küçük
+
+197
+00:11:38,809 --> 00:11:42,030
+gaz türbinleri gibi özel kara başlatma santralleriyle başlar.
+
+198
+00:11:42,480 --> 00:11:45,712
+Önce bir hattı, sonra bir trafo merkezini,
+
+199
+00:11:45,712 --> 00:11:48,271
+sonra bir sonraki santrali, parça parça enerjilendirirler.
+
+200
+00:11:48,721 --> 00:11:52,519
+Müşteriler küçük bloklar halinde eklenir, çünkü bütün bir
+
+201
+00:11:52,519 --> 00:11:55,874
+şehri bir anda açmak yeni adayı yeniden çökertir.
+
+202
+00:11:56,324 --> 00:12:00,079
+Sonra her adanın, komşusuna bağlanabilmesi için hız ve
+
+203
+00:12:00,079 --> 00:12:03,510
+zamanlama bakımından eşleştirilmesi, yani senkronize edilmesi gerekir.
+
+204
+00:12:03,960 --> 00:12:07,055
+Nükleer santraller bir kez kapandıktan sonra genellikle bir
+
+205
+00:12:07,055 --> 00:12:09,163
+gün ya da daha uzun süre geri dönemez.
+
+206
+00:12:09,613 --> 00:12:12,629
+Bazı yerlerde elektrik birkaç saat içinde geri geldi.
+
+207
+00:12:13,079 --> 00:12:15,831
+New York'un bazı kısımları ertesi güne kadar bekledi
+
+208
+00:12:15,831 --> 00:12:18,858
+ve bazı bölgeler dört güne kadar bekledi.
+
+209
+00:12:20,235 --> 00:12:22,413
+Ortak bir Amerika Birleşik Devletleri ve
+
+210
+00:12:22,413 --> 00:12:25,448
+Kanada görev gücü soruşturmaya aylarını verdi.
+
+211
+00:12:25,898 --> 00:12:30,775
+Vardığı sonuç tek bir suçlu değil, birlikte başarısız olan birkaç katmandı.
+
+212
+00:12:31,225 --> 00:12:32,975
+Budanmamış ağaçlar.
+
+213
+00:12:33,425 --> 00:12:36,651
+Kimseye haber vermeden çöken bir alarm sistemi.
+
+214
+00:12:37,101 --> 00:12:41,199
+Sistemlerinin ne kadar zayıfladığını anlamayan operatörler.
+
+215
+00:12:41,650 --> 00:12:45,010
+Ve ihtiyaç duyulduğunda çalışmayan denetim araçları.
+
+216
+00:12:45,460 --> 00:12:48,290
+Yalnızca Amerika Birleşik Devletleri'ndeki maliyetin dört ile
+
+217
+00:12:48,290 --> 00:12:51,899
+on milyar dolar arasında olduğu tahmin edildi.
+
+218
+00:12:52,349 --> 00:12:57,255
+İki bin üçten önce şebeke güvenilirliği kurallarının çoğu gönüllüydü.
+
+219
+00:12:57,705 --> 00:13:00,032
+İki bin beşteki yeni bir yasadan sonra
+
+220
+00:13:00,032 --> 00:13:03,377
+bunlar gerçek para cezalarıyla zorunlu hale geldi.
+
+221
+00:13:03,827 --> 00:13:09,640
+Elektrik şirketlerinin artık büyük hatların altındaki bitki örtüsünü temizlemek için katı kuralları var,
+
+222
+00:13:09,640 --> 00:13:14,752
+kontrol odaları kendi alarmlarının ne zaman çöktüğünü bilmek zorunda ve bölge üç
+
+223
+00:13:14,752 --> 00:13:20,074
+gibi koruma ayarları, aşırı yüklerin bu kadar kolay arıza sanılmaması için gözden geçirildi.
+
+224
+00:13:21,435 --> 00:13:25,140
+Peki iki bin üç kesintisi neden bu kadar hızlı yayıldı?
+
+225
+00:13:25,590 --> 00:13:29,458
+Çünkü şebeke tek bir makinedir ve güç neredeyse ışık hızında
+
+226
+00:13:29,458 --> 00:13:34,185
+hareket ederken insanların gördüklerini anlamak için dakikalara ihtiyacı vardır.
+
+227
+00:13:34,635 --> 00:13:38,711
+Bir saatten uzun süre operatörlerin zamanı vardı ama bilgisi yoktu.
+
+228
+00:13:39,161 --> 00:13:42,903
+Son yedi dakikada koruma sistemlerinin bilgisi vardı ama
+
+229
+00:13:42,903 --> 00:13:46,713
+her biri sadece kendi küçük parçasını görüyordu
+
+230
+00:13:46,713 --> 00:13:49,707
+ve her biri kendisi için güvenli olanı yaptı.
+
+231
+00:13:50,157 --> 00:13:53,384
+Bir araya geldiğinde, bu güvenli seçimler yarım kıtanın ışığını söndürdü.
+
+232
+00:13:53,834 --> 00:13:57,721
+Şebekeler bugün çok daha iyi izleniyor ama büyük
+
+233
+00:13:57,721 --> 00:14:00,927
+kesintiler hâlâ oluyor; iki bin yirmi beşte
+
+234
+00:14:00,927 --> 00:14:04,541
+İspanya ve Portekiz'i saniyeler içinde karartan kesinti gibi.
+
+235
+00:14:04,991 --> 00:14:09,432
+Mühendislerin o Ağustos öğleden sonrasından çıkardığı ders
+
+236
+00:14:09,432 --> 00:14:13,180
+basit: en tehlikeli arıza, kimsenin göremediği arızadır.
+
+237
+00:14:13,630 --> 00:14:14,868
+İzlediğiniz için teşekkürler.
+
+238
+00:14:15,318 --> 00:14:18,114
+Elektrik en son kesildiğinde neredeydiniz ve
+
+239
+00:14:18,114 --> 00:14:20,339
+geri gelmesi ne kadar sürdü?
