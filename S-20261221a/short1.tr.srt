@@ -1,0 +1,63 @@
+1
+00:00:00,150 --> 00:00:02,769
+Ampullerin neredeyse hep düğmeye bastığınız anda
+
+2
+00:00:02,769 --> 00:00:04,911
+patladığını hiç fark ettiniz mi?
+
+3
+00:00:05,361 --> 00:00:06,232
+Nedeni şu.
+
+4
+00:00:06,682 --> 00:00:08,486
+Soğuk bir filamanın direnci
+
+5
+00:00:08,486 --> 00:00:10,109
+sıcak olanınkinden çok daha düşüktür.
+
+6
+00:00:10,559 --> 00:00:12,566
+Bu yüzden ampul, saniyenin küçük bir anında
+
+7
+00:00:12,566 --> 00:00:15,575
+normal akımının yaklaşık on dört katını çeker.
+
+8
+00:00:16,025 --> 00:00:17,696
+Yıllar içinde filaman
+
+9
+00:00:17,696 --> 00:00:19,195
+bir noktada incelir.
+
+10
+00:00:19,645 --> 00:00:21,476
+O nokta en hızlı
+
+11
+00:00:21,476 --> 00:00:23,307
+ısınır ve açılış anında kopar.
+
+12
+00:00:23,757 --> 00:00:25,354
+Ama işin tuhaf yanı şu.
+
+13
+00:00:25,804 --> 00:00:26,844
+On dört katlık bir
+
+14
+00:00:26,844 --> 00:00:28,507
+akım darbesi sigortanızı attırmalı.
+
+15
+00:00:28,957 --> 00:00:30,062
+Peki neden attırmıyor?
+
+16
+00:00:30,512 --> 00:00:32,383
+Videonun tamamı: aşağıdaki bağlantıya dokunun.

@@ -1,0 +1,71 @@
+1
+00:00:00,150 --> 00:00:01,761
+Tam bir elektrik kesintisinden sonra
+
+2
+00:00:01,761 --> 00:00:04,044
+mühendisler tuhaf bir sorunla karşılaşır.
+
+3
+00:00:04,494 --> 00:00:06,970
+Bir santralin çalışmaya başlaması için elektrik gerekir.
+
+4
+00:00:07,420 --> 00:00:09,292
+Büyük bir buhar santrali dev
+
+5
+00:00:09,292 --> 00:00:11,100
+pompalar ve fanlar çalıştırır; kendi üretiminin
+
+6
+00:00:11,100 --> 00:00:13,101
+yüzde onuna kadarını bunlara harcar.
+
+7
+00:00:13,551 --> 00:00:14,597
+Şebeke ölüyken onları çalıştıracak
+
+8
+00:00:14,597 --> 00:00:16,114
+hiçbir şey yoktur.
+
+9
+00:00:16,564 --> 00:00:18,549
+Bu yüzden şebekeler özel 'kara başlatma'
+
+10
+00:00:18,549 --> 00:00:20,747
+üniteleri tutar; bunlar çoğu zaman hidroelektrik barajlardır.
+
+11
+00:00:21,197 --> 00:00:22,690
+Bir barajın sadece kapaklarını açmaya
+
+12
+00:00:22,690 --> 00:00:24,246
+yetecek kadar elektriğe ihtiyacı vardır.
+
+13
+00:00:24,696 --> 00:00:27,176
+Sonra düşen su türbini döndürür
+
+14
+00:00:27,176 --> 00:00:28,743
+ve bu elektrik bir
+
+15
+00:00:28,743 --> 00:00:30,962
+sonraki santrali uyandırır, ada ada.
+
+16
+00:00:31,412 --> 00:00:33,302
+Ama bu adaları yeniden
+
+17
+00:00:33,302 --> 00:00:35,252
+birleştirmek işin tehlikeli kısmıdır.
+
+18
+00:00:35,702 --> 00:00:37,573
+Videonun tamamı: aşağıdaki bağlantıya dokunun.
