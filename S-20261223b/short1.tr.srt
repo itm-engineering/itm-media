@@ -1,0 +1,75 @@
+1
+00:00:00,150 --> 00:00:01,281
+Bu ray bir kilometre
+
+2
+00:00:01,281 --> 00:00:03,277
+uzunluğunda ve hiç boşluğu yok.
+
+3
+00:00:03,727 --> 00:00:05,710
+Dondurucu bir gece ile sıcak bir
+
+4
+00:00:05,710 --> 00:00:08,147
+öğleden sonra arasında, bu uzunluktaki çelik
+
+5
+00:00:08,147 --> 00:00:10,073
+boyunu yarım metreden fazla değiştirmek ister.
+
+6
+00:00:10,523 --> 00:00:11,819
+Peki bu uzama nereye gider?
+
+7
+00:00:12,269 --> 00:00:12,902
+Hiçbir yere.
+
+8
+00:00:13,352 --> 00:00:15,688
+Ray sabitlenmeden önce hidrolik
+
+9
+00:00:15,688 --> 00:00:18,147
+krikolarla gerilir, böylece sıcak
+
+10
+00:00:18,147 --> 00:00:20,667
+bir 'nötr' sıcaklıkta kilitlenir.
+
+11
+00:00:21,117 --> 00:00:22,862
+Sıcak bir günde onlarca tonluk
+
+12
+00:00:22,862 --> 00:00:25,168
+kuvvetle iter; onu traversler ve
+
+13
+00:00:25,168 --> 00:00:27,786
+keskin balast taşları geri tutar.
+
+14
+00:00:28,236 --> 00:00:29,503
+Bu tutuş kaybolursa hat
+
+15
+00:00:29,503 --> 00:00:31,339
+yana doğru bükülebilir.
+
+16
+00:00:31,789 --> 00:00:33,580
+Mühendisler buna güneş kıvrımı der.
+
+17
+00:00:34,030 --> 00:00:35,587
+Peki ağır bir yük
+
+18
+00:00:35,587 --> 00:00:37,367
+treni böyle raylarda nasıl durur?
+
+19
+00:00:37,817 --> 00:00:39,688
+Videonun tamamı: aşağıdaki bağlantıya dokunun.
