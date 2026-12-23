@@ -1,0 +1,63 @@
+1
+00:00:00,150 --> 00:00:02,374
+Bir treni raylarda gerçekte ne tutar?
+
+2
+00:00:02,824 --> 00:00:04,968
+Çarşamba günü Tokyo'da, sekiz vagonlu
+
+3
+00:00:04,968 --> 00:00:07,849
+bir Keisei banliyö treninin iki vagonu
+
+4
+00:00:07,849 --> 00:00:09,725
+sabah iş saatinde raydan çıktı.
+
+5
+00:00:10,175 --> 00:00:12,354
+Beş kişi yaralandı ve yüz
+
+6
+00:00:12,354 --> 00:00:15,180
+otuzdan fazla yolcu tahliye edildi.
+
+7
+00:00:15,630 --> 00:00:18,581
+Araştırmacılar nedeni hâlâ inceliyor.
+
+8
+00:00:19,031 --> 00:00:21,785
+İşin şaşırtıcı yanı şu: her tekerleği rayda,
+
+9
+00:00:21,785 --> 00:00:23,514
+boyu üç santimetreden kısa bir çelik
+
+10
+00:00:23,514 --> 00:00:26,909
+çıkıntı tutar; adı flanş (tekerlek bandajı kenarı).
+
+11
+00:00:27,359 --> 00:00:29,656
+Yana doğru kuvvet, aşağı bastıran
+
+12
+00:00:29,656 --> 00:00:32,740
+ağırlığa göre çok büyürse flanş rayın
+
+13
+00:00:32,740 --> 00:00:34,675
+üstüne tırmanıp öbür tarafa geçebilir.
+
+14
+00:00:35,125 --> 00:00:36,094
+Peki bir trenin durması
+
+15
+00:00:36,094 --> 00:00:37,428
+için ne kadar mesafe gerekir?
+
+16
+00:00:37,878 --> 00:00:39,749
+Videonun tamamı: aşağıdaki bağlantıya dokunun.
