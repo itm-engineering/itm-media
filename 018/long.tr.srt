@@ -1,0 +1,823 @@
+1
+00:00:00,150 --> 00:00:03,798
+Üç ocak, üç aynı tencere ve
+
+2
+00:00:03,798 --> 00:00:06,305
+her birinde tam bir litre soğuk su.
+
+3
+00:00:06,755 --> 00:00:09,777
+Bir gaz alevi, kızaran bir elektrik rezistansı
+
+4
+00:00:09,777 --> 00:00:12,870
+ve hiç kızarmayan düz bir cam levha.
+
+5
+00:00:13,320 --> 00:00:15,510
+Hepsini aynı anda açıyoruz.
+
+6
+00:00:15,960 --> 00:00:17,470
+Hangisi önce kaynar?
+
+7
+00:00:17,920 --> 00:00:19,836
+Çoğu insan alev üzerine bahse girer.
+
+8
+00:00:20,286 --> 00:00:22,408
+Ama işin şaşırtıcı kısmı şu.
+
+9
+00:00:22,858 --> 00:00:26,823
+Tipik bir gazlı ocakta, gazdaki enerjinin sadece
+
+10
+00:00:26,823 --> 00:00:30,370
+yüzde otuz iki kadarı gerçekten tencereye ulaşır.
+
+11
+00:00:30,820 --> 00:00:32,481
+Geri kalanı başka bir yere gider.
+
+12
+00:00:32,931 --> 00:00:36,892
+Bugün üç ocakta da enerjiyi, borudan ya
+
+13
+00:00:36,892 --> 00:00:40,506
+da duvardaki prizden yemeğinize kadar takip edeceğiz.
+
+14
+00:00:40,956 --> 00:00:43,848
+Ve cam olanın imkânsız gibi görünen
+
+15
+00:00:43,848 --> 00:00:47,661
+bir hilesi var: kendisi ısınmadan suyu kaynatabilir.
+
+16
+00:00:53,471 --> 00:00:56,701
+Gazla başlayalım, çünkü gözle görebildiğimiz o.
+
+17
+00:00:57,151 --> 00:00:59,464
+Doğalgaz büyük ölçüde metandır.
+
+18
+00:00:59,914 --> 00:01:02,753
+Havadaki oksijenle karışıp yandığında ısı
+
+19
+00:01:02,753 --> 00:01:06,055
+açığa çıkarır ve alevin mavi kısmı
+
+20
+00:01:06,055 --> 00:01:09,687
+iki bin santigrat dereceye yaklaşabilir.
+
+21
+00:01:10,137 --> 00:01:12,563
+Peki gaz neden üçünün en yavaşı?
+
+22
+00:01:13,013 --> 00:01:15,308
+Sorun, ısının nasıl taşındığında.
+
+23
+00:01:15,758 --> 00:01:18,967
+Alev, tencereye bir ısıtıcı plaka gibi temas etmez.
+
+24
+00:01:19,417 --> 00:01:22,150
+Havayı ve yanmış gazları ısıtır; bu sıcak gazlar
+
+25
+00:01:22,150 --> 00:01:24,946
+da yukarı ve tencerenin etrafına doğru akar.
+
+26
+00:01:25,396 --> 00:01:28,209
+Isısını sadece tencerenin dibine
+
+27
+00:01:28,209 --> 00:01:30,044
+sürtünen kısım bırakır.
+
+28
+00:01:30,494 --> 00:01:33,354
+Ellerinizi, yandan saç kurutma
+
+29
+00:01:33,354 --> 00:01:35,643
+makinesi tutarak ısıtmaya çalıştığınızı düşünün.
+
+30
+00:01:36,093 --> 00:01:38,083
+O sıcak havanın bir kısmı size
+
+31
+00:01:38,083 --> 00:01:40,203
+çarpar, ama çoğu yanınızdan akıp gider.
+
+32
+00:01:41,571 --> 00:01:44,111
+Şimdi gaz borusundan çıkan
+
+33
+00:01:44,111 --> 00:01:46,451
+yüz birim enerjiyi takip edelim.
+
+34
+00:01:46,901 --> 00:01:50,223
+Bir kısmı metal ızgarayı ve brülörün kendisini ısıtır.
+
+35
+00:01:50,673 --> 00:01:52,712
+Büyük bir kısmı sıcak
+
+36
+00:01:52,712 --> 00:01:54,882
+egzoz olarak tencerenin kenarlarından kaçar.
+
+37
+00:01:55,332 --> 00:01:58,284
+Alev tencereden genişse, alevin uçları havayı
+
+38
+00:01:58,284 --> 00:02:01,356
+yalar ve hiçbir şeyi ısıtmaz.
+
+39
+00:02:01,806 --> 00:02:04,968
+ENERGY STAR programının kullandığı testler tipik bir gazlı
+
+40
+00:02:04,968 --> 00:02:09,352
+ocağın verimini yüzde otuz iki civarında gösteriyor.
+
+41
+00:02:09,802 --> 00:02:12,669
+Bu, parasını ödediğiniz enerjinin kabaca üçte
+
+42
+00:02:12,669 --> 00:02:15,716
+ikisinin yemeğiniz yerine mutfağınızı ısıttığı anlamına gelir.
+
+43
+00:02:16,166 --> 00:02:18,811
+Bu akşam kullanabileceğiniz kolay bir çözüm var.
+
+44
+00:02:19,261 --> 00:02:21,922
+Alevi, tencerenin altında kalacak ve asla
+
+45
+00:02:21,922 --> 00:02:24,323
+kenarlardan yukarı kıvrılmayacak kadar kısın.
+
+46
+00:02:24,773 --> 00:02:27,124
+Su neredeyse aynı hızla kaynar ve
+
+47
+00:02:27,124 --> 00:02:29,278
+havayı ısıtmak için para ödemeyi bırakırsınız.
+
+48
+00:02:33,559 --> 00:02:36,535
+İkinci ocağımız klasik elektrikli ocak.
+
+49
+00:02:36,984 --> 00:02:40,482
+Gözle görülen metal bir rezistans ya da düz camın altına gizlenmiş ışınımlı
+
+50
+00:02:40,482 --> 00:02:45,351
+bir eleman olabilir, ama içeride bir ekmek kızartma makinesi gibi çalışır.
+
+51
+00:02:45,801 --> 00:02:49,646
+Elektrik akımı, akıma direnç gösteren özel bir telden geçirilir.
+
+52
+00:02:50,096 --> 00:02:52,723
+Elektronlar sıkışarak geçerken metal atomlarına çarpar
+
+53
+00:02:52,723 --> 00:02:56,206
+ve bu sürtünme ısıya dönüşür.
+
+54
+00:02:56,656 --> 00:02:59,358
+Tel o kadar ısınır ki turuncu renkte parlar.
+
+55
+00:02:59,808 --> 00:03:04,456
+Burada elektriğin neredeyse tamamı tam tencerenin altında ısıya dönüşür.
+
+56
+00:03:04,906 --> 00:03:09,235
+Alev yok ve kenarlardan akıp giden sıcak egzoz da yok.
+
+57
+00:03:09,685 --> 00:03:13,047
+Isı doğrudan temasla ve bir kamp
+
+58
+00:03:13,047 --> 00:03:16,760
+ateşinden hissettiğiniz sıcaklık gibi ışınımla taşınır.
+
+59
+00:03:17,210 --> 00:03:20,000
+Sonuç olarak enerjinin yüzde yetmiş beş
+
+60
+00:03:20,000 --> 00:03:22,537
+ile seksen kadarı tencereye ulaşır.
+
+61
+00:03:22,987 --> 00:03:25,735
+Bu, gaz alevimizden iki kat daha iyi.
+
+62
+00:03:28,626 --> 00:03:31,796
+Peki neden herkes elektrikli rezistansı sevmiyor?
+
+63
+00:03:32,246 --> 00:03:35,274
+Çünkü metal ve camın içinden geçmek zorunda
+
+64
+00:03:35,274 --> 00:03:37,734
+olan ısı geç gelir ve geç gider.
+
+65
+00:03:38,184 --> 00:03:41,542
+Eski bir binadaki büyük döküm bir kaloriferi düşünün.
+
+66
+00:03:41,992 --> 00:03:44,190
+Isınması biraz zaman alır ve kazan
+
+67
+00:03:44,190 --> 00:03:47,053
+durduktan çok sonra da sıcak kalır.
+
+68
+00:03:47,503 --> 00:03:50,402
+Bir rezistans ve üstündeki cam da aynı şekilde davranır.
+
+69
+00:03:50,852 --> 00:03:53,087
+Sütünüz taşmak üzereyken düğmeyi
+
+70
+00:03:53,087 --> 00:03:55,833
+kısarsanız, rezistans saniyelerce tencereye
+
+71
+00:03:55,833 --> 00:03:58,642
+ısı basmaya devam eder.
+
+72
+00:03:59,092 --> 00:04:01,380
+Ve yüzey kapatıldıktan sonra birkaç dakika
+
+73
+00:04:01,380 --> 00:04:04,084
+boyunca eli yakacak kadar sıcak kalabilir.
+
+74
+00:04:04,533 --> 00:04:06,350
+Bu ocaklarda sıcak yüzey yazan küçük
+
+75
+00:04:06,350 --> 00:04:08,871
+bir uyarı ışığı olmasının sebebi bu.
+
+76
+00:04:09,321 --> 00:04:13,337
+O ışığı aklınızda tutun, çünkü üçüncü ocağımızın ona neredeyse hiç ihtiyacı yok.
+
+77
+00:04:17,647 --> 00:04:18,999
+Şimdi tuhaf olana geçelim.
+
+78
+00:04:19,448 --> 00:04:23,227
+İndüksiyonlu bir ocağın üstüne bir kâğıt havlu koyun, kâğıdın üstüne
+
+79
+00:04:23,227 --> 00:04:26,615
+de içinde su olan bir tencere koyup ocağı açın.
+
+80
+00:04:27,065 --> 00:04:29,544
+Birkaç dakika içinde su kaynar.
+
+81
+00:04:29,994 --> 00:04:32,390
+Alttaki kâğıt alev almaz.
+
+82
+00:04:32,840 --> 00:04:34,701
+Sıcak tencere yüzünden biraz
+
+83
+00:04:34,701 --> 00:04:36,618
+kahverengileşebilir ama yanmaz.
+
+84
+00:04:37,068 --> 00:04:38,723
+Tencereyi kaldırın, bir an
+
+85
+00:04:38,723 --> 00:04:40,930
+sonra cama dokunabilirsiniz.
+
+86
+00:04:41,380 --> 00:04:44,573
+Ilıktır, ama sadece tencere üstünde durduğu için.
+
+87
+00:04:45,023 --> 00:04:46,919
+Peki ısı nereden geliyor?
+
+88
+00:04:47,369 --> 00:04:49,919
+Camdan değil, alevden de değil.
+
+89
+00:04:50,369 --> 00:04:54,344
+Isı tencerenin metalinin tam içinde üretiliyor.
+
+90
+00:04:57,714 --> 00:05:00,815
+Camın altında düz sarılmış bakır bir tel bobini vardır.
+
+91
+00:05:01,265 --> 00:05:04,573
+Ekmek kızartma makinesinin telinin aksine, bu bobin akımı
+
+92
+00:05:04,573 --> 00:05:07,952
+kolayca taşıyacak şekilde tasarlanmıştır, bu yüzden pek ısınmaz.
+
+93
+00:05:08,402 --> 00:05:11,180
+Duvarınızdaki elektrik saniyede elli ya
+
+94
+00:05:11,180 --> 00:05:14,386
+da altmış kez yön değiştirir.
+
+95
+00:05:14,835 --> 00:05:18,056
+Ocağın içindeki elektronik devreler bunu saniyede
+
+96
+00:05:18,056 --> 00:05:21,276
+yaklaşık yirmi ila kırk bin kereye çıkarır.
+
+97
+00:05:21,726 --> 00:05:25,143
+Bu kadar hızlı yön değiştiren bir akım, bobinin
+
+98
+00:05:25,143 --> 00:05:28,287
+üstünde aynı hızla yön değiştiren bir manyetik alan oluşturur.
+
+99
+00:05:28,737 --> 00:05:32,649
+Bir tencerenin dibi bu alanın içindeyken, değişen manyetizma
+
+100
+00:05:32,649 --> 00:05:38,046
+metalin içinde girdap akımı denen minik dönen akımlar oluşturur.
+
+101
+00:05:38,496 --> 00:05:41,427
+Tencerenin metali, tıpkı ekmek kızartma makinesinin teli
+
+102
+00:05:41,427 --> 00:05:44,163
+gibi bu akımlara direnç gösterir ve ısınır.
+
+103
+00:05:44,613 --> 00:05:47,439
+Bir bakıma tencerenin kendisi ısıtıcı eleman olur.
+
+104
+00:05:47,889 --> 00:05:50,580
+Enerji hatları videomuzu izlediyseniz,
+
+105
+00:05:50,580 --> 00:05:53,403
+bu bir trafonun fiziğinin aynısı.
+
+106
+00:05:53,853 --> 00:05:56,770
+Bobin birinci sargıdır, tenceriniz de ikinci
+
+107
+00:05:56,770 --> 00:06:00,217
+sargı; aralarında camdan başka bir şey yoktur.
+
+108
+00:06:01,581 --> 00:06:04,796
+İndüksiyonun tencere konusunda seçici olmasının sebebi de bu.
+
+109
+00:06:05,246 --> 00:06:09,006
+Bu hile en iyi, manyetik alanı güçlü bir
+
+110
+00:06:09,006 --> 00:06:12,701
+şekilde yakalayıp ısıya çeviren demir ve manyetik çelikle çalışır.
+
+111
+00:06:13,151 --> 00:06:17,668
+Saf alüminyum ya da bakır bir tava veya cam bir kap neredeyse hiç tepki vermez.
+
+112
+00:06:18,118 --> 00:06:21,587
+Şu anda mutfağınızda yapabileceğiniz basit bir test var.
+
+113
+00:06:22,038 --> 00:06:23,880
+Bir buzdolabı mıknatısı alın
+
+114
+00:06:23,880 --> 00:06:25,722
+ve tavanızın dibine tutun.
+
+115
+00:06:26,172 --> 00:06:29,546
+Sıkıca yapışıyorsa, tava indüksiyonda çalışır.
+
+116
+00:06:29,996 --> 00:06:32,714
+Kayıp düşüyorsa çalışmaz, tabanına
+
+117
+00:06:32,714 --> 00:06:35,920
+manyetik bir plaka yerleştirilmemişse.
+
+118
+00:06:36,370 --> 00:06:39,449
+Ocak ısıtmadan önce tava olup olmadığını da kontrol eder.
+
+119
+00:06:39,899 --> 00:06:42,386
+Tencereyi kaldırın; bobin orada hiçbir şey
+
+120
+00:06:42,386 --> 00:06:45,448
+olmadığını algılar ve saniyeler içinde durur.
+
+121
+00:06:49,735 --> 00:06:52,108
+Şimdi üçünü yan yana koyalım.
+
+122
+00:06:52,558 --> 00:06:55,411
+Her yüz birim enerji için gaz
+
+123
+00:06:55,411 --> 00:06:57,799
+tencereye yaklaşık otuz iki birim koyar.
+
+124
+00:06:58,249 --> 00:07:01,490
+Elektrikli rezistans yaklaşık yetmiş beş ile seksen koyar.
+
+125
+00:07:01,940 --> 00:07:06,402
+İndüksiyon yaklaşık seksen beş koyar, çünkü ısı tencerenin içinde doğar
+
+126
+00:07:06,402 --> 00:07:10,323
+ve arada önce ısınması gereken neredeyse hiçbir şey yoktur.
+
+127
+00:07:10,773 --> 00:07:12,916
+Bu, enerjisinin gaza göre neredeyse
+
+128
+00:07:12,916 --> 00:07:15,373
+üç katının yemeğe ulaşması demek.
+
+129
+00:07:15,823 --> 00:07:17,449
+Ve bu saatte de görünür.
+
+130
+00:07:17,899 --> 00:07:21,222
+ENERGY STAR'a göre indüksiyonda su kaynatmak,
+
+131
+00:07:21,222 --> 00:07:24,753
+geleneksel ocaklara göre neredeyse yarı sürede olabilir.
+
+132
+00:07:25,203 --> 00:07:29,361
+Yani yarışımızda cam ocak kazanır, rezistans ikinci olur
+
+133
+00:07:29,361 --> 00:07:33,110
+ve çoğu insanın bahse girdiği alev sonuncu olur.
+
+134
+00:07:33,560 --> 00:07:36,726
+Ama verim hikâyenin sadece bir parçası.
+
+135
+00:07:40,102 --> 00:07:41,207
+İşin ilginç yanı şu.
+
+136
+00:07:41,657 --> 00:07:43,715
+En verimli ocak, üzerinde yemek pişirmesi
+
+137
+00:07:43,715 --> 00:07:46,031
+her zaman en ucuz olan değildir.
+
+138
+00:07:46,481 --> 00:07:49,556
+Birçok ülkede gazdan gelen bir birim
+
+139
+00:07:49,556 --> 00:07:53,042
+enerji, aynı birim elektrikten çok daha ucuzdur.
+
+140
+00:07:53,492 --> 00:07:57,186
+Bunun bir sebebi, elektriğin büyük kısmının hâlâ
+
+141
+00:07:57,186 --> 00:08:00,168
+bir santralde yakıt yakılarak üretilmesi ve
+
+142
+00:08:00,168 --> 00:08:03,668
+bu ısının çoğunun elektrik evinize ulaşmadan kaybolmasıdır.
+
+143
+00:08:04,118 --> 00:08:07,583
+Hangisinin daha ucuza geldiği yaşadığınız yerdeki fiyatlara bağlıdır.
+
+144
+00:08:08,033 --> 00:08:09,963
+Karşılaştırmak için faturalarınıza bakın.
+
+145
+00:08:10,413 --> 00:08:14,573
+Birim fiyatı verime bölün, gaz için yaklaşık
+
+146
+00:08:14,573 --> 00:08:19,157
+sıfır virgül üç, indüksiyon için sıfır virgül seksen
+
+147
+00:08:19,157 --> 00:08:22,825
+beş; tencereye ulaşan ısının gerçek maliyetini bulursunuz.
+
+148
+00:08:23,275 --> 00:08:25,840
+Daha büyük fark soluduğunuz havada olabilir.
+
+149
+00:08:30,123 --> 00:08:32,447
+Yanan bir alev sadece ısı üretmez.
+
+150
+00:08:32,897 --> 00:08:37,948
+O sıcaklıklarda havadaki azot ve oksijen birleşip akciğerleri
+
+151
+00:08:37,948 --> 00:08:42,288
+tahriş eden bir gaz olan azot dioksiti oluşturur.
+
+152
+00:08:42,738 --> 00:08:47,637
+2022'de Stanford Üniversitesi'nden araştırmacılar Kaliforniya'daki elli
+
+153
+00:08:47,637 --> 00:08:51,333
+üç evde gazlı ocakları ölçtü.
+
+154
+00:08:51,783 --> 00:08:56,867
+Çalışan davlumbazı olmayan küçük mutfaklarda azot dioksit, pişirmeye başladıktan birkaç dakika
+
+155
+00:08:56,867 --> 00:09:01,348
+içinde dış ortam için belirlenen bir saatlik güvenlik kılavuz değerini aşabiliyordu.
+
+156
+00:09:01,798 --> 00:09:03,550
+Ve bir sürpriz daha vardı.
+
+157
+00:09:03,999 --> 00:09:08,306
+Ocaklardan sızan metanın dörtte üçünden fazlası, ocaklar kapalıyken
+
+158
+00:09:08,306 --> 00:09:12,493
+bağlantı parçalarındaki ve vanalardaki minik sızıntılardan kaçıyordu.
+
+159
+00:09:12,943 --> 00:09:17,223
+Bu sızıntılar koku alınamayacak ve yangın riski oluşturamayacak
+
+160
+00:09:17,223 --> 00:09:21,504
+kadar küçüktür, ama metan güçlü bir sera gazıdır.
+
+161
+00:09:21,954 --> 00:09:26,984
+Araştırmacılar Amerika Birleşik Devletleri genelinde iklim etkisinin yaklaşık
+
+162
+00:09:26,984 --> 00:09:30,596
+yarım milyon benzinli otomobile benzer olduğunu tahmin etti.
+
+163
+00:09:31,046 --> 00:09:34,267
+Yani gazla pişiriyorsanız en basit iyileştirme bedavadır: her
+
+164
+00:09:34,267 --> 00:09:37,948
+seferinde davlumbazı açın ya da bir pencere açın.
+
+165
+00:09:39,290 --> 00:09:40,516
+Peki ya güvenlik?
+
+166
+00:09:40,966 --> 00:09:43,707
+Gazın bol bir kolu ya da mutfak
+
+167
+00:09:43,707 --> 00:09:46,448
+havlusunu tutuşturabilecek açık bir alevi ve asla büyük
+
+168
+00:09:46,448 --> 00:09:50,033
+miktarda sızmaması gereken bir yakıt beslemesi vardır.
+
+169
+00:09:50,483 --> 00:09:54,618
+Doğalgazın kendine ait bir kokusu yoktur, bu yüzden gerçek bir
+
+170
+00:09:54,618 --> 00:09:58,682
+sızıntıyı fark edesiniz diye bilerek keskin kokulu bir kimyasal eklenir.
+
+171
+00:09:59,132 --> 00:10:03,312
+Bir gün bu kokuyu yoğun şekilde alırsanız hiçbir düğmeye dokunmayın,
+
+172
+00:10:03,312 --> 00:10:07,491
+pencereleri açın, dışarı çıkın ve gaz şirketinizi dışarıdan arayın.
+
+173
+00:10:07,941 --> 00:10:12,397
+Birçok modern gaz brülöründe, alev sönerse gazı kesen
+
+174
+00:10:12,397 --> 00:10:16,481
+küçük bir sensör olan alev emniyet tertibatı da bulunur.
+
+175
+00:10:16,931 --> 00:10:21,791
+Elektrikli rezistansın alevi yoktur, ama yüzeyi pişirmeden sonra tehlikeli derecede
+
+176
+00:10:21,791 --> 00:10:26,720
+sıcak kalır; etrafta küçük çocuklar varsa bu çok önemlidir.
+
+177
+00:10:27,170 --> 00:10:30,610
+İndüksiyon sadece manyetik bir tavayı ısıtır
+
+178
+00:10:30,610 --> 00:10:33,511
+ve cam yalnızca üstündeki tencereden ısınır.
+
+179
+00:10:33,961 --> 00:10:38,169
+Bir uyarı: indüksiyon yüzeye yakın güçlü bir manyetik alan
+
+180
+00:10:38,169 --> 00:10:42,021
+oluşturur, bu yüzden kalp pili ya da benzeri bir
+
+181
+00:10:42,021 --> 00:10:46,658
+implantı olan kişiler mesafe konusunda cihaz üreticisinin önerisine bakmalıdır.
+
+182
+00:10:48,023 --> 00:10:49,538
+Peki hangi ocak en iyisi?
+
+183
+00:10:49,988 --> 00:10:51,847
+Neye değer verdiğinize bağlı.
+
+184
+00:10:52,297 --> 00:10:55,811
+Gaz size gözle görebileceğiniz bir alev verir,
+
+185
+00:10:55,811 --> 00:10:59,602
+birçok modelde elektrik kesintisinde de çalışır ve alevin
+
+186
+00:10:59,602 --> 00:11:03,392
+kavisli tavayı sardığı wok pişirmede çok sevilir.
+
+187
+00:11:03,842 --> 00:11:07,008
+Elektrikli rezistansı satın almak genellikle en
+
+188
+00:11:07,008 --> 00:11:09,330
+ucuzudur ve her düz tavayla çalışır.
+
+189
+00:11:09,780 --> 00:11:14,769
+İndüksiyon en hızlısı, en verimlisi, temizlemesi en kolay
+
+190
+00:11:14,769 --> 00:11:18,995
+olanıdır ve kıstığınızda neredeyse gaz gibi anında tepki verir.
+
+191
+00:11:19,445 --> 00:11:22,383
+Ama manyetik tavalara ihtiyaç duyar ve tam bir
+
+192
+00:11:22,383 --> 00:11:25,883
+ocak mutfağınızda daha güçlü bir elektrik devresi gerektirebilir.
+
+193
+00:11:26,333 --> 00:11:30,559
+Tek gözlü taşınabilir bir indüksiyon ocak normal bir prize
+
+194
+00:11:30,559 --> 00:11:34,300
+takılır ve birçok yerde iyi bir tavadan daha ucuzdur.
+
+195
+00:11:34,750 --> 00:11:38,137
+Kâğıt havlu testini kendiniz deneyin ve tava
+
+196
+00:11:38,137 --> 00:11:41,077
+alışverişine çıkarken cebinizde bir buzdolabı mıknatısı bulundurun.
+
+197
+00:11:42,457 --> 00:11:45,665
+Yarışımıza ve üç litre suyumuza geri dönelim.
+
+198
+00:11:46,115 --> 00:11:48,671
+Alev en güçlüsü gibi görünüyordu, ama
+
+199
+00:11:48,671 --> 00:11:51,406
+enerjisinin çoğunu mutfağı ısıtmaya harcadı.
+
+200
+00:11:51,856 --> 00:11:54,045
+Rezistans ısısını tencereye yakın verdi,
+
+201
+00:11:54,045 --> 00:11:56,610
+ama önce kendini ısıtmak zorundaydı.
+
+202
+00:11:57,060 --> 00:12:00,120
+Ve serin cam kazandı, çünkü aradaki
+
+203
+00:12:00,120 --> 00:12:02,953
+adımı tamamen atlayıp ısıyı tencerenin içinde üretti.
+
+204
+00:12:03,403 --> 00:12:04,641
+İzlediğiniz için teşekkürler.
+
+205
+00:12:05,091 --> 00:12:08,031
+Yorumlarda söyleyin: evde neyle pişiriyorsunuz, gaz mı,
+
+206
+00:12:08,031 --> 00:12:11,951
+elektrik mi, indüksiyon mu ve değiştirir miydiniz?
