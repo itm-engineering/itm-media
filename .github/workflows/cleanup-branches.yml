@@ -1,0 +1,32 @@
+# Eski video dallarini otomatik siler (Sinan onayi 2026-12-27).
+# Kural: adi vNNN / sYYYYMMDD / sYYYYMMDDnews olan ve son commit'i 10 gunden eski dallar.
+# main ve diger dallara dokunmaz. YouTube'a yukleme dosyayi yayindan once kopyaladigi icin 10 gun guvenli.
+name: cleanup-old-video-branches
+on:
+  schedule:
+    - cron: "17 3 * * *"   # her gun 06:17 (Istanbul)
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Delete video branches older than 10 days
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          cutoff=$(date -u -d '10 days ago' +%s)
+          gh api "repos/$REPO/branches" --paginate -q '.[].name' | while read -r b; do
+            if [[ "$b" =~ ^v[0-9]{3}$ || "$b" =~ ^s[0-9]{8}(news)?$ ]]; then
+              d=$(gh api "repos/$REPO/commits/$b" -q '.commit.committer.date')
+              t=$(date -u -d "$d" +%s)
+              if (( t < cutoff )); then
+                echo "siliniyor: $b ($d)"
+                gh api -X DELETE "repos/$REPO/git/refs/heads/$b"
+              else
+                echo "kaliyor: $b ($d)"
+              fi
+            fi
+          done
