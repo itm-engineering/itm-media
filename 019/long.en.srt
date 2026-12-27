@@ -1,0 +1,803 @@
+1
+00:00:00,150 --> 00:00:03,199
+Right now, somewhere in the world, a building the
+
+2
+00:00:03,199 --> 00:00:06,492
+size of several football fields is humming with heat.
+
+3
+00:00:06,942 --> 00:00:10,129
+Inside, row after row of black cabinets blink,
+
+4
+00:00:10,129 --> 00:00:13,316
+and every one of them is drinking electricity.
+
+5
+00:00:13,766 --> 00:00:16,618
+You can't hear it, but you just helped switch it on.
+
+6
+00:00:17,068 --> 00:00:21,046
+Every time you ask a chatbot a question, stream a video
+
+7
+00:00:21,046 --> 00:00:24,881
+or upload a photo, a machine like this does the work.
+
+8
+00:00:25,331 --> 00:00:28,692
+So how much power does a data center actually use?
+
+9
+00:00:29,142 --> 00:00:32,401
+A typical AI-focused data center uses as
+
+10
+00:00:32,401 --> 00:00:36,217
+much electricity as one hundred thousand homes.
+
+11
+00:00:36,667 --> 00:00:40,890
+And the largest ones being built today will use twenty times more.
+
+12
+00:00:41,340 --> 00:00:44,744
+Today we will count it, step by step, starting with
+
+13
+00:00:44,744 --> 00:00:48,280
+one single question and ending with the whole planet.
+
+14
+00:00:48,730 --> 00:00:51,640
+And along the way, we'll find out why more than
+
+15
+00:00:51,640 --> 00:00:54,976
+a third of that power never does any computing at all.
+
+16
+00:01:04,871 --> 00:01:09,269
+Let's start small, with one question typed into an AI chatbot.
+
+17
+00:01:09,719 --> 00:01:13,096
+Your words fly to a data center, where a computer
+
+18
+00:01:13,096 --> 00:01:16,878
+reads your question and writes an answer, word by word.
+
+19
+00:01:17,328 --> 00:01:19,329
+How much energy does that take?
+
+20
+00:01:19,779 --> 00:01:25,338
+In twenty twenty five, OpenAI's chief executive said an average
+
+21
+00:01:25,338 --> 00:01:30,463
+ChatGPT query uses about zero point three four watt hours.
+
+22
+00:01:30,913 --> 00:01:35,385
+Google published its own number for its Gemini assistant: a
+
+23
+00:01:35,385 --> 00:01:40,007
+median text prompt uses about zero point two four watt hours.
+
+24
+00:01:40,457 --> 00:01:44,448
+That's about the same as running a microwave oven for one second.
+
+25
+00:01:44,898 --> 00:01:49,315
+These are company figures, and longer requests can use much more.
+
+26
+00:01:49,765 --> 00:01:53,204
+But one thing is clear: a single question is tiny.
+
+27
+00:01:53,654 --> 00:01:56,194
+So where does the giant power bill come from?
+
+28
+00:01:56,644 --> 00:01:59,448
+From the fact that it's never just one question.
+
+29
+00:01:59,898 --> 00:02:03,091
+It's billions of them, every day, plus all the
+
+30
+00:02:03,091 --> 00:02:07,031
+videos, emails, maps and games, running around the clock.
+
+31
+00:02:08,405 --> 00:02:10,573
+To see where the energy goes, let's
+
+32
+00:02:10,573 --> 00:02:12,982
+zoom into the machine that answers you.
+
+33
+00:02:13,432 --> 00:02:16,660
+At its heart is a chip about the size of
+
+34
+00:02:16,660 --> 00:02:20,755
+your palm: an AI accelerator, usually called a GPU.
+
+35
+00:02:21,205 --> 00:02:23,366
+A modern high-end AI chip can
+
+36
+00:02:23,366 --> 00:02:26,392
+draw around one thousand watts by itself.
+
+37
+00:02:26,842 --> 00:02:28,982
+That's like a hair dryer running
+
+38
+00:02:28,982 --> 00:02:31,512
+at full power, nonstop, day and night.
+
+39
+00:02:31,962 --> 00:02:36,386
+Because inside that chip are tens of billions of tiny switches,
+
+40
+00:02:36,386 --> 00:02:41,362
+called transistors, flipping on and off billions of times every second.
+
+41
+00:02:41,812 --> 00:02:45,138
+Every flip moves a little bit of electric charge, and
+
+42
+00:02:45,138 --> 00:02:48,279
+every movement leaves a little bit of heat behind.
+
+43
+00:02:48,729 --> 00:02:52,241
+Multiply a tiny amount by an enormous number, and you
+
+44
+00:02:52,241 --> 00:02:56,078
+get a chip that would overheat in seconds without cooling.
+
+45
+00:02:56,528 --> 00:02:58,677
+Almost every watt that goes into
+
+46
+00:02:58,677 --> 00:03:00,956
+a computer chip comes out as heat.
+
+47
+00:03:01,406 --> 00:03:04,407
+A data center is, in a very real sense, a
+
+48
+00:03:04,407 --> 00:03:08,837
+giant electric heater that happens to do maths along the way.
+
+49
+00:03:10,205 --> 00:03:11,622
+Chips don't work alone.
+
+50
+00:03:12,072 --> 00:03:15,910
+They are packed onto boards, the boards go into servers,
+
+51
+00:03:15,910 --> 00:03:18,873
+and the servers are stacked in a tall steel
+
+52
+00:03:18,873 --> 00:03:22,240
+cabinet called a rack, about as tall as a person.
+
+53
+00:03:22,690 --> 00:03:27,394
+For years, a typical rack used somewhere around five to eight kilowatts.
+
+54
+00:03:27,844 --> 00:03:30,706
+That's roughly what a few electric kettles draw
+
+55
+00:03:30,706 --> 00:03:32,793
+when they are all boiling at once.
+
+56
+00:03:33,243 --> 00:03:34,717
+Then AI arrived.
+
+57
+00:03:35,167 --> 00:03:39,382
+One of NVIDIA's latest AI racks holds seventy two of
+
+58
+00:03:39,382 --> 00:03:44,470
+those GPUs, wired together so they act like one giant computer.
+
+59
+00:03:44,920 --> 00:03:49,189
+That single cabinet needs about one hundred and twenty kilowatts.
+
+60
+00:03:49,639 --> 00:03:53,652
+Picture sixty fan heaters, all running at full blast,
+
+61
+00:03:53,652 --> 00:03:57,070
+squeezed into a space the size of a wardrobe.
+
+62
+00:03:57,520 --> 00:04:00,111
+On average, that's the electricity of
+
+63
+00:04:00,111 --> 00:04:02,769
+about a hundred homes, in one cabinet.
+
+64
+00:04:03,219 --> 00:04:05,613
+And a big data center hall can hold
+
+65
+00:04:05,613 --> 00:04:08,473
+hundreds or even thousands of these racks.
+
+66
+00:04:14,759 --> 00:04:18,642
+So let's follow one hundred units of electricity as they
+
+67
+00:04:18,642 --> 00:04:22,185
+enter a data center and see where each one ends up.
+
+68
+00:04:22,635 --> 00:04:27,865
+The International Energy Agency estimates that, on average, about sixty
+
+69
+00:04:27,865 --> 00:04:32,369
+of every hundred go to the servers, the computers themselves.
+
+70
+00:04:32,819 --> 00:04:35,012
+Around five go to storage, the
+
+71
+00:04:35,012 --> 00:04:37,841
+drives that hold your photos and files.
+
+72
+00:04:38,291 --> 00:04:40,813
+Up to five more go to networking, the
+
+73
+00:04:40,813 --> 00:04:44,331
+switches and cables that move data between machines.
+
+74
+00:04:44,781 --> 00:04:46,791
+Then comes the big one: cooling.
+
+75
+00:04:47,241 --> 00:04:50,487
+In the most efficient giant data centers, cooling
+
+76
+00:04:50,487 --> 00:04:52,758
+can take as little as seven units.
+
+77
+00:04:53,208 --> 00:04:57,637
+In older or less efficient buildings, it can take more than thirty.
+
+78
+00:04:58,087 --> 00:05:02,323
+The rest is lost in power conversion, plus lighting, offices
+
+79
+00:05:02,323 --> 00:05:06,212
+and the backup systems that stand ready for a blackout.
+
+80
+00:05:07,559 --> 00:05:10,761
+Engineers have one number that sums all of this up.
+
+81
+00:05:11,211 --> 00:05:15,189
+It's called PUE, short for power usage effectiveness.
+
+82
+00:05:15,639 --> 00:05:19,471
+Take all the electricity the building pulls from the grid,
+
+83
+00:05:19,471 --> 00:05:24,017
+and divide it by the electricity that actually reaches the computers.
+
+84
+00:05:24,467 --> 00:05:27,772
+A perfect data center would score exactly one:
+
+85
+00:05:27,772 --> 00:05:31,007
+every watt does computing, nothing is wasted.
+
+86
+00:05:31,457 --> 00:05:35,767
+In twenty twenty four, the Uptime Institute's global survey
+
+87
+00:05:35,767 --> 00:05:39,216
+found the average was about one point five six.
+
+88
+00:05:39,666 --> 00:05:43,910
+That means for every one hundred watts of computing, another
+
+89
+00:05:43,910 --> 00:05:48,433
+fifty six watts go to cooling, power losses and everything else.
+
+90
+00:05:48,883 --> 00:05:52,394
+Put another way, more than a third of the electricity
+
+91
+00:05:52,394 --> 00:05:56,554
+entering a typical data center never does any computing at all.
+
+92
+00:05:57,004 --> 00:06:00,276
+The best hyperscale sites, run by the biggest
+
+93
+00:06:00,276 --> 00:06:04,259
+cloud companies, report numbers close to one point one.
+
+94
+00:06:08,547 --> 00:06:11,230
+Remember: nearly every watt becomes heat.
+
+95
+00:06:11,681 --> 00:06:16,873
+A rack drawing one hundred and twenty kilowatts is producing heat nonstop,
+
+96
+00:06:16,873 --> 00:06:20,404
+and that heat has to be carried away just as fast.
+
+97
+00:06:20,854 --> 00:06:24,500
+If cooling failed in a crowded AI hall, temperatures
+
+98
+00:06:24,500 --> 00:06:28,352
+could climb within minutes, and the machines would have
+
+99
+00:06:28,352 --> 00:06:31,654
+to slow down or shut themselves off to survive.
+
+100
+00:06:32,104 --> 00:06:34,109
+But air is a poor carrier of heat.
+
+101
+00:06:34,559 --> 00:06:37,185
+A litre of water can carry thousands of
+
+102
+00:06:37,185 --> 00:06:39,613
+times more heat than a litre of air.
+
+103
+00:06:40,063 --> 00:06:43,152
+That's why the newest AI racks are liquid cooled.
+
+104
+00:06:43,602 --> 00:06:47,994
+Metal plates sit directly on top of each chip, and coolant flows
+
+105
+00:06:47,994 --> 00:06:51,778
+through them in thin pipes, like the radiator in a car.
+
+106
+00:06:52,228 --> 00:06:54,929
+Some of those towers cool by evaporating
+
+107
+00:06:54,929 --> 00:06:57,564
+water, just like sweat cools your skin.
+
+108
+00:06:58,014 --> 00:07:01,778
+Google says its water-cooled data centers use about
+
+109
+00:07:01,778 --> 00:07:05,469
+ten percent less energy than many air-cooled ones.
+
+110
+00:07:05,919 --> 00:07:07,193
+But there is a cost.
+
+111
+00:07:07,643 --> 00:07:11,605
+Google said that in twenty twenty one, its average data
+
+112
+00:07:11,605 --> 00:07:15,709
+center used about four hundred and fifty thousand gallons
+
+113
+00:07:15,709 --> 00:07:19,671
+of water a day, roughly one point seven million litres.
+
+114
+00:07:25,469 --> 00:07:29,167
+Now, how do you deliver that much electricity to one building?
+
+115
+00:07:29,617 --> 00:07:32,534
+A large data center often gets its own
+
+116
+00:07:32,534 --> 00:07:37,097
+substation, fed by high voltage transmission lines, the same
+
+117
+00:07:37,097 --> 00:07:40,762
+kind that cross the countryside on steel towers.
+
+118
+00:07:41,212 --> 00:07:45,228
+Big transformers step the voltage down, again and again,
+
+119
+00:07:45,228 --> 00:07:48,398
+until it is safe to use inside the building.
+
+120
+00:07:48,848 --> 00:07:51,603
+But a data center can't afford even a flicker.
+
+121
+00:07:52,053 --> 00:07:55,243
+So between the grid and the servers sits a
+
+122
+00:07:55,243 --> 00:07:59,101
+UPS, an uninterruptible power supply: rooms full of
+
+123
+00:07:59,101 --> 00:08:03,255
+batteries that take over instantly if the grid hiccups.
+
+124
+00:08:03,705 --> 00:08:06,810
+Those batteries only need to last a few minutes.
+
+125
+00:08:07,260 --> 00:08:11,360
+Because outside, rows of diesel generators, each one about
+
+126
+00:08:11,360 --> 00:08:15,112
+as big as a shipping container, are already starting.
+
+127
+00:08:15,562 --> 00:08:18,059
+Within seconds they spin up and take the
+
+128
+00:08:18,059 --> 00:08:20,373
+whole load until the grid comes back.
+
+129
+00:08:23,235 --> 00:08:25,567
+Now we can do the big calculation.
+
+130
+00:08:26,017 --> 00:08:28,019
+Let's take one data center that
+
+131
+00:08:28,019 --> 00:08:30,709
+draws one hundred megawatts, all the time.
+
+132
+00:08:31,159 --> 00:08:33,913
+One megawatt is a million watts, so that's
+
+133
+00:08:33,913 --> 00:08:36,603
+one hundred million watts, day and night.
+
+134
+00:08:37,053 --> 00:08:40,936
+There are eight thousand seven hundred and sixty hours in a year.
+
+135
+00:08:41,386 --> 00:08:44,563
+Multiply them, and our data center uses about
+
+136
+00:08:44,563 --> 00:08:48,499
+eight hundred and seventy six gigawatt hours every year.
+
+137
+00:08:48,949 --> 00:08:52,996
+That's a number nobody can picture, so let's turn it into homes.
+
+138
+00:08:53,446 --> 00:08:58,482
+A typical home in the United States uses roughly ten thousand kilowatt
+
+139
+00:08:58,482 --> 00:09:02,526
+hours a year, and in many other countries it's far less.
+
+140
+00:09:02,976 --> 00:09:06,458
+Divide, and one data center like this equals the
+
+141
+00:09:06,458 --> 00:09:10,935
+yearly electricity of close to ninety thousand American homes.
+
+142
+00:09:11,385 --> 00:09:16,286
+That's where the International Energy Agency's comparison comes from:
+
+143
+00:09:16,286 --> 00:09:20,978
+a typical AI-focused data center, one hundred thousand households.
+
+144
+00:09:24,335 --> 00:09:27,225
+And one hundred megawatts is no longer big.
+
+145
+00:09:27,675 --> 00:09:32,546
+The largest data centers now under construction are designed to use
+
+146
+00:09:32,546 --> 00:09:36,558
+about twenty times as much as a typical AI data center.
+
+147
+00:09:37,008 --> 00:09:39,819
+That's around two gigawatts for a single campus.
+
+148
+00:09:40,269 --> 00:09:44,076
+A large nuclear reactor produces about one gigawatt.
+
+149
+00:09:44,526 --> 00:09:47,117
+So one of these campuses could need the
+
+150
+00:09:47,117 --> 00:09:50,616
+full output of two nuclear reactors, just for itself.
+
+151
+00:09:51,066 --> 00:09:53,834
+Building that is a real challenge for the grid.
+
+152
+00:09:54,284 --> 00:09:57,671
+Power plants and transmission lines can take many
+
+153
+00:09:57,671 --> 00:10:00,719
+years to plan and build, while a data center
+
+154
+00:10:00,719 --> 00:10:02,954
+can go up in two or three years.
+
+155
+00:10:03,404 --> 00:10:06,208
+So in some places, new data centers have to
+
+156
+00:10:06,208 --> 00:10:09,075
+wait in line for a grid connection, and some
+
+157
+00:10:09,075 --> 00:10:12,642
+companies are building power plants right next to them.
+
+158
+00:10:18,923 --> 00:10:21,296
+Now let's zoom out to the entire planet.
+
+159
+00:10:21,746 --> 00:10:27,092
+The International Energy Agency estimates that in twenty twenty four, data
+
+160
+00:10:27,092 --> 00:10:32,438
+centers used about four hundred and fifteen terawatt hours of electricity.
+
+161
+00:10:32,888 --> 00:10:34,933
+That's about one and a half percent
+
+162
+00:10:34,933 --> 00:10:37,091
+of all the electricity used on Earth.
+
+163
+00:10:37,541 --> 00:10:39,026
+And it is growing fast.
+
+164
+00:10:39,476 --> 00:10:43,899
+By twenty thirty, the agency's main scenario has data centers
+
+165
+00:10:43,899 --> 00:10:47,750
+at around nine hundred and forty five terawatt hours.
+
+166
+00:10:48,200 --> 00:10:50,630
+That's more than double, and slightly
+
+167
+00:10:50,630 --> 00:10:52,868
+more than all of Japan uses today.
+
+168
+00:10:53,318 --> 00:10:56,988
+A report for the United States Department of Energy
+
+169
+00:10:56,988 --> 00:11:00,729
+found that in twenty twenty three, data centers used
+
+170
+00:11:00,729 --> 00:11:04,894
+about four point four percent of all American electricity.
+
+171
+00:11:05,344 --> 00:11:08,934
+The same report projected that share could reach somewhere
+
+172
+00:11:08,934 --> 00:11:12,402
+between seven and twelve percent by twenty twenty eight.
+
+173
+00:11:13,757 --> 00:11:17,297
+So should you feel guilty every time you ask a question?
+
+174
+00:11:17,747 --> 00:11:20,752
+For one thing, efficiency is improving fast.
+
+175
+00:11:21,202 --> 00:11:24,922
+Google reported that the energy for its median Gemini
+
+176
+00:11:24,922 --> 00:11:27,816
+prompt fell by thirty three times in just
+
+177
+00:11:27,816 --> 00:11:31,536
+one year, thanks to better software and better chips.
+
+178
+00:11:31,986 --> 00:11:33,427
+But the scale is real.
+
+179
+00:11:33,877 --> 00:11:38,555
+More data centers mean more power plants, more transmission lines,
+
+180
+00:11:38,555 --> 00:11:43,581
+and in some regions, pressure on electricity prices and water supplies.
+
+181
+00:11:44,031 --> 00:11:48,486
+That's why engineers are chasing every watt: liquid cooling,
+
+182
+00:11:48,486 --> 00:11:51,992
+chips that do more work per unit of energy, and
+
+183
+00:11:51,992 --> 00:11:55,863
+data centers built near wind, solar and hydro power.
+
+184
+00:11:56,313 --> 00:11:58,366
+Some even reuse the waste heat.
+
+185
+00:11:58,816 --> 00:12:02,804
+In parts of northern Europe, warmth from data centers already
+
+186
+00:12:02,804 --> 00:12:06,664
+flows into district heating pipes that heat people's homes.
+
+187
+00:12:08,023 --> 00:12:10,871
+So let's go back to that one question you typed.
+
+188
+00:12:11,321 --> 00:12:13,076
+About a third of a watt
+
+189
+00:12:13,076 --> 00:12:15,927
+hour, about one second of a microwave.
+
+190
+00:12:16,377 --> 00:12:20,241
+But it travels to a building that drinks as much power
+
+191
+00:12:20,241 --> 00:12:24,245
+as a town, through a substation, a wall of batteries and
+
+192
+00:12:24,245 --> 00:12:28,038
+rows of diesel generators, into a chip that runs like
+
+193
+00:12:28,038 --> 00:12:32,393
+a hair dryer, cooled by liquid flowing through it like blood.
+
+194
+00:12:32,843 --> 00:12:37,661
+Multiply that by billions of people and billions of questions, and you
+
+195
+00:12:37,661 --> 00:12:42,003
+get one of the fastest growing electricity users on the planet.
+
+196
+00:12:42,453 --> 00:12:45,278
+The next time your phone answers you in a second,
+
+197
+00:12:45,278 --> 00:12:47,820
+remember the hum of the machine that did it.
+
+198
+00:12:48,270 --> 00:12:49,509
+Thanks for watching.
+
+199
+00:12:49,959 --> 00:12:53,444
+Now a question for you: should we build new power
+
+200
+00:12:53,444 --> 00:12:57,069
+plants for data centers, or force them to use less?
+
+201
+00:12:57,519 --> 00:12:58,825
+Tell me in the comments.

@@ -1,0 +1,803 @@
+1
+00:00:00,150 --> 00:00:03,199
+Şu anda dünyanın bir yerinde, birkaç
+
+2
+00:00:03,199 --> 00:00:06,492
+futbol sahası büyüklüğünde bir bina ısıyla uğulduyor.
+
+3
+00:00:06,942 --> 00:00:10,129
+İçeride sıra sıra siyah dolaplar yanıp
+
+4
+00:00:10,129 --> 00:00:13,316
+sönüyor ve her biri elektrik içiyor.
+
+5
+00:00:13,766 --> 00:00:16,618
+Duyamazsınız ama onu açmaya az önce siz de yardım ettiniz.
+
+6
+00:00:17,068 --> 00:00:21,046
+Bir sohbet robotuna her soru sorduğunuzda, video izlediğinizde
+
+7
+00:00:21,046 --> 00:00:24,881
+ya da fotoğraf yüklediğinizde işi böyle bir makine yapar.
+
+8
+00:00:25,331 --> 00:00:28,692
+Peki bir veri merkezi gerçekte ne kadar elektrik kullanır?
+
+9
+00:00:29,142 --> 00:00:32,401
+Yapay zekâya odaklı tipik bir veri
+
+10
+00:00:32,401 --> 00:00:36,217
+merkezi, yüz bin ev kadar elektrik kullanır.
+
+11
+00:00:36,667 --> 00:00:40,890
+Bugün inşa edilen en büyükleri ise bunun yirmi katını kullanacak.
+
+12
+00:00:41,340 --> 00:00:44,744
+Bugün bunu adım adım sayacağız: tek
+
+13
+00:00:44,744 --> 00:00:48,280
+bir sorudan başlayıp bütün gezegenle bitireceğiz.
+
+14
+00:00:48,730 --> 00:00:51,640
+Yol boyunca da o elektriğin üçte
+
+15
+00:00:51,640 --> 00:00:54,976
+birinden fazlasının neden hiç hesaplama yapmadığını öğreneceğiz.
+
+16
+00:01:04,871 --> 00:01:09,269
+Küçükten başlayalım: bir yapay zekâ sohbet robotuna yazılan tek bir soruyla.
+
+17
+00:01:09,719 --> 00:01:13,096
+Kelimeleriniz bir veri merkezine uçar; orada bir bilgisayar
+
+18
+00:01:13,096 --> 00:01:16,878
+sorunuzu okur ve cevabı kelime kelime yazar.
+
+19
+00:01:17,328 --> 00:01:19,329
+Bu ne kadar enerji gerektirir?
+
+20
+00:01:19,779 --> 00:01:25,338
+OpenAI'ın CEO'su iki bin yirmi beşte ortalama bir ChatGPT sorgusunun
+
+21
+00:01:25,338 --> 00:01:30,463
+yaklaşık sıfır virgül otuz dört watt saat kullandığını söyledi.
+
+22
+00:01:30,913 --> 00:01:35,385
+Google da Gemini asistanı için kendi rakamını yayımladı: medyan bir
+
+23
+00:01:35,385 --> 00:01:40,007
+metin istemi yaklaşık sıfır virgül yirmi dört watt saat kullanıyor.
+
+24
+00:01:40,457 --> 00:01:44,448
+Bu, bir mikrodalga fırını bir saniye çalıştırmakla aşağı yukarı aynı.
+
+25
+00:01:44,898 --> 00:01:49,315
+Bunlar şirket rakamları; daha uzun istekler çok daha fazlasını kullanabilir.
+
+26
+00:01:49,765 --> 00:01:53,204
+Ama bir şey açık: tek bir soru çok küçük.
+
+27
+00:01:53,654 --> 00:01:56,194
+Peki o dev elektrik faturası nereden geliyor?
+
+28
+00:01:56,644 --> 00:01:59,448
+Hiçbir zaman tek bir soru olmamasından.
+
+29
+00:01:59,898 --> 00:02:03,091
+Her gün milyarlarca soru, artı bütün videolar,
+
+30
+00:02:03,091 --> 00:02:07,031
+e-postalar, haritalar ve oyunlar, gece gündüz çalışıyor.
+
+31
+00:02:08,405 --> 00:02:10,573
+Enerjinin nereye gittiğini görmek için size
+
+32
+00:02:10,573 --> 00:02:12,982
+cevap veren makineye yakından bakalım.
+
+33
+00:02:13,432 --> 00:02:16,660
+Kalbinde avucunuz büyüklüğünde bir çip var:
+
+34
+00:02:16,660 --> 00:02:20,755
+genellikle GPU denen bir yapay zekâ hızlandırıcısı.
+
+35
+00:02:21,205 --> 00:02:23,366
+Modern, üst seviye bir yapay zekâ
+
+36
+00:02:23,366 --> 00:02:26,392
+çipi tek başına yaklaşık bin watt çekebilir.
+
+37
+00:02:26,842 --> 00:02:28,982
+Bu, tam güçte, durmadan, gece gündüz
+
+38
+00:02:28,982 --> 00:02:31,512
+çalışan bir saç kurutma makinesi gibi.
+
+39
+00:02:31,962 --> 00:02:36,386
+Çünkü o çipin içinde, transistör denen on milyarlarca
+
+40
+00:02:36,386 --> 00:02:41,362
+minik anahtar saniyede milyarlarca kez açılıp kapanıyor.
+
+41
+00:02:41,812 --> 00:02:45,138
+Her açılıp kapanma biraz elektrik yükü taşır
+
+42
+00:02:45,138 --> 00:02:48,279
+ve her hareket geride biraz ısı bırakır.
+
+43
+00:02:48,729 --> 00:02:52,241
+Minik bir miktarı devasa bir sayıyla çarpın: soğutma
+
+44
+00:02:52,241 --> 00:02:56,078
+olmasa saniyeler içinde aşırı ısınacak bir çip elde edersiniz.
+
+45
+00:02:56,528 --> 00:02:58,677
+Bir bilgisayar çipine giren neredeyse
+
+46
+00:02:58,677 --> 00:03:00,956
+her watt, ısı olarak çıkar.
+
+47
+00:03:01,406 --> 00:03:04,407
+Bir veri merkezi, gerçek anlamda, yol üstünde
+
+48
+00:03:04,407 --> 00:03:08,837
+matematik de yapan dev bir elektrikli ısıtıcıdır.
+
+49
+00:03:10,205 --> 00:03:11,622
+Çipler tek başına çalışmaz.
+
+50
+00:03:12,072 --> 00:03:15,910
+Kartlara yerleştirilirler, kartlar sunuculara girer, sunucular
+
+51
+00:03:15,910 --> 00:03:18,873
+da raf denen, yaklaşık bir
+
+52
+00:03:18,873 --> 00:03:22,240
+insan boyundaki çelik bir dolaba istiflenir.
+
+53
+00:03:22,690 --> 00:03:27,394
+Yıllarca tipik bir raf beş ila sekiz kilowatt civarında kullandı.
+
+54
+00:03:27,844 --> 00:03:30,706
+Bu kabaca, birkaç su ısıtıcısının
+
+55
+00:03:30,706 --> 00:03:32,793
+aynı anda kaynarken çektiği güç.
+
+56
+00:03:33,243 --> 00:03:34,717
+Sonra yapay zekâ geldi.
+
+57
+00:03:35,167 --> 00:03:39,382
+NVIDIA'nın en yeni yapay zekâ raflarından biri, tek bir dev
+
+58
+00:03:39,382 --> 00:03:44,470
+bilgisayar gibi çalışacak şekilde birbirine bağlanmış yetmiş iki GPU taşıyor.
+
+59
+00:03:44,920 --> 00:03:49,189
+O tek dolap yaklaşık yüz yirmi kilowatt istiyor.
+
+60
+00:03:49,639 --> 00:03:53,652
+Bir gardırop büyüklüğündeki bir alana sıkıştırılmış, hepsi
+
+61
+00:03:53,652 --> 00:03:57,070
+son hızda çalışan altmış fanlı ısıtıcı düşünün.
+
+62
+00:03:57,520 --> 00:04:00,111
+Ortalamada bu, tek bir dolapta
+
+63
+00:04:00,111 --> 00:04:02,769
+yaklaşık yüz evin elektriği demek.
+
+64
+00:04:03,219 --> 00:04:05,613
+Büyük bir veri merkezi salonu ise
+
+65
+00:04:05,613 --> 00:04:08,473
+bu raflardan yüzlercesini, hatta binlercesini barındırabilir.
+
+66
+00:04:14,759 --> 00:04:18,642
+Öyleyse bir veri merkezine giren yüz birim elektriği
+
+67
+00:04:18,642 --> 00:04:22,185
+takip edelim ve her birinin nereye vardığına bakalım.
+
+68
+00:04:22,635 --> 00:04:27,865
+Uluslararası Enerji Ajansı, ortalamada her yüz birimin yaklaşık
+
+69
+00:04:27,865 --> 00:04:32,369
+altmışının sunuculara, yani bilgisayarların kendisine gittiğini tahmin ediyor.
+
+70
+00:04:32,819 --> 00:04:35,012
+Yaklaşık beşi depolamaya, yani fotoğraflarınızı
+
+71
+00:04:35,012 --> 00:04:37,841
+ve dosyalarınızı tutan disklere gider.
+
+72
+00:04:38,291 --> 00:04:40,813
+Beş kadarı da ağa, yani verileri
+
+73
+00:04:40,813 --> 00:04:44,331
+makineler arasında taşıyan anahtarlara ve kablolara gider.
+
+74
+00:04:44,781 --> 00:04:46,791
+Sonra büyük kalem geliyor: soğutma.
+
+75
+00:04:47,241 --> 00:04:50,487
+En verimli dev veri merkezlerinde soğutma
+
+76
+00:04:50,487 --> 00:04:52,758
+yedi birim kadar az olabilir.
+
+77
+00:04:53,208 --> 00:04:57,637
+Daha eski ya da daha az verimli binalarda otuzu aşabilir.
+
+78
+00:04:58,087 --> 00:05:02,323
+Geri kalanı güç dönüşümünde kaybolur; buna aydınlatma, ofisler ve
+
+79
+00:05:02,323 --> 00:05:06,212
+elektrik kesintisine karşı hazır bekleyen yedek sistemler de eklenir.
+
+80
+00:05:07,559 --> 00:05:10,761
+Mühendislerin bütün bunları özetleyen tek bir sayısı var.
+
+81
+00:05:11,211 --> 00:05:15,189
+Adı PUE, yani güç kullanım etkinliği.
+
+82
+00:05:15,639 --> 00:05:19,471
+Binanın şebekeden çektiği tüm elektriği alın
+
+83
+00:05:19,471 --> 00:05:24,017
+ve gerçekten bilgisayarlara ulaşan elektriğe bölün.
+
+84
+00:05:24,467 --> 00:05:27,772
+Kusursuz bir veri merkezi tam bir puan alırdı:
+
+85
+00:05:27,772 --> 00:05:31,007
+her watt hesaplama yapar, hiçbir şey boşa gitmez.
+
+86
+00:05:31,457 --> 00:05:35,767
+İki bin yirmi dörtte Uptime Institute'un küresel anketi
+
+87
+00:05:35,767 --> 00:05:39,216
+ortalamanın yaklaşık bir virgül elli altı olduğunu buldu.
+
+88
+00:05:39,666 --> 00:05:43,910
+Bu, her yüz watt hesaplama için elli altı watt daha
+
+89
+00:05:43,910 --> 00:05:48,433
+soğutmaya, güç kayıplarına ve diğer her şeye gidiyor demek.
+
+90
+00:05:48,883 --> 00:05:52,394
+Başka bir deyişle, tipik bir veri merkezine giren
+
+91
+00:05:52,394 --> 00:05:56,554
+elektriğin üçte birinden fazlası hiç hesaplama yapmıyor.
+
+92
+00:05:57,004 --> 00:06:00,276
+En büyük bulut şirketlerinin işlettiği en iyi hiperölçekli
+
+93
+00:06:00,276 --> 00:06:04,259
+tesisler bir virgül bire yakın değerler bildiriyor.
+
+94
+00:06:08,547 --> 00:06:11,230
+Unutmayın: neredeyse her watt ısıya dönüşür.
+
+95
+00:06:11,681 --> 00:06:16,873
+Yüz yirmi kilowatt çeken bir raf durmadan ısı
+
+96
+00:06:16,873 --> 00:06:20,404
+üretir ve o ısı aynı hızla uzaklaştırılmalıdır.
+
+97
+00:06:20,854 --> 00:06:24,500
+Kalabalık bir yapay zekâ salonunda soğutma arızalansa sıcaklık
+
+98
+00:06:24,500 --> 00:06:28,352
+dakikalar içinde yükselebilir ve makineler hayatta kalmak
+
+99
+00:06:28,352 --> 00:06:31,654
+için yavaşlamak ya da kendilerini kapatmak zorunda kalırdı.
+
+100
+00:06:32,104 --> 00:06:34,109
+Ama hava, ısıyı kötü taşır.
+
+101
+00:06:34,559 --> 00:06:37,185
+Bir litre su, bir litre havadan
+
+102
+00:06:37,185 --> 00:06:39,613
+binlerce kat fazla ısı taşıyabilir.
+
+103
+00:06:40,063 --> 00:06:43,152
+Bu yüzden en yeni yapay zekâ rafları sıvıyla soğutuluyor.
+
+104
+00:06:43,602 --> 00:06:47,994
+Her çipin hemen üstüne metal plakalar oturur ve soğutucu
+
+105
+00:06:47,994 --> 00:06:51,778
+sıvı, bir arabanın radyatöründeki gibi ince borulardan içlerinden akar.
+
+106
+00:06:52,228 --> 00:06:54,929
+Bu kulelerin bazıları, terin cildinizi
+
+107
+00:06:54,929 --> 00:06:57,564
+serinletmesi gibi suyu buharlaştırarak soğutur.
+
+108
+00:06:58,014 --> 00:07:01,778
+Google, su soğutmalı veri merkezlerinin birçok hava soğutmalı
+
+109
+00:07:01,778 --> 00:07:05,469
+merkezden yaklaşık yüzde on daha az enerji kullandığını söylüyor.
+
+110
+00:07:05,919 --> 00:07:07,193
+Ama bunun bir bedeli var.
+
+111
+00:07:07,643 --> 00:07:11,605
+Google, iki bin yirmi birde ortalama veri merkezinin
+
+112
+00:07:11,605 --> 00:07:15,709
+günde yaklaşık dört yüz elli bin galon, kabaca
+
+113
+00:07:15,709 --> 00:07:19,671
+bir virgül yedi milyon litre su kullandığını söyledi.
+
+114
+00:07:25,469 --> 00:07:29,167
+Peki bu kadar elektriği tek bir binaya nasıl ulaştırırsınız?
+
+115
+00:07:29,617 --> 00:07:32,534
+Büyük bir veri merkezi ise çoğu zaman kendi
+
+116
+00:07:32,534 --> 00:07:37,097
+trafo merkezine sahip olur; bunu, kırsalı çelik
+
+117
+00:07:37,097 --> 00:07:40,762
+direklerle geçen türden yüksek gerilim iletim hatları besler.
+
+118
+00:07:41,212 --> 00:07:45,228
+Büyük trafolar gerilimi, bina içinde güvenle
+
+119
+00:07:45,228 --> 00:07:48,398
+kullanılabilene kadar tekrar tekrar düşürür.
+
+120
+00:07:48,848 --> 00:07:51,603
+Ama bir veri merkezi tek bir titremeyi bile kaldıramaz.
+
+121
+00:07:52,053 --> 00:07:55,243
+Bu yüzden şebeke ile sunucular arasında bir
+
+122
+00:07:55,243 --> 00:07:59,101
+UPS, yani kesintisiz güç kaynağı durur: şebeke
+
+123
+00:07:59,101 --> 00:08:03,255
+tökezlerse anında devreye giren, akülerle dolu odalar.
+
+124
+00:08:03,705 --> 00:08:06,810
+O akülerin sadece birkaç dakika dayanması yeterlidir.
+
+125
+00:08:07,260 --> 00:08:11,360
+Çünkü dışarıda, her biri aşağı yukarı bir nakliye
+
+126
+00:08:11,360 --> 00:08:15,112
+konteyneri büyüklüğünde sıra sıra dizel jeneratör zaten çalışmaya başlıyor.
+
+127
+00:08:15,562 --> 00:08:18,059
+Saniyeler içinde hızlanırlar ve şebeke geri
+
+128
+00:08:18,059 --> 00:08:20,373
+gelene kadar tüm yükü üstlenirler.
+
+129
+00:08:23,235 --> 00:08:25,567
+Şimdi büyük hesabı yapabiliriz.
+
+130
+00:08:26,017 --> 00:08:28,019
+Sürekli yüz megawatt çeken
+
+131
+00:08:28,019 --> 00:08:30,709
+bir veri merkezi alalım.
+
+132
+00:08:31,159 --> 00:08:33,913
+Bir megawatt bir milyon watt'tır; yani
+
+133
+00:08:33,913 --> 00:08:36,603
+gece gündüz yüz milyon watt.
+
+134
+00:08:37,053 --> 00:08:40,936
+Bir yılda sekiz bin yedi yüz altmış saat var.
+
+135
+00:08:41,386 --> 00:08:44,563
+Bunları çarpın: veri merkezimiz her yıl yaklaşık
+
+136
+00:08:44,563 --> 00:08:48,499
+sekiz yüz yetmiş altı gigawatt saat kullanır.
+
+137
+00:08:48,949 --> 00:08:52,996
+Bu kimsenin gözünde canlandıramayacağı bir sayı, o yüzden onu evlere çevirelim.
+
+138
+00:08:53,446 --> 00:08:58,482
+Amerika Birleşik Devletleri'nde tipik bir ev yılda kabaca on bin
+
+139
+00:08:58,482 --> 00:09:02,526
+kilowatt saat kullanır; birçok başka ülkede bu çok daha az.
+
+140
+00:09:02,976 --> 00:09:06,458
+Bölün: böyle tek bir veri merkezi, doksan
+
+141
+00:09:06,458 --> 00:09:10,935
+bine yakın Amerikan evinin yıllık elektriğine eşit.
+
+142
+00:09:11,385 --> 00:09:16,286
+Uluslararası Enerji Ajansı'nın karşılaştırması da buradan geliyor: yapay
+
+143
+00:09:16,286 --> 00:09:20,978
+zekâya odaklı tipik bir veri merkezi, yüz bin hane.
+
+144
+00:09:24,335 --> 00:09:27,225
+Ve yüz megawatt artık büyük sayılmıyor.
+
+145
+00:09:27,675 --> 00:09:32,546
+Şu anda inşa edilen en büyük veri merkezleri, tipik bir
+
+146
+00:09:32,546 --> 00:09:36,558
+yapay zekâ veri merkezinin yaklaşık yirmi katını kullanacak şekilde tasarlanıyor.
+
+147
+00:09:37,008 --> 00:09:39,819
+Bu, tek bir yerleşke için yaklaşık iki gigawatt demek.
+
+148
+00:09:40,269 --> 00:09:44,076
+Büyük bir nükleer reaktör yaklaşık bir gigawatt üretir.
+
+149
+00:09:44,526 --> 00:09:47,117
+Yani bu yerleşkelerden biri, sadece kendisi için
+
+150
+00:09:47,117 --> 00:09:50,616
+iki nükleer reaktörün tüm üretimine ihtiyaç duyabilir.
+
+151
+00:09:51,066 --> 00:09:53,834
+Bunu inşa etmek şebeke için gerçek bir sınav.
+
+152
+00:09:54,284 --> 00:09:57,671
+Santrallerin ve iletim hatlarının planlanıp
+
+153
+00:09:57,671 --> 00:10:00,719
+yapılması uzun yıllar sürebilirken, bir veri
+
+154
+00:10:00,719 --> 00:10:02,954
+merkezi iki üç yılda yükselebilir.
+
+155
+00:10:03,404 --> 00:10:06,208
+Bu yüzden bazı yerlerde yeni veri
+
+156
+00:10:06,208 --> 00:10:09,075
+merkezleri şebeke bağlantısı için sıra bekliyor ve
+
+157
+00:10:09,075 --> 00:10:12,642
+bazı şirketler hemen yanlarına santral kuruyor.
+
+158
+00:10:18,923 --> 00:10:21,296
+Şimdi bütün gezegene uzaklaşalım.
+
+159
+00:10:21,746 --> 00:10:27,092
+Uluslararası Enerji Ajansı, iki bin yirmi dörtte veri merkezlerinin yaklaşık
+
+160
+00:10:27,092 --> 00:10:32,438
+dört yüz on beş terawatt saat elektrik kullandığını tahmin ediyor.
+
+161
+00:10:32,888 --> 00:10:34,933
+Bu, Dünya'da kullanılan tüm
+
+162
+00:10:34,933 --> 00:10:37,091
+elektriğin yaklaşık yüzde bir buçuğu.
+
+163
+00:10:37,541 --> 00:10:39,026
+Ve hızla büyüyor.
+
+164
+00:10:39,476 --> 00:10:43,899
+Ajansın ana senaryosunda veri merkezleri iki bin otuzda
+
+165
+00:10:43,899 --> 00:10:47,750
+yaklaşık dokuz yüz kırk beş terawatt saate çıkıyor.
+
+166
+00:10:48,200 --> 00:10:50,630
+Bu iki katından fazla ve bugün
+
+167
+00:10:50,630 --> 00:10:52,868
+bütün Japonya'nın kullandığından biraz fazla.
+
+168
+00:10:53,318 --> 00:10:56,988
+ABD Enerji Bakanlığı için hazırlanan bir rapor, iki
+
+169
+00:10:56,988 --> 00:11:00,729
+bin yirmi üçte veri merkezlerinin tüm Amerikan
+
+170
+00:11:00,729 --> 00:11:04,894
+elektriğinin yaklaşık yüzde dört virgül dördünü kullandığını buldu.
+
+171
+00:11:05,344 --> 00:11:08,934
+Aynı rapor bu payın iki bin yirmi sekize
+
+172
+00:11:08,934 --> 00:11:12,402
+kadar yüzde yedi ile on iki arasına çıkabileceğini öngördü.
+
+173
+00:11:13,757 --> 00:11:17,297
+Peki her soru sorduğunuzda suçluluk mu duymalısınız?
+
+174
+00:11:17,747 --> 00:11:20,752
+Bir kere, verimlilik hızla artıyor.
+
+175
+00:11:21,202 --> 00:11:24,922
+Google, medyan Gemini isteminin enerjisinin daha iyi
+
+176
+00:11:24,922 --> 00:11:27,816
+yazılım ve daha iyi çipler sayesinde sadece
+
+177
+00:11:27,816 --> 00:11:31,536
+bir yılda otuz üç kat düştüğünü bildirdi.
+
+178
+00:11:31,986 --> 00:11:33,427
+Ama ölçek gerçek.
+
+179
+00:11:33,877 --> 00:11:38,555
+Daha çok veri merkezi; daha çok santral, daha çok iletim hattı
+
+180
+00:11:38,555 --> 00:11:43,581
+ve bazı bölgelerde elektrik fiyatları ile su kaynakları üzerinde baskı demek.
+
+181
+00:11:44,031 --> 00:11:48,486
+Bu yüzden mühendisler her watt'ın peşinde: sıvı soğutma,
+
+182
+00:11:48,486 --> 00:11:51,992
+enerji başına daha çok iş yapan çipler ve rüzgâr,
+
+183
+00:11:51,992 --> 00:11:55,863
+güneş ve hidroelektrik kaynaklarının yakınına kurulan veri merkezleri.
+
+184
+00:11:56,313 --> 00:11:58,366
+Bazıları atık ısıyı bile yeniden kullanıyor.
+
+185
+00:11:58,816 --> 00:12:02,804
+Kuzey Avrupa'nın bazı bölgelerinde veri merkezlerinin sıcaklığı
+
+186
+00:12:02,804 --> 00:12:06,664
+şimdiden evleri ısıtan bölgesel ısıtma borularına akıyor.
+
+187
+00:12:08,023 --> 00:12:10,871
+Öyleyse yazdığınız o tek soruya geri dönelim.
+
+188
+00:12:11,321 --> 00:12:13,076
+Yaklaşık üçte bir watt
+
+189
+00:12:13,076 --> 00:12:15,927
+saat, mikrodalganın yaklaşık bir saniyesi.
+
+190
+00:12:16,377 --> 00:12:20,241
+Ama bir kasaba kadar elektrik içen bir binaya; bir
+
+191
+00:12:20,241 --> 00:12:24,245
+trafo merkezinden, bir duvar dolusu aküden ve sıra sıra
+
+192
+00:12:24,245 --> 00:12:28,038
+dizel jeneratörden geçerek, saç kurutma makinesi gibi çalışan ve
+
+193
+00:12:28,038 --> 00:12:32,393
+içinden kan gibi akan sıvıyla soğutulan bir çipe gider.
+
+194
+00:12:32,843 --> 00:12:37,661
+Bunu milyarlarca insan ve milyarlarca soruyla çarpın: gezegendeki
+
+195
+00:12:37,661 --> 00:12:42,003
+en hızlı büyüyen elektrik kullanıcılarından birini elde edersiniz.
+
+196
+00:12:42,453 --> 00:12:45,278
+Telefonunuz size bir saniyede cevap verdiğinde,
+
+197
+00:12:45,278 --> 00:12:47,820
+bunu yapan makinenin uğultusunu hatırlayın.
+
+198
+00:12:48,270 --> 00:12:49,509
+İzlediğiniz için teşekkürler.
+
+199
+00:12:49,959 --> 00:12:53,444
+Şimdi size bir soru: veri merkezleri için yeni santraller
+
+200
+00:12:53,444 --> 00:12:57,069
+mi kurmalıyız, yoksa onları daha az kullanmaya mı zorlamalıyız?
+
+201
+00:12:57,519 --> 00:12:58,825
+Yorumlarda bana söyleyin.
