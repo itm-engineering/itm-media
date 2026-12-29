@@ -1,0 +1,815 @@
+1
+00:00:00,150 --> 00:00:01,914
+How does your fridge make cold?
+
+2
+00:00:02,364 --> 00:00:03,228
+It doesn't.
+
+3
+00:00:03,678 --> 00:00:05,191
+Look at it through a heat
+
+4
+00:00:05,191 --> 00:00:07,517
+camera and the trick gives itself away.
+
+5
+00:00:07,967 --> 00:00:10,519
+Inside, everything glows a cold blue.
+
+6
+00:00:10,969 --> 00:00:13,459
+But round the back, a grid of pipes is
+
+7
+00:00:13,459 --> 00:00:16,715
+glowing warm, warmer than the air in your kitchen.
+
+8
+00:00:17,165 --> 00:00:18,975
+That warmth is the heat from
+
+9
+00:00:18,975 --> 00:00:21,909
+your milk, your leftovers and your vegetables.
+
+10
+00:00:22,359 --> 00:00:25,169
+Your fridge is a machine that carries heat out
+
+11
+00:00:25,169 --> 00:00:27,440
+of a box and throws it into the room.
+
+12
+00:00:27,890 --> 00:00:31,186
+And it does it uphill, from four degrees inside to
+
+13
+00:00:31,186 --> 00:00:35,257
+twenty five degrees outside, which heat never does on its own.
+
+14
+00:00:35,707 --> 00:00:37,592
+The secret is a liquid that
+
+15
+00:00:37,592 --> 00:00:40,621
+boils at about minus twelve degrees Celsius.
+
+16
+00:00:41,071 --> 00:00:43,666
+By the end of this video, you'll be able to
+
+17
+00:00:43,666 --> 00:00:46,852
+follow one drop of it all the way around your fridge.
+
+18
+00:00:52,638 --> 00:00:54,313
+For most of history, if you
+
+19
+00:00:54,313 --> 00:00:56,287
+wanted cold, you had to find it.
+
+20
+00:00:56,737 --> 00:01:01,221
+In winter, workers cut huge blocks of ice from frozen lakes and
+
+21
+00:01:01,221 --> 00:01:06,055
+stacked them in thick walled ice houses, packed in straw or sawdust.
+
+22
+00:01:06,505 --> 00:01:10,457
+By the eighteen hundreds, ice was even loaded onto ships and
+
+23
+00:01:10,457 --> 00:01:14,085
+sailed to hot countries on the other side of the world.
+
+24
+00:01:14,535 --> 00:01:17,281
+At home, people had an icebox: a wooden
+
+25
+00:01:17,281 --> 00:01:20,028
+cabinet with a block of ice at the top.
+
+26
+00:01:20,478 --> 00:01:25,020
+Cold air sank onto the food, the ice slowly melted, and every
+
+27
+00:01:25,020 --> 00:01:28,609
+few days the ice man came back with a new block.
+
+28
+00:01:29,059 --> 00:01:30,961
+It worked, but it only moved
+
+29
+00:01:30,961 --> 00:01:33,716
+cold that nature had made months earlier.
+
+30
+00:01:34,166 --> 00:01:37,132
+Could a machine take heat away from food, on
+
+31
+00:01:37,132 --> 00:01:39,637
+a hot summer day, with no ice at all?
+
+32
+00:01:41,005 --> 00:01:45,166
+You already know the answer, because your body uses it every day.
+
+33
+00:01:45,616 --> 00:01:48,285
+Step out of a swimming pool on a windy day
+
+34
+00:01:48,285 --> 00:01:50,953
+and you shiver, even when the sun is warm.
+
+35
+00:01:51,403 --> 00:01:54,458
+The water on your skin is evaporating, and
+
+36
+00:01:54,458 --> 00:01:57,796
+to turn from liquid into gas, it needs energy.
+
+37
+00:01:58,246 --> 00:02:01,131
+It takes that energy as heat, straight from you.
+
+38
+00:02:01,581 --> 00:02:04,079
+That's exactly why sweat cools you down.
+
+39
+00:02:04,529 --> 00:02:07,941
+In seventeen forty eight, a Scottish professor called
+
+40
+00:02:07,941 --> 00:02:10,280
+William Cullen showed this in a lab.
+
+41
+00:02:10,730 --> 00:02:14,036
+He let a liquid called ether evaporate in a vacuum,
+
+42
+00:02:14,036 --> 00:02:17,151
+and it pulled so much heat from its surroundings
+
+43
+00:02:17,151 --> 00:02:20,266
+that it became cold enough to make a little ice.
+
+44
+00:02:20,716 --> 00:02:22,978
+A boiling liquid is a heat sponge.
+
+45
+00:02:23,428 --> 00:02:26,850
+Every fridge on Earth is built around that one idea.
+
+46
+00:02:31,126 --> 00:02:33,283
+Water is a bad choice for this,
+
+47
+00:02:33,283 --> 00:02:36,046
+because it boils at one hundred degrees.
+
+48
+00:02:36,496 --> 00:02:39,291
+To soak up heat from cold food, you need a
+
+49
+00:02:39,291 --> 00:02:43,190
+liquid that boils far below the temperature of your fridge.
+
+50
+00:02:43,640 --> 00:02:45,727
+Engineers call it a refrigerant.
+
+51
+00:02:46,177 --> 00:02:51,597
+In many modern fridges, it's isobutane, a close cousin of lighter gas,
+
+52
+00:02:51,597 --> 00:02:56,712
+and at normal air pressure it boils at about minus twelve degrees.
+
+53
+00:02:57,162 --> 00:02:59,765
+Picture a pot of it sitting inside your fridge.
+
+54
+00:03:00,215 --> 00:03:04,047
+To isobutane, four degrees is a scorching hot day.
+
+55
+00:03:04,497 --> 00:03:09,003
+It boils furiously, and every bubble carries heat away from your food.
+
+56
+00:03:09,453 --> 00:03:13,103
+In a real fridge, the pot is a long, thin pipe called
+
+57
+00:03:13,103 --> 00:03:18,172
+the evaporator, hidden behind the back wall or wrapped around the freezer.
+
+58
+00:03:18,622 --> 00:03:20,477
+That's why the back wall of your
+
+59
+00:03:20,477 --> 00:03:22,950
+fridge often feels colder than the shelves.
+
+60
+00:03:26,293 --> 00:03:27,629
+But there's a problem.
+
+61
+00:03:28,079 --> 00:03:31,644
+Once the liquid has boiled away, the heat is trapped
+
+62
+00:03:31,644 --> 00:03:35,209
+inside a cold gas, and you can't just let it escape.
+
+63
+00:03:35,659 --> 00:03:38,083
+This is the job of the compressor, the
+
+64
+00:03:38,083 --> 00:03:40,756
+black metal can at the bottom of the back.
+
+65
+00:03:41,205 --> 00:03:43,975
+It's the hum you hear when your kitchen is quiet.
+
+66
+00:03:44,425 --> 00:03:47,382
+Inside, a small piston or rotor squeezes
+
+67
+00:03:47,382 --> 00:03:49,906
+the gas into a much smaller space.
+
+68
+00:03:50,356 --> 00:03:52,089
+If you've ever pumped up a
+
+69
+00:03:52,089 --> 00:03:54,978
+bicycle tyre, you've felt what happens next.
+
+70
+00:03:55,428 --> 00:03:56,646
+The pump gets hot.
+
+71
+00:03:57,096 --> 00:03:59,552
+Squeezing a gas packs its energy into
+
+72
+00:03:59,552 --> 00:04:02,268
+less space, so its temperature shoots up.
+
+73
+00:04:02,718 --> 00:04:07,696
+Our cold gas leaves the compressor hot, often hotter than fifty degrees,
+
+74
+00:04:07,696 --> 00:04:11,652
+and at several times the pressure it had a moment before.
+
+75
+00:04:12,102 --> 00:04:15,859
+Now it's hotter than your kitchen, and that changes everything.
+
+76
+00:04:17,226 --> 00:04:19,679
+Heat always flows from hot to cold.
+
+77
+00:04:20,129 --> 00:04:23,320
+So the hot gas is pushed through the condenser,
+
+78
+00:04:23,320 --> 00:04:26,445
+that black zigzag of pipes on the back of many
+
+79
+00:04:26,445 --> 00:04:29,769
+fridges, or hidden under the floor of newer ones.
+
+80
+00:04:30,219 --> 00:04:33,222
+The kitchen air is cooler than the gas, so heat
+
+81
+00:04:33,222 --> 00:04:35,850
+pours out of the pipes and into the room.
+
+82
+00:04:36,300 --> 00:04:40,655
+As it loses heat, the gas condenses back into a liquid, the
+
+83
+00:04:40,655 --> 00:04:45,156
+same way steam turns into droplets on a cold bathroom mirror.
+
+84
+00:04:45,606 --> 00:04:47,415
+That's the warmth you feel when
+
+85
+00:04:47,415 --> 00:04:49,564
+you put your hand behind your fridge.
+
+86
+00:04:50,014 --> 00:04:52,205
+And this is why manuals tell you to
+
+87
+00:04:52,205 --> 00:04:54,456
+leave a small gap behind the fridge.
+
+88
+00:04:54,906 --> 00:04:58,349
+If the condenser can't breathe, the heat has nowhere
+
+89
+00:04:58,349 --> 00:05:01,338
+to go, and the compressor has to work longer.
+
+90
+00:05:02,693 --> 00:05:05,385
+We now have a warm liquid under high pressure.
+
+91
+00:05:05,835 --> 00:05:08,457
+To make it cold again, the fridge uses
+
+92
+00:05:08,457 --> 00:05:11,683
+the simplest part of the whole machine: a pipe.
+
+93
+00:05:12,133 --> 00:05:15,980
+In most home fridges, it's a capillary tube, a copper
+
+94
+00:05:15,980 --> 00:05:19,471
+pipe barely wider than a strand of spaghetti and
+
+95
+00:05:19,471 --> 00:05:23,033
+a few metres long, often coiled up to save space.
+
+96
+00:05:23,483 --> 00:05:27,560
+Squeezing through that narrow pipe, the liquid loses its pressure.
+
+97
+00:05:28,010 --> 00:05:32,220
+And at low pressure, its boiling point drops back below freezing.
+
+98
+00:05:32,670 --> 00:05:36,362
+Part of it flashes into vapour at once, stealing heat
+
+99
+00:05:36,362 --> 00:05:39,576
+from the rest, and the mix comes out icy cold.
+
+100
+00:05:40,026 --> 00:05:43,808
+You've felt this too: hold down the button of a spray can
+
+101
+00:05:43,808 --> 00:05:47,460
+for a few seconds, and the can turns cold in your hand.
+
+102
+00:05:47,910 --> 00:05:51,758
+Then the cold mix enters the evaporator, boils, soaks up
+
+103
+00:05:51,758 --> 00:05:54,998
+heat from your food, and the loop starts again.
+
+104
+00:05:55,448 --> 00:05:59,548
+Boil inside, squeeze, release heat outside, drop the pressure.
+
+105
+00:05:59,998 --> 00:06:02,468
+The same few grams of refrigerant can
+
+106
+00:06:02,468 --> 00:06:04,874
+go round that loop for twenty years.
+
+107
+00:06:11,147 --> 00:06:14,982
+A fridge moves more heat than the electricity it uses.
+
+108
+00:06:15,432 --> 00:06:18,316
+A fridge doesn't turn electricity into cold.
+
+109
+00:06:18,766 --> 00:06:22,363
+It uses electricity to move heat that already exists.
+
+110
+00:06:22,813 --> 00:06:25,051
+And moving heat is cheaper than making it.
+
+111
+00:06:25,501 --> 00:06:29,102
+For every one unit of electricity the compressor uses,
+
+112
+00:06:29,102 --> 00:06:32,572
+a typical home fridge carries roughly one and a half
+
+113
+00:06:32,572 --> 00:06:34,995
+to two units of heat out of the box.
+
+114
+00:06:35,445 --> 00:06:38,705
+Then both flows end up in your kitchen: the heat
+
+115
+00:06:38,705 --> 00:06:42,831
+from the food, plus the electricity, which also becomes heat.
+
+116
+00:06:43,282 --> 00:06:45,053
+So a fridge always warms the
+
+117
+00:06:45,053 --> 00:06:47,131
+room more than it cools the food.
+
+118
+00:06:47,581 --> 00:06:49,334
+Leaving the door open on a
+
+119
+00:06:49,334 --> 00:06:51,738
+hot day can never cool your kitchen.
+
+120
+00:06:52,188 --> 00:06:55,917
+Turn the whole machine around, and you get a heat pump,
+
+121
+00:06:55,917 --> 00:06:59,847
+which uses exactly the same loop to warm houses in winter.
+
+122
+00:07:01,214 --> 00:07:03,451
+Your fridge doesn't run all the time.
+
+123
+00:07:03,901 --> 00:07:08,379
+A thermostat watches the temperature, switches the compressor on when
+
+124
+00:07:08,379 --> 00:07:11,897
+it gets too warm, and off again when it's cold enough.
+
+125
+00:07:12,347 --> 00:07:14,334
+That's why the hum comes and goes.
+
+126
+00:07:14,784 --> 00:07:18,335
+Between those runs, the box has to hold its cold,
+
+127
+00:07:18,335 --> 00:07:23,447
+so the walls are filled with insulating foam several centimetres thick,
+
+128
+00:07:23,447 --> 00:07:26,856
+and the door is sealed by a soft rubber gasket.
+
+129
+00:07:27,306 --> 00:07:32,105
+Because of all this, a modern fridge uses surprisingly little energy.
+
+130
+00:07:32,555 --> 00:07:35,521
+A big, efficient model can use around one
+
+131
+00:07:35,521 --> 00:07:38,556
+and a half kilowatt hours a day, about the
+
+132
+00:07:38,556 --> 00:07:41,451
+same as boiling a full kettle ten times.
+
+133
+00:07:41,901 --> 00:07:44,259
+And it never stops: twenty four hours
+
+134
+00:07:44,259 --> 00:07:46,121
+a day, every day of the year.
+
+135
+00:07:46,571 --> 00:07:50,111
+In the United States, ninety nine percent of homes have
+
+136
+00:07:50,111 --> 00:07:53,018
+a fridge, and about a third have two or more.
+
+137
+00:07:54,381 --> 00:07:58,251
+There's one more problem every fridge has to solve: water.
+
+138
+00:07:58,701 --> 00:08:03,149
+Every time you open the door, warm, damp kitchen air rolls in.
+
+139
+00:08:03,599 --> 00:08:08,218
+When it touches the icy evaporator, its moisture freezes into
+
+140
+00:08:08,218 --> 00:08:12,091
+frost, the same way your breath fogs a cold window.
+
+141
+00:08:12,541 --> 00:08:14,583
+Frost is a good insulator, so a
+
+142
+00:08:14,583 --> 00:08:17,518
+thick layer would slowly smother the cooling.
+
+143
+00:08:17,968 --> 00:08:21,161
+Many fridges deal with this by letting the back
+
+144
+00:08:21,161 --> 00:08:24,687
+wall warm up a little between compressor runs, or by
+
+145
+00:08:24,687 --> 00:08:27,813
+switching on a small heater for a few minutes.
+
+146
+00:08:28,263 --> 00:08:32,280
+The frost melts, runs down a channel, and disappears through
+
+147
+00:08:32,280 --> 00:08:35,177
+a tiny hole at the bottom of the back wall.
+
+148
+00:08:35,627 --> 00:08:38,956
+A tube carries the water to a tray sitting on top of
+
+149
+00:08:38,956 --> 00:08:43,541
+the warm compressor, where it quietly evaporates back into your kitchen.
+
+150
+00:08:43,991 --> 00:08:47,774
+If that hole gets blocked by food, the water has nowhere
+
+151
+00:08:47,774 --> 00:08:51,556
+to go, and you find a puddle under the vegetable drawer.
+
+152
+00:08:57,335 --> 00:09:00,623
+Getting the refrigerant right took more than a century.
+
+153
+00:09:01,073 --> 00:09:07,412
+Early home fridges used gases like ammonia, sulfur dioxide or methyl chloride.
+
+154
+00:09:07,862 --> 00:09:11,280
+They worked, but a leak in a small kitchen could be toxic.
+
+155
+00:09:11,730 --> 00:09:16,130
+So in the late nineteen twenties, chemists created a family
+
+156
+00:09:16,130 --> 00:09:21,262
+of gases that seemed perfect: no smell, not flammable, not poisonous.
+
+157
+00:09:21,712 --> 00:09:26,045
+They were called C F Cs, sold under names like Freon, and
+
+158
+00:09:26,045 --> 00:09:30,752
+for fifty years they cooled almost every kitchen in the world.
+
+159
+00:09:31,202 --> 00:09:35,637
+Then scientists found that when these gases leaked, they drifted up
+
+160
+00:09:35,637 --> 00:09:40,204
+and destroyed the ozone layer that shields us from ultraviolet light.
+
+161
+00:09:40,654 --> 00:09:43,749
+Countries agreed to phase them out, and production
+
+162
+00:09:43,749 --> 00:09:47,329
+in developed countries ended in the mid nineteen nineties.
+
+163
+00:09:47,779 --> 00:09:50,254
+Their replacements were kinder to the
+
+164
+00:09:50,254 --> 00:09:53,379
+ozone, but many were powerful greenhouse gases.
+
+165
+00:09:53,829 --> 00:09:57,468
+That's why so many fridges today have gone back
+
+166
+00:09:57,468 --> 00:10:01,107
+to a simple hydrocarbon: isobutane, sealed in a
+
+167
+00:10:01,107 --> 00:10:04,670
+closed loop, usually just a few tens of grams.
+
+168
+00:10:07,535 --> 00:10:09,808
+Then there's the part of a fridge that
+
+169
+00:10:09,808 --> 00:10:12,199
+most people never think about: the door.
+
+170
+00:10:12,649 --> 00:10:15,164
+Old fridges were shut with a metal latch
+
+171
+00:10:15,164 --> 00:10:17,864
+that could only be opened from the outside.
+
+172
+00:10:18,314 --> 00:10:20,760
+And children playing hide and seek
+
+173
+00:10:20,760 --> 00:10:23,975
+sometimes climbed into old or abandoned ones.
+
+174
+00:10:24,425 --> 00:10:27,286
+The thick insulation that keeps the cold in
+
+175
+00:10:27,286 --> 00:10:29,951
+also kept their voices from being heard.
+
+176
+00:10:30,401 --> 00:10:33,794
+In the United States, records from nineteen fifty
+
+177
+00:10:33,794 --> 00:10:36,984
+four to mid nineteen fifty six show fifty four
+
+178
+00:10:36,984 --> 00:10:40,241
+children trapped, and thirty nine of them died.
+
+179
+00:10:40,691 --> 00:10:44,409
+In nineteen fifty six, a new law required that fridge
+
+180
+00:10:44,409 --> 00:10:47,439
+doors must be easy to open from the inside.
+
+181
+00:10:47,889 --> 00:10:50,380
+The answer was the magnetic door seal.
+
+182
+00:10:50,830 --> 00:10:54,336
+A strip of magnet inside the rubber gasket pulls the
+
+183
+00:10:54,336 --> 00:10:58,174
+door shut, but a gentle push from inside breaks the grip.
+
+184
+00:10:58,624 --> 00:11:01,687
+And it's why safety groups still say: before you
+
+185
+00:11:01,687 --> 00:11:04,500
+throw away an old fridge, take the door off.
+
+186
+00:11:08,790 --> 00:11:12,941
+So let's follow that one drop of refrigerant all the way round.
+
+187
+00:11:13,391 --> 00:11:16,424
+It boils inside the evaporator at well below
+
+188
+00:11:16,424 --> 00:11:19,390
+freezing, soaking up the heat of your food.
+
+189
+00:11:19,840 --> 00:11:23,497
+The compressor squeezes it until it's hotter than your kitchen.
+
+190
+00:11:23,947 --> 00:11:26,508
+In the condenser at the back, it gives that
+
+191
+00:11:26,508 --> 00:11:29,128
+heat to the room and turns back into liquid.
+
+192
+00:11:29,578 --> 00:11:32,929
+And the thin capillary tube drops its pressure,
+
+193
+00:11:32,929 --> 00:11:36,210
+so it's icy cold again, ready for another lap.
+
+194
+00:11:36,660 --> 00:11:39,452
+Keep the fresh food side at about three to
+
+195
+00:11:39,452 --> 00:11:43,022
+five degrees, and the freezer at about minus eighteen.
+
+196
+00:11:43,472 --> 00:11:47,037
+Leave room behind it to breathe, keep that little hole
+
+197
+00:11:47,037 --> 00:11:51,120
+clear, and it will quietly carry heat uphill for twenty years.
+
+198
+00:11:51,570 --> 00:11:53,438
+Your fridge doesn't make cold.
+
+199
+00:11:53,888 --> 00:11:56,775
+It moves heat, all day and all night, and
+
+200
+00:11:56,775 --> 00:12:00,280
+that simple loop changed how the whole world eats.
+
+201
+00:12:00,730 --> 00:12:03,269
+Next time you hear that quiet hum, you'll
+
+202
+00:12:03,269 --> 00:12:05,567
+know exactly where the heat is going.
+
+203
+00:12:06,017 --> 00:12:09,917
+So, how old is the oldest fridge still running in your family?
+
+204
+00:12:10,368 --> 00:12:11,903
+Leave your answer below.
