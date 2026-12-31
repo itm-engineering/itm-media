@@ -1,0 +1,915 @@
+1
+00:00:00,150 --> 00:00:04,299
+Can an elevator cable snap, and send you falling to the bottom?
+
+2
+00:00:04,749 --> 00:00:07,595
+Watch what happens when every steel rope above
+
+3
+00:00:07,595 --> 00:00:09,775
+this car is cut at the same moment.
+
+4
+00:00:10,225 --> 00:00:11,376
+The car drops.
+
+5
+00:00:11,826 --> 00:00:16,005
+For a split second, everyone inside feels almost weightless.
+
+6
+00:00:16,455 --> 00:00:19,161
+Then steel bites into steel, and it stops,
+
+7
+00:00:19,161 --> 00:00:21,805
+less than a metre below where it started.
+
+8
+00:00:22,255 --> 00:00:23,336
+That's not luck.
+
+9
+00:00:23,786 --> 00:00:26,970
+It's a trick that was first shown to a nervous crowd
+
+10
+00:00:26,970 --> 00:00:30,273
+in New York more than a hundred and seventy years ago.
+
+11
+00:00:30,723 --> 00:00:34,015
+So let's ride one elevator from the lobby to the
+
+12
+00:00:34,015 --> 00:00:39,390
+fortieth floor, and test seven things almost everyone believes about elevators.
+
+13
+00:00:39,840 --> 00:00:42,099
+Only one of them is even half true.
+
+14
+00:00:42,549 --> 00:00:44,308
+And by the top floor, you'll
+
+15
+00:00:44,308 --> 00:00:46,976
+know exactly what stopped that falling car.
+
+16
+00:00:56,871 --> 00:00:59,454
+We start in a busy lobby, where someone is
+
+17
+00:00:59,454 --> 00:01:02,637
+already pressing the call button for the fifth time.
+
+18
+00:01:03,088 --> 00:01:07,258
+The first belief: pressing it again makes the elevator come faster.
+
+19
+00:01:07,708 --> 00:01:10,021
+Think of it like ordering at a counter.
+
+20
+00:01:10,471 --> 00:01:13,203
+Once the cashier has written your order down,
+
+21
+00:01:13,203 --> 00:01:16,528
+shouting it again doesn't make the kitchen cook faster.
+
+22
+00:01:16,978 --> 00:01:18,663
+The button works the same way.
+
+23
+00:01:19,113 --> 00:01:23,227
+The first press sends a call to the controller, a small computer
+
+24
+00:01:23,227 --> 00:01:27,784
+that is juggling every car and every waiting passenger in the building.
+
+25
+00:01:28,234 --> 00:01:30,878
+Every press after that is simply ignored.
+
+26
+00:01:31,328 --> 00:01:33,185
+In many new towers, you don't
+
+27
+00:01:33,185 --> 00:01:35,103
+even get an up or down button.
+
+28
+00:01:35,553 --> 00:01:38,253
+You type your floor into a keypad in the
+
+29
+00:01:38,253 --> 00:01:41,217
+lobby, and the system tells you which car to
+
+30
+00:01:41,217 --> 00:01:44,774
+take, grouping people who are going to nearby floors.
+
+31
+00:01:45,224 --> 00:01:46,765
+So that one is a myth.
+
+32
+00:01:47,215 --> 00:01:48,621
+One press is enough.
+
+33
+00:01:49,971 --> 00:01:52,790
+The doors open, we step inside, and someone
+
+34
+00:01:52,790 --> 00:01:55,609
+reaches straight for the close door button.
+
+35
+00:01:56,059 --> 00:01:58,900
+You've probably heard that this button is fake,
+
+36
+00:01:58,900 --> 00:02:02,038
+put there just to make impatient people feel better.
+
+37
+00:02:02,488 --> 00:02:06,869
+In the United States, a law from nineteen ninety, the Americans
+
+38
+00:02:06,869 --> 00:02:11,319
+with Disabilities Act, says the doors must stay open long enough
+
+39
+00:02:11,319 --> 00:02:14,811
+for someone with a cane or a wheelchair to get in.
+
+40
+00:02:15,261 --> 00:02:17,452
+So during those first few seconds,
+
+41
+00:02:17,452 --> 00:02:20,082
+pressing close often does nothing at all.
+
+42
+00:02:20,532 --> 00:02:23,294
+The elevator industry says that once that
+
+43
+00:02:23,294 --> 00:02:25,924
+waiting time is over, the button works.
+
+44
+00:02:26,374 --> 00:02:28,905
+Some building owners switch it off completely.
+
+45
+00:02:29,355 --> 00:02:31,635
+And in many other countries, it shortens
+
+46
+00:02:31,635 --> 00:02:33,525
+the wait the moment you press it.
+
+47
+00:02:33,975 --> 00:02:38,536
+But there's one person for whom this button always matters: a firefighter.
+
+48
+00:02:38,986 --> 00:02:43,517
+With a special key, the elevator switches to fire service mode, and
+
+49
+00:02:43,517 --> 00:02:47,848
+the doors move only while the firefighter holds the button down.
+
+50
+00:02:48,298 --> 00:02:50,155
+So the verdict here is half true.
+
+51
+00:02:50,605 --> 00:02:54,695
+Sometimes it waits, sometimes it's switched off, but it's not a fake.
+
+52
+00:02:56,071 --> 00:02:59,104
+The doors close and the car begins to rise.
+
+53
+00:02:59,554 --> 00:03:02,490
+Before we test the scariest beliefs, let's look
+
+54
+00:03:02,490 --> 00:03:04,630
+at what is actually holding us up.
+
+55
+00:03:05,080 --> 00:03:06,597
+Picture a see saw in a
+
+56
+00:03:06,597 --> 00:03:09,102
+playground, with a child on each end.
+
+57
+00:03:09,552 --> 00:03:13,366
+If they weigh about the same, a tiny push moves them both.
+
+58
+00:03:13,816 --> 00:03:16,048
+Most elevators work just like that.
+
+59
+00:03:16,498 --> 00:03:19,441
+Steel ropes run from the top of the car, over
+
+60
+00:03:19,441 --> 00:03:22,641
+a grooved wheel at the top of the shaft, and down
+
+61
+00:03:22,641 --> 00:03:26,416
+to a stack of heavy steel plates called the counterweight.
+
+62
+00:03:26,866 --> 00:03:29,724
+The counterweight is about as heavy as the
+
+63
+00:03:29,724 --> 00:03:32,449
+empty car plus roughly half a full load.
+
+64
+00:03:32,899 --> 00:03:36,398
+So when the car goes up, the counterweight goes down,
+
+65
+00:03:36,398 --> 00:03:39,443
+and the motor only has to lift the difference.
+
+66
+00:03:39,893 --> 00:03:42,834
+And next to the wheel sits a brake that closes
+
+67
+00:03:42,834 --> 00:03:45,837
+by spring force the moment the power goes away.
+
+68
+00:03:46,287 --> 00:03:48,632
+Keep those parts in mind, because the
+
+69
+00:03:48,632 --> 00:03:51,039
+next three beliefs are all about them.
+
+70
+00:03:55,326 --> 00:03:56,279
+Floor ten.
+
+71
+00:03:56,729 --> 00:04:00,568
+Here's the belief that makes people nervous: the whole car
+
+72
+00:04:00,568 --> 00:04:03,951
+hangs on a single cable, and if it snaps, you fall.
+
+73
+00:04:04,401 --> 00:04:06,277
+Look up at the top of a real
+
+74
+00:04:06,277 --> 00:04:08,540
+car, and you won't find one cable.
+
+75
+00:04:08,990 --> 00:04:14,122
+You'll usually find between three and eight separate steel ropes, side by
+
+76
+00:04:14,122 --> 00:04:18,560
+side, each one made of hundreds of thin wires twisted together.
+
+77
+00:04:19,010 --> 00:04:21,953
+Elevator rules demand a huge margin.
+
+78
+00:04:22,403 --> 00:04:24,865
+In the European standard, a set of three
+
+79
+00:04:24,865 --> 00:04:27,508
+or more ropes must be at least twelve times
+
+80
+00:04:27,508 --> 00:04:30,390
+stronger than the heaviest pull they ever feel.
+
+81
+00:04:30,840 --> 00:04:34,596
+That's like hanging your car on ropes that could lift twelve cars.
+
+82
+00:04:35,046 --> 00:04:37,407
+Ropes also don't fail without warning.
+
+83
+00:04:37,857 --> 00:04:41,125
+Long before a rope gets weak, single wires start
+
+84
+00:04:41,125 --> 00:04:44,926
+breaking on the outside, where inspectors look for them.
+
+85
+00:04:45,376 --> 00:04:49,109
+Ropes have snapped in real accidents, but it is extremely
+
+86
+00:04:49,109 --> 00:04:52,393
+rare, and even then, the others are still holding.
+
+87
+00:04:52,842 --> 00:04:55,953
+So, one cable that could drop you at any moment?
+
+88
+00:04:56,403 --> 00:04:57,026
+Myth.
+
+89
+00:04:58,393 --> 00:05:01,820
+But what if every rope did break, like in our first test?
+
+90
+00:05:02,270 --> 00:05:04,707
+The belief says you'd fall all the way down.
+
+91
+00:05:05,157 --> 00:05:07,982
+In eighteen fifty four, at a fair in New
+
+92
+00:05:07,982 --> 00:05:11,773
+York, an inventor called Elisha Otis stood on a raised
+
+93
+00:05:11,773 --> 00:05:14,943
+platform and ordered the only rope to be cut.
+
+94
+00:05:15,393 --> 00:05:18,289
+The platform dropped a few centimetres and stopped.
+
+95
+00:05:18,739 --> 00:05:22,304
+"All safe, gentlemen, all safe," he called to the crowd.
+
+96
+00:05:22,754 --> 00:05:24,739
+Today's version has two parts.
+
+97
+00:05:25,189 --> 00:05:28,865
+At the top of the shaft sits the overspeed governor, a
+
+98
+00:05:28,865 --> 00:05:32,742
+spinning wheel connected to the car by its own thin rope.
+
+99
+00:05:33,192 --> 00:05:36,533
+If the car goes noticeably faster than it should,
+
+100
+00:05:36,533 --> 00:05:39,742
+weights inside the governor fly outward, like a
+
+101
+00:05:39,742 --> 00:05:43,217
+child on a spinning roundabout, and lock the wheel.
+
+102
+00:05:43,667 --> 00:05:46,197
+That jerks a lever under the car, which
+
+103
+00:05:46,197 --> 00:05:49,043
+pushes steel wedges against the guide rails.
+
+104
+00:05:49,493 --> 00:05:53,599
+The faster the car tries to fall, the harder the wedges pinch.
+
+105
+00:05:54,049 --> 00:05:56,468
+So no, you would not fall to the bottom.
+
+106
+00:05:59,859 --> 00:06:01,631
+Now the belief from the movies.
+
+107
+00:06:02,081 --> 00:06:04,708
+If the car ever did fall, could you save
+
+108
+00:06:04,708 --> 00:06:08,041
+yourself by jumping just before it hits the bottom?
+
+109
+00:06:08,491 --> 00:06:09,839
+Let's run the numbers.
+
+110
+00:06:10,289 --> 00:06:13,833
+Fall five floors, about fifteen metres, and you're
+
+111
+00:06:13,833 --> 00:06:16,890
+moving at roughly sixty kilometres an hour.
+
+112
+00:06:17,340 --> 00:06:18,699
+A good jump can take a
+
+113
+00:06:18,699 --> 00:06:20,946
+few metres per second off that speed.
+
+114
+00:06:21,396 --> 00:06:25,050
+A physicist worked it out: instead of a fifteen metre
+
+115
+00:06:25,050 --> 00:06:28,772
+fall, you'd land as if you'd fallen about nine metres.
+
+116
+00:06:29,222 --> 00:06:33,219
+That helps a little, but it's still a very dangerous landing.
+
+117
+00:06:33,669 --> 00:06:35,656
+What about lying flat on the floor?
+
+118
+00:06:36,106 --> 00:06:39,003
+The same physicist calls that a terrible idea,
+
+119
+00:06:39,003 --> 00:06:41,468
+because it puts your head on the floor.
+
+120
+00:06:41,918 --> 00:06:45,543
+The real answer is that engineers never leave it to you.
+
+121
+00:06:45,993 --> 00:06:49,769
+The wedges stop the car first, and at the bottom of the
+
+122
+00:06:49,769 --> 00:06:54,690
+shaft stand buffers, big springs or oil cylinders that soften a landing.
+
+123
+00:06:55,140 --> 00:06:56,794
+So jumping barely helps.
+
+124
+00:07:02,581 --> 00:07:06,827
+Floor twenty, and the doors open to a crowd from a conference.
+
+125
+00:07:07,277 --> 00:07:10,486
+Everyone squeezes in, and someone says what we are
+
+126
+00:07:10,486 --> 00:07:13,570
+all thinking: if we're too heavy, won't it fall?
+
+127
+00:07:14,020 --> 00:07:15,551
+Look at the plate on the wall.
+
+128
+00:07:16,001 --> 00:07:20,441
+A typical one says one thousand kilograms, or thirteen persons.
+
+129
+00:07:20,891 --> 00:07:24,133
+European rules count each person as seventy five
+
+130
+00:07:24,133 --> 00:07:27,243
+kilos, and that's where the number comes from.
+
+131
+00:07:27,693 --> 00:07:30,841
+Under the floor, or on the ropes, sensors weigh
+
+132
+00:07:30,841 --> 00:07:33,791
+the car all the time, like a bathroom scale.
+
+133
+00:07:34,241 --> 00:07:37,803
+Step on when it's already full, and a buzzer sounds,
+
+134
+00:07:37,803 --> 00:07:41,498
+a light says overload, and the doors simply stay open.
+
+135
+00:07:41,948 --> 00:07:44,942
+The car won't move until someone gets out.
+
+136
+00:07:45,392 --> 00:07:49,134
+Even then, the parts are built far stronger than the plate says.
+
+137
+00:07:49,584 --> 00:07:52,896
+Inspectors test the brake with a quarter more than the
+
+138
+00:07:52,896 --> 00:07:56,268
+rated load, and the ropes still have their huge margin.
+
+139
+00:07:56,718 --> 00:07:59,156
+So, an overloaded elevator falls?
+
+140
+00:07:59,606 --> 00:08:00,229
+Myth.
+
+141
+00:08:00,679 --> 00:08:02,219
+It refuses to leave.
+
+142
+00:08:06,502 --> 00:08:07,818
+Floor twenty seven.
+
+143
+00:08:08,267 --> 00:08:12,096
+The car jerks, the lights dim, and we stop between floors.
+
+144
+00:08:12,546 --> 00:08:15,546
+A power cut, or a safety sensor that tripped.
+
+145
+00:08:15,996 --> 00:08:19,707
+This is when the next belief appears: the air will run out.
+
+146
+00:08:20,157 --> 00:08:22,920
+An elevator car is not a sealed box.
+
+147
+00:08:23,370 --> 00:08:27,798
+There are gaps around the doors, and the rules require openings near
+
+148
+00:08:27,798 --> 00:08:31,713
+the floor and ceiling, so air moves through it all the time.
+
+149
+00:08:32,163 --> 00:08:34,657
+But let's imagine it was perfectly sealed.
+
+150
+00:08:35,107 --> 00:08:38,850
+A car two metres by one and a half holds about seven
+
+151
+00:08:38,850 --> 00:08:43,158
+cubic metres of air, about as much as a very small bathroom.
+
+152
+00:08:43,608 --> 00:08:46,067
+One person sitting quietly would take
+
+153
+00:08:46,067 --> 00:08:48,332
+many hours to make that air stale.
+
+154
+00:08:48,782 --> 00:08:51,378
+A small group would still have hours, while
+
+155
+00:08:51,378 --> 00:08:53,562
+the gaps keep bringing in fresh air.
+
+156
+00:08:54,012 --> 00:08:56,830
+The stuffy feeling is real, but it's heat
+
+157
+00:08:56,830 --> 00:08:59,112
+and nerves, not a lack of oxygen.
+
+158
+00:08:59,562 --> 00:09:01,203
+The air will not run out.
+
+159
+00:09:02,569 --> 00:09:06,015
+And then someone looks up at the ceiling panel and says the
+
+160
+00:09:06,015 --> 00:09:09,692
+line from every action film: we'll climb out through the hatch.
+
+161
+00:09:10,142 --> 00:09:13,052
+This is the most dangerous belief of all seven.
+
+162
+00:09:13,502 --> 00:09:16,325
+On many elevators, that emergency hatch
+
+163
+00:09:16,325 --> 00:09:18,937
+can only be opened from the outside.
+
+164
+00:09:19,387 --> 00:09:22,874
+It's there for trained rescuers, not for passengers.
+
+165
+00:09:23,324 --> 00:09:26,648
+The roof of a car is a dark place full of moving
+
+166
+00:09:26,648 --> 00:09:30,650
+parts, ropes and pulleys, with a deep shaft on every side.
+
+167
+00:09:31,100 --> 00:09:33,902
+Prying the doors open is just as risky.
+
+168
+00:09:34,352 --> 00:09:36,829
+If the car is between floors, the gap
+
+169
+00:09:36,829 --> 00:09:40,219
+below the doorway can drop straight down the shaft.
+
+170
+00:09:40,669 --> 00:09:44,376
+Many of the worst entrapment stories end badly not while
+
+171
+00:09:44,376 --> 00:09:47,822
+people wait, but when they try to rescue themselves.
+
+172
+00:09:48,272 --> 00:09:50,280
+Press the alarm button and hold it.
+
+173
+00:09:50,730 --> 00:09:53,632
+In new European elevators, it must connect to
+
+174
+00:09:53,632 --> 00:09:56,409
+someone who can talk to you, day and night.
+
+175
+00:09:56,859 --> 00:10:00,413
+Then stay calm, stay inside, and wait for the rescuers.
+
+176
+00:10:00,863 --> 00:10:04,108
+That belief is not just wrong, it is dangerous.
+
+177
+00:10:08,390 --> 00:10:11,436
+A few minutes later the power is back, the car
+
+178
+00:10:11,436 --> 00:10:15,129
+levels itself at the next floor, and we carry on upward.
+
+179
+00:10:15,579 --> 00:10:19,876
+Which raises the real question: how dangerous are elevators?
+
+180
+00:10:20,326 --> 00:10:23,253
+In the United States alone, elevators make
+
+181
+00:10:23,253 --> 00:10:26,521
+around eighteen billion passenger trips a year.
+
+182
+00:10:26,971 --> 00:10:29,073
+That's like every person in the
+
+183
+00:10:29,073 --> 00:10:31,832
+country riding one more than fifty times.
+
+184
+00:10:32,282 --> 00:10:36,419
+The number of deaths is estimated at about twenty seven a year.
+
+185
+00:10:36,869 --> 00:10:39,212
+And many of those are not passengers.
+
+186
+00:10:39,662 --> 00:10:41,828
+Many are workers who install and
+
+187
+00:10:41,828 --> 00:10:44,912
+repair elevators, working in the shaft itself.
+
+188
+00:10:45,362 --> 00:10:48,801
+Now compare that with the stairs next to the elevator.
+
+189
+00:10:49,251 --> 00:10:51,932
+In the same country, falls on stairs kill
+
+190
+00:10:51,932 --> 00:10:54,932
+around one thousand six hundred people a year.
+
+191
+00:10:55,382 --> 00:10:57,554
+Per trip, the elevator is one of
+
+192
+00:10:57,554 --> 00:11:00,122
+the safest machines you will ever use.
+
+193
+00:11:00,572 --> 00:11:04,671
+Almost every part has a backup, and the backups have backups.
+
+194
+00:11:06,023 --> 00:11:09,094
+But safe doesn't mean there's nothing to watch for.
+
+195
+00:11:09,544 --> 00:11:11,464
+The real risks are small and
+
+196
+00:11:11,464 --> 00:11:14,113
+ordinary, and they happen at the doors.
+
+197
+00:11:14,563 --> 00:11:20,013
+Modern doors watch the opening with an invisible curtain of infrared beams.
+
+198
+00:11:20,463 --> 00:11:23,058
+Break a beam, and the doors open again.
+
+199
+00:11:23,507 --> 00:11:26,790
+But a thin dog leash can slip between the beams,
+
+200
+00:11:26,790 --> 00:11:30,205
+and if the dog is outside while you're inside, the
+
+201
+00:11:30,205 --> 00:11:33,554
+car can leave with the leash caught in the doors.
+
+202
+00:11:34,004 --> 00:11:37,326
+So keep pets on a short leash and walk in together.
+
+203
+00:11:37,776 --> 00:11:40,191
+Hold small children by the hand, and
+
+204
+00:11:40,191 --> 00:11:43,129
+keep little fingers away from sliding doors.
+
+205
+00:11:43,579 --> 00:11:46,290
+Don't stop closing doors with your hand
+
+206
+00:11:46,290 --> 00:11:48,865
+or foot; use the open button instead.
+
+207
+00:11:49,315 --> 00:11:53,085
+And never step through open doors without looking, because the
+
+208
+00:11:53,085 --> 00:11:56,078
+car should be there, but you should always check.
+
+209
+00:11:56,528 --> 00:12:01,526
+Those simple habits prevent far more injuries than any falling car story.
+
+210
+00:12:02,890 --> 00:12:03,890
+Floor forty.
+
+211
+00:12:04,340 --> 00:12:06,354
+The doors open onto the city,
+
+212
+00:12:06,354 --> 00:12:08,837
+and our seven beliefs are behind us.
+
+213
+00:12:09,287 --> 00:12:11,596
+Pressing the call button again: myth.
+
+214
+00:12:12,046 --> 00:12:14,047
+The fake close button: half true.
+
+215
+00:12:14,497 --> 00:12:16,297
+One cable, the fall to the
+
+216
+00:12:16,297 --> 00:12:19,098
+bottom and the overloaded car: all myths.
+
+217
+00:12:19,548 --> 00:12:21,654
+Jumping at the last second barely
+
+218
+00:12:21,654 --> 00:12:23,760
+helps, and the air won't run out.
+
+219
+00:12:24,210 --> 00:12:26,388
+And climbing out of the hatch is the
+
+220
+00:12:26,388 --> 00:12:28,683
+one belief that can actually hurt you.
+
+221
+00:12:29,133 --> 00:12:32,172
+So what stopped that falling car at the very beginning?
+
+222
+00:12:32,622 --> 00:12:36,228
+A spinning wheel at the top of the shaft that noticed it
+
+223
+00:12:36,228 --> 00:12:40,339
+was going too fast, and two steel wedges that grabbed the rails.
+
+224
+00:12:40,789 --> 00:12:44,266
+No electricity, no computer, just an idea from
+
+225
+00:12:44,266 --> 00:12:48,261
+eighteen fifty four, still riding with you every day.
+
+226
+00:12:48,711 --> 00:12:51,095
+Thanks for riding all the way up with me.
+
+227
+00:12:51,545 --> 00:12:54,084
+Have you ever been stuck in an elevator,
+
+228
+00:12:54,084 --> 00:12:56,438
+and how long did help take to arrive?
+
+229
+00:12:56,888 --> 00:12:58,195
+Tell me in the comments.

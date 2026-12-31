@@ -1,0 +1,915 @@
+1
+00:00:00,150 --> 00:00:04,299
+Bir asansör halatı kopup sizi dibe düşürebilir mi?
+
+2
+00:00:04,749 --> 00:00:07,595
+Bu kabinin üstündeki bütün çelik halatlar
+
+3
+00:00:07,595 --> 00:00:09,775
+aynı anda kesildiğinde ne olduğuna bakın.
+
+4
+00:00:10,225 --> 00:00:11,376
+Kabin düşüyor.
+
+5
+00:00:11,826 --> 00:00:16,005
+Bir anlığına içerideki herkes neredeyse ağırlıksız hissediyor.
+
+6
+00:00:16,455 --> 00:00:19,161
+Sonra çelik çeliğe geçiyor ve kabin, başladığı
+
+7
+00:00:19,161 --> 00:00:21,805
+yerin bir metreden daha az altında duruyor.
+
+8
+00:00:22,255 --> 00:00:23,336
+Bu şans değil.
+
+9
+00:00:23,786 --> 00:00:26,970
+Bu, ilk kez yüz yetmiş yılı aşkın bir süre
+
+10
+00:00:26,970 --> 00:00:30,273
+önce New York'ta tedirgin bir kalabalığa gösterilen bir hile.
+
+11
+00:00:30,723 --> 00:00:34,015
+Öyleyse bir asansörle lobiden kırkıncı kata çıkalım ve
+
+12
+00:00:34,015 --> 00:00:39,390
+neredeyse herkesin asansörler hakkında inandığı yedi şeyi test edelim.
+
+13
+00:00:39,840 --> 00:00:42,099
+Bunlardan sadece biri yarı yarıya doğru.
+
+14
+00:00:42,549 --> 00:00:44,308
+Ve en üst kata vardığımızda o
+
+15
+00:00:44,308 --> 00:00:46,976
+düşen kabini neyin durdurduğunu tam olarak bileceksiniz.
+
+16
+00:00:56,871 --> 00:00:59,454
+Kalabalık bir lobide başlıyoruz; biri çağrı
+
+17
+00:00:59,454 --> 00:01:02,637
+düğmesine şimdiden beşinci kez basıyor.
+
+18
+00:01:03,088 --> 00:01:07,258
+İlk inanış: düğmeye tekrar basmak asansörün daha hızlı gelmesini sağlar.
+
+19
+00:01:07,708 --> 00:01:10,021
+Bunu bir tezgâhta sipariş vermek gibi düşünün.
+
+20
+00:01:10,471 --> 00:01:13,203
+Kasiyer siparişinizi bir kez yazdıktan sonra onu
+
+21
+00:01:13,203 --> 00:01:16,528
+tekrar bağırmak mutfağın daha hızlı pişirmesini sağlamaz.
+
+22
+00:01:16,978 --> 00:01:18,663
+Düğme de aynı şekilde çalışır.
+
+23
+00:01:19,113 --> 00:01:23,227
+İlk basış, binadaki her kabini ve bekleyen her yolcuyu aynı anda
+
+24
+00:01:23,227 --> 00:01:27,784
+idare eden küçük bir bilgisayara, yani kumanda sistemine bir çağrı gönderir.
+
+25
+00:01:28,234 --> 00:01:30,878
+Ondan sonraki her basış düpedüz görmezden gelinir.
+
+26
+00:01:31,328 --> 00:01:33,185
+Birçok yeni gökdelende yukarı ya
+
+27
+00:01:33,185 --> 00:01:35,103
+da aşağı düğmesi bile yoktur.
+
+28
+00:01:35,553 --> 00:01:38,253
+Lobideki bir tuş takımına katınızı yazarsınız;
+
+29
+00:01:38,253 --> 00:01:41,217
+sistem size hangi kabine bineceğinizi söyler ve
+
+30
+00:01:41,217 --> 00:01:44,774
+yakın katlara gidenleri bir araya toplar.
+
+31
+00:01:45,224 --> 00:01:46,765
+Yani bu bir efsane.
+
+32
+00:01:47,215 --> 00:01:48,621
+Bir basış yeterli.
+
+33
+00:01:49,971 --> 00:01:52,790
+Kapılar açılıyor, içeri giriyoruz ve biri
+
+34
+00:01:52,790 --> 00:01:55,609
+doğrudan kapı kapatma düğmesine uzanıyor.
+
+35
+00:01:56,059 --> 00:01:58,900
+Bu düğmenin sahte olduğunu, sadece sabırsız
+
+36
+00:01:58,900 --> 00:02:02,038
+insanları rahatlatmak için konduğunu muhtemelen duymuşsunuzdur.
+
+37
+00:02:02,488 --> 00:02:06,869
+Amerika Birleşik Devletleri'nde bin dokuz yüz doksan tarihli bir
+
+38
+00:02:06,869 --> 00:02:11,319
+yasa, Engelli Amerikalılar Yasası, kapıların baston ya da tekerlekli sandalye
+
+39
+00:02:11,319 --> 00:02:14,811
+kullanan birinin binebileceği kadar uzun açık kalmasını şart koşar.
+
+40
+00:02:15,261 --> 00:02:17,452
+Bu yüzden ilk birkaç saniye boyunca kapatma
+
+41
+00:02:17,452 --> 00:02:20,082
+düğmesine basmak çoğu zaman hiçbir şey yapmaz.
+
+42
+00:02:20,532 --> 00:02:23,294
+Asansör sektörü, o bekleme süresi
+
+43
+00:02:23,294 --> 00:02:25,924
+dolduktan sonra düğmenin çalıştığını söylüyor.
+
+44
+00:02:26,374 --> 00:02:28,905
+Bazı bina sahipleri onu tamamen devre dışı bırakır.
+
+45
+00:02:29,355 --> 00:02:31,635
+Pek çok başka ülkede ise ona
+
+46
+00:02:31,635 --> 00:02:33,525
+bastığınız anda bekleme süresini kısaltır.
+
+47
+00:02:33,975 --> 00:02:38,536
+Ama bu düğmenin her zaman önemli olduğu biri var: bir itfaiyeci.
+
+48
+00:02:38,986 --> 00:02:43,517
+Özel bir anahtarla asansör itfaiye moduna geçer ve
+
+49
+00:02:43,517 --> 00:02:47,848
+kapılar sadece itfaiyeci düğmeyi basılı tuttuğu sürece hareket eder.
+
+50
+00:02:48,298 --> 00:02:50,155
+Yani buradaki hüküm: yarı yarıya doğru.
+
+51
+00:02:50,605 --> 00:02:54,695
+Bazen bekler, bazen kapatılmıştır, ama sahte değildir.
+
+52
+00:02:56,071 --> 00:02:59,104
+Kapılar kapanıyor ve kabin yükselmeye başlıyor.
+
+53
+00:02:59,554 --> 00:03:02,490
+En korkutucu inanışları test etmeden önce
+
+54
+00:03:02,490 --> 00:03:04,630
+bizi gerçekte neyin taşıdığına bakalım.
+
+55
+00:03:05,080 --> 00:03:06,597
+Bir oyun parkındaki tahterevalliyi düşünün,
+
+56
+00:03:06,597 --> 00:03:09,102
+iki ucunda birer çocuk var.
+
+57
+00:03:09,552 --> 00:03:13,366
+İkisi aşağı yukarı aynı ağırlıktaysa, küçücük bir itiş ikisini de hareket ettirir.
+
+58
+00:03:13,816 --> 00:03:16,048
+Çoğu asansör tam olarak böyle çalışır.
+
+59
+00:03:16,498 --> 00:03:19,441
+Çelik halatlar kabinin tepesinden başlar, kuyunun tepesindeki
+
+60
+00:03:19,441 --> 00:03:22,641
+oluklu bir tekerleğin üzerinden geçer ve karşı
+
+61
+00:03:22,641 --> 00:03:26,416
+ağırlık denen ağır çelik plaka yığınına iner.
+
+62
+00:03:26,866 --> 00:03:29,724
+Karşı ağırlık, boş kabin artı tam
+
+63
+00:03:29,724 --> 00:03:32,449
+yükün yaklaşık yarısı kadar ağırdır.
+
+64
+00:03:32,899 --> 00:03:36,398
+Böylece kabin yukarı çıkarken karşı ağırlık aşağı iner
+
+65
+00:03:36,398 --> 00:03:39,443
+ve motor sadece aradaki farkı kaldırmak zorunda kalır.
+
+66
+00:03:39,893 --> 00:03:42,834
+Tekerleğin yanında da elektrik kesildiği anda
+
+67
+00:03:42,834 --> 00:03:45,837
+yay kuvvetiyle kapanan bir fren durur.
+
+68
+00:03:46,287 --> 00:03:48,632
+Bu parçaları aklınızda tutun, çünkü sonraki
+
+69
+00:03:48,632 --> 00:03:51,039
+üç inanışın hepsi onlarla ilgili.
+
+70
+00:03:55,326 --> 00:03:56,279
+Onuncu kat.
+
+71
+00:03:56,729 --> 00:04:00,568
+İnsanları tedirgin eden inanış şu: bütün kabin tek
+
+72
+00:04:00,568 --> 00:04:03,951
+bir halata asılıdır ve o koparsa düşersiniz.
+
+73
+00:04:04,401 --> 00:04:06,277
+Gerçek bir kabinin tepesine
+
+74
+00:04:06,277 --> 00:04:08,540
+bakarsanız tek bir halat bulamazsınız.
+
+75
+00:04:08,990 --> 00:04:14,122
+Genellikle yan yana üç ila sekiz ayrı çelik halat
+
+76
+00:04:14,122 --> 00:04:18,560
+bulursunuz; her biri birbirine sarılmış yüzlerce ince telden yapılmıştır.
+
+77
+00:04:19,010 --> 00:04:21,953
+Asansör kuralları çok büyük bir pay ister.
+
+78
+00:04:22,403 --> 00:04:24,865
+Avrupa standardında, üç veya daha fazla halattan oluşan
+
+79
+00:04:24,865 --> 00:04:27,508
+bir set, maruz kaldığı en ağır çekişten
+
+80
+00:04:27,508 --> 00:04:30,390
+en az on iki kat daha güçlü olmalıdır.
+
+81
+00:04:30,840 --> 00:04:34,596
+Bu, kabininizi on iki kabini kaldırabilecek halatlara asmak gibi.
+
+82
+00:04:35,046 --> 00:04:37,407
+Halatlar ayrıca habersizce kopmaz.
+
+83
+00:04:37,857 --> 00:04:41,125
+Bir halat zayıflamadan çok önce dıştaki tek tek
+
+84
+00:04:41,125 --> 00:04:44,926
+teller kopmaya başlar; denetçiler de tam oraya bakar.
+
+85
+00:04:45,376 --> 00:04:49,109
+Gerçek kazalarda halatlar koptu, ama bu son derece
+
+86
+00:04:49,109 --> 00:04:52,393
+nadirdir ve o zaman bile diğerleri hâlâ tutar.
+
+87
+00:04:52,842 --> 00:04:55,953
+Yani sizi her an düşürebilecek tek bir halat mı?
+
+88
+00:04:56,403 --> 00:04:57,026
+Efsane.
+
+89
+00:04:58,393 --> 00:05:01,820
+Peki ya ilk testimizdeki gibi bütün halatlar gerçekten koparsa?
+
+90
+00:05:02,270 --> 00:05:04,707
+İnanış, en dibe kadar düşeceğinizi söylüyor.
+
+91
+00:05:05,157 --> 00:05:07,982
+Bin sekiz yüz elli dörtte New York'taki bir
+
+92
+00:05:07,982 --> 00:05:11,773
+fuarda Elisha Otis adlı bir mucit yükseltilmiş bir
+
+93
+00:05:11,773 --> 00:05:14,943
+platformun üzerinde durdu ve tek halatın kesilmesini emretti.
+
+94
+00:05:15,393 --> 00:05:18,289
+Platform birkaç santim düştü ve durdu.
+
+95
+00:05:18,739 --> 00:05:22,304
+"Her şey güvende beyler, her şey güvende," diye seslendi kalabalığa.
+
+96
+00:05:22,754 --> 00:05:24,739
+Bugünkü versiyonun iki parçası var.
+
+97
+00:05:25,189 --> 00:05:28,865
+Kuyunun tepesinde hız regülatörü durur; kabine
+
+98
+00:05:28,865 --> 00:05:32,742
+kendi ince halatıyla bağlı, dönen bir tekerlek.
+
+99
+00:05:33,192 --> 00:05:36,533
+Kabin olması gerekenden belirgin şekilde hızlı giderse,
+
+100
+00:05:36,533 --> 00:05:39,742
+regülatörün içindeki ağırlıklar, dönme dolaptaki bir
+
+101
+00:05:39,742 --> 00:05:43,217
+çocuk gibi dışarı savrulur ve tekerleği kilitler.
+
+102
+00:05:43,667 --> 00:05:46,197
+Bu, kabinin altındaki bir kolu çeker;
+
+103
+00:05:46,197 --> 00:05:49,043
+kol da çelik kamaları kılavuz raylara bastırır.
+
+104
+00:05:49,493 --> 00:05:53,599
+Kabin ne kadar hızlı düşmeye çalışırsa kamalar o kadar sıkı kıstırır.
+
+105
+00:05:54,049 --> 00:05:56,468
+Yani hayır, dibe kadar düşmezdiniz.
+
+106
+00:05:59,859 --> 00:06:01,631
+Şimdi filmlerden gelen inanış.
+
+107
+00:06:02,081 --> 00:06:04,708
+Kabin bir gün gerçekten düşse, dibe
+
+108
+00:06:04,708 --> 00:06:08,041
+çarpmadan hemen önce zıplayarak kendinizi kurtarabilir misiniz?
+
+109
+00:06:08,491 --> 00:06:09,839
+Hadi hesaplayalım.
+
+110
+00:06:10,289 --> 00:06:13,833
+Beş kat, yani yaklaşık on beş metre
+
+111
+00:06:13,833 --> 00:06:16,890
+düşerseniz saatte kabaca altmış kilometre hızla gidiyorsunuz.
+
+112
+00:06:17,340 --> 00:06:18,699
+İyi bir zıplama bu
+
+113
+00:06:18,699 --> 00:06:20,946
+hızdan saniyede birkaç metre eksiltebilir.
+
+114
+00:06:21,396 --> 00:06:25,050
+Bir fizikçi bunu hesapladı: on beş metrelik bir
+
+115
+00:06:25,050 --> 00:06:28,772
+düşüş yerine yaklaşık dokuz metreden düşmüş gibi yere inersiniz.
+
+116
+00:06:29,222 --> 00:06:33,219
+Bu biraz yardım eder ama yine de çok tehlikeli bir iniştir.
+
+117
+00:06:33,669 --> 00:06:35,656
+Peki ya yere yüzüstü uzanmak?
+
+118
+00:06:36,106 --> 00:06:39,003
+Aynı fizikçi buna berbat bir fikir
+
+119
+00:06:39,003 --> 00:06:41,468
+diyor, çünkü başınızı zemine koyar.
+
+120
+00:06:41,918 --> 00:06:45,543
+Gerçek cevap şu: mühendisler bunu asla size bırakmaz.
+
+121
+00:06:45,993 --> 00:06:49,769
+Önce kamalar kabini durdurur; kuyunun dibinde de bir çarpmayı yumuşatan
+
+122
+00:06:49,769 --> 00:06:54,690
+tamponlar, yani büyük yaylar ya da yağ silindirleri bulunur.
+
+123
+00:06:55,140 --> 00:06:56,794
+Yani zıplamak çok az işe yarar.
+
+124
+00:07:02,581 --> 00:07:06,827
+Yirminci kat; kapılar bir konferanstan çıkan kalabalığa açılıyor.
+
+125
+00:07:07,277 --> 00:07:10,486
+Herkes içeri sıkışıyor ve biri hepimizin
+
+126
+00:07:10,486 --> 00:07:13,570
+düşündüğünü söylüyor: Çok ağırsak düşmez mi?
+
+127
+00:07:14,020 --> 00:07:15,551
+Duvardaki levhaya bakın.
+
+128
+00:07:16,001 --> 00:07:20,441
+Tipik bir levhada bin kilogram ya da on üç kişi yazar.
+
+129
+00:07:20,891 --> 00:07:24,133
+Avrupa kuralları her kişiyi yetmiş beş
+
+130
+00:07:24,133 --> 00:07:27,243
+kilo sayar; o sayı buradan gelir.
+
+131
+00:07:27,693 --> 00:07:30,841
+Zeminin altında ya da halatlarda sensörler kabini
+
+132
+00:07:30,841 --> 00:07:33,791
+sürekli tartar, tıpkı bir banyo tartısı gibi.
+
+133
+00:07:34,241 --> 00:07:37,803
+Zaten doluyken binerseniz bir ikaz sesi çalar, bir
+
+134
+00:07:37,803 --> 00:07:41,498
+ışık aşırı yük der ve kapılar öylece açık kalır.
+
+135
+00:07:41,948 --> 00:07:44,942
+Biri inene kadar kabin hareket etmez.
+
+136
+00:07:45,392 --> 00:07:49,134
+O zaman bile parçalar levhada yazandan çok daha güçlü yapılır.
+
+137
+00:07:49,584 --> 00:07:52,896
+Denetçiler freni nominal yükten dörtte bir fazlasıyla test
+
+138
+00:07:52,896 --> 00:07:56,268
+eder ve halatların o büyük payı hâlâ durur.
+
+139
+00:07:56,718 --> 00:07:59,156
+Yani aşırı yüklenen bir asansör düşer mi?
+
+140
+00:07:59,606 --> 00:08:00,229
+Efsane.
+
+141
+00:08:00,679 --> 00:08:02,219
+Hareket etmeyi reddeder.
+
+142
+00:08:06,502 --> 00:08:07,818
+Yirmi yedinci kat.
+
+143
+00:08:08,267 --> 00:08:12,096
+Kabin sarsılıyor, ışıklar kısılıyor ve iki kat arasında duruyoruz.
+
+144
+00:08:12,546 --> 00:08:15,546
+Bir elektrik kesintisi ya da devreye giren bir güvenlik sensörü.
+
+145
+00:08:15,996 --> 00:08:19,707
+Sıradaki inanış tam bu anda ortaya çıkar: hava bitecek.
+
+146
+00:08:20,157 --> 00:08:22,920
+Bir asansör kabini kapalı, sızdırmaz bir kutu değildir.
+
+147
+00:08:23,370 --> 00:08:27,798
+Kapıların çevresinde boşluklar vardır ve kurallar zemine ve
+
+148
+00:08:27,798 --> 00:08:31,713
+tavana yakın açıklıklar ister; böylece hava sürekli içinden geçer.
+
+149
+00:08:32,163 --> 00:08:34,657
+Ama kabinin tamamen sızdırmaz olduğunu hayal edelim.
+
+150
+00:08:35,107 --> 00:08:38,850
+İki metreye bir buçuk metrelik bir kabin yaklaşık yedi metreküp
+
+151
+00:08:38,850 --> 00:08:43,158
+hava tutar; aşağı yukarı çok küçük bir banyo kadar.
+
+152
+00:08:43,608 --> 00:08:46,067
+Sessizce oturan bir kişinin
+
+153
+00:08:46,067 --> 00:08:48,332
+o havayı bozması saatler sürerdi.
+
+154
+00:08:48,782 --> 00:08:51,378
+Küçük bir grubun da hâlâ saatleri
+
+155
+00:08:51,378 --> 00:08:53,562
+olurdu; üstelik boşluklar sürekli temiz hava getirir.
+
+156
+00:08:54,012 --> 00:08:56,830
+Havasızlık hissi gerçektir ama sebebi sıcaklık
+
+157
+00:08:56,830 --> 00:08:59,112
+ve gerginliktir, oksijen eksikliği değil.
+
+158
+00:08:59,562 --> 00:09:01,203
+Hava bitmez.
+
+159
+00:09:02,569 --> 00:09:06,015
+Ve sonra biri tavan paneline bakıp her aksiyon
+
+160
+00:09:06,015 --> 00:09:09,692
+filmindeki o cümleyi söylüyor: Kapaktan tırmanıp çıkarız.
+
+161
+00:09:10,142 --> 00:09:13,052
+Bu, yedi inanışın en tehlikelisi.
+
+162
+00:09:13,502 --> 00:09:16,325
+Birçok asansörde o acil
+
+163
+00:09:16,325 --> 00:09:18,937
+durum kapağı sadece dışarıdan açılabilir.
+
+164
+00:09:19,387 --> 00:09:22,874
+Orada eğitimli kurtarma ekipleri için durur, yolcular için değil.
+
+165
+00:09:23,324 --> 00:09:26,648
+Bir kabinin tavanı hareketli parçalar, halatlar ve makaralarla dolu karanlık
+
+166
+00:09:26,648 --> 00:09:30,650
+bir yerdir ve her yanında derin bir kuyu vardır.
+
+167
+00:09:31,100 --> 00:09:33,902
+Kapıları zorla açmak da aynı derecede risklidir.
+
+168
+00:09:34,352 --> 00:09:36,829
+Kabin iki kat arasındaysa kapı eşiğinin
+
+169
+00:09:36,829 --> 00:09:40,219
+altındaki boşluk doğrudan kuyuya açılabilir.
+
+170
+00:09:40,669 --> 00:09:44,376
+Mahsur kalma olaylarının en kötülerinin çoğu insanlar
+
+171
+00:09:44,376 --> 00:09:47,822
+beklerken değil, kendilerini kurtarmaya çalıştıklarında kötü biter.
+
+172
+00:09:48,272 --> 00:09:50,280
+Alarm düğmesine basın ve basılı tutun.
+
+173
+00:09:50,730 --> 00:09:53,632
+Yeni Avrupa asansörlerinde bu düğme sizinle
+
+174
+00:09:53,632 --> 00:09:56,409
+gece gündüz konuşabilecek birine bağlanmak zorundadır.
+
+175
+00:09:56,859 --> 00:10:00,413
+Sonra sakin kalın, içeride kalın ve kurtarma ekiplerini bekleyin.
+
+176
+00:10:00,863 --> 00:10:04,108
+Bu inanış sadece yanlış değil, tehlikeli de.
+
+177
+00:10:08,390 --> 00:10:11,436
+Birkaç dakika sonra elektrik geri geliyor, kabin bir
+
+178
+00:10:11,436 --> 00:10:15,129
+sonraki katta kendini hizalıyor ve yukarı doğru devam ediyoruz.
+
+179
+00:10:15,579 --> 00:10:19,876
+Bu da asıl soruyu akla getiriyor: Asansörler ne kadar tehlikeli?
+
+180
+00:10:20,326 --> 00:10:23,253
+Sadece Amerika Birleşik Devletleri'nde asansörler yılda
+
+181
+00:10:23,253 --> 00:10:26,521
+yaklaşık on sekiz milyar yolcu taşıyor.
+
+182
+00:10:26,971 --> 00:10:29,073
+Bu, ülkedeki her insanın asansöre
+
+183
+00:10:29,073 --> 00:10:31,832
+elli kereden fazla binmesi gibi.
+
+184
+00:10:32,282 --> 00:10:36,419
+Ölüm sayısının ise yılda yaklaşık yirmi yedi olduğu tahmin ediliyor.
+
+185
+00:10:36,869 --> 00:10:39,212
+Ve bunların birçoğu yolcu değil.
+
+186
+00:10:39,662 --> 00:10:41,828
+Birçoğu asansörleri kuran ve onaran,
+
+187
+00:10:41,828 --> 00:10:44,912
+bizzat kuyunun içinde çalışan işçiler.
+
+188
+00:10:45,362 --> 00:10:48,801
+Şimdi bunu asansörün hemen yanındaki merdivenlerle karşılaştırın.
+
+189
+00:10:49,251 --> 00:10:51,932
+Aynı ülkede merdivenden düşmeler yılda yaklaşık
+
+190
+00:10:51,932 --> 00:10:54,932
+bin altı yüz kişinin ölümüne yol açıyor.
+
+191
+00:10:55,382 --> 00:10:57,554
+Yolculuk başına bakınca asansör,
+
+192
+00:10:57,554 --> 00:11:00,122
+kullanacağınız en güvenli makinelerden biri.
+
+193
+00:11:00,572 --> 00:11:04,671
+Neredeyse her parçanın bir yedeği, yedeklerin de yedekleri var.
+
+194
+00:11:06,023 --> 00:11:09,094
+Ama güvenli olması dikkat edilecek hiçbir şey olmadığı anlamına gelmez.
+
+195
+00:11:09,544 --> 00:11:11,464
+Gerçek riskler küçük ve
+
+196
+00:11:11,464 --> 00:11:14,113
+sıradandır ve kapılarda olur.
+
+197
+00:11:14,563 --> 00:11:20,013
+Modern kapılar açıklığı görünmez bir kızılötesi ışın perdesiyle izler.
+
+198
+00:11:20,463 --> 00:11:23,058
+Bir ışını kesin, kapılar yeniden açılır.
+
+199
+00:11:23,507 --> 00:11:26,790
+Ama ince bir köpek tasması ışınların
+
+200
+00:11:26,790 --> 00:11:30,205
+arasından kayabilir; köpek dışarıdayken siz içerideyseniz kabin
+
+201
+00:11:30,205 --> 00:11:33,554
+tasma kapıya sıkışmış hâlde hareket edebilir.
+
+202
+00:11:34,004 --> 00:11:37,326
+Bu yüzden evcil hayvanları kısa tasmayla tutun ve birlikte binin.
+
+203
+00:11:37,776 --> 00:11:40,191
+Küçük çocukları elinden tutun ve minik
+
+204
+00:11:40,191 --> 00:11:43,129
+parmakları sürgülü kapılardan uzak tutun.
+
+205
+00:11:43,579 --> 00:11:46,290
+Kapanan kapıları elinizle ya da ayağınızla
+
+206
+00:11:46,290 --> 00:11:48,865
+durdurmayın; bunun yerine açma düğmesini kullanın.
+
+207
+00:11:49,315 --> 00:11:53,085
+Ve açık kapılardan asla bakmadan geçmeyin; çünkü kabin
+
+208
+00:11:53,085 --> 00:11:56,078
+orada olmalıdır ama her zaman kontrol etmelisiniz.
+
+209
+00:11:56,528 --> 00:12:01,526
+Bu basit alışkanlıklar, düşen kabin hikâyelerinden çok daha fazla yaralanmayı önler.
+
+210
+00:12:02,890 --> 00:12:03,890
+Kırkıncı kat.
+
+211
+00:12:04,340 --> 00:12:06,354
+Kapılar şehre açılıyor ve
+
+212
+00:12:06,354 --> 00:12:08,837
+yedi inanışımız geride kaldı.
+
+213
+00:12:09,287 --> 00:12:11,596
+Çağrı düğmesine tekrar basmak: efsane.
+
+214
+00:12:12,046 --> 00:12:14,047
+Sahte kapatma düğmesi: yarı yarıya doğru.
+
+215
+00:12:14,497 --> 00:12:16,297
+Tek halat, dibe düşüş ve
+
+216
+00:12:16,297 --> 00:12:19,098
+aşırı yüklü kabin: hepsi efsane.
+
+217
+00:12:19,548 --> 00:12:21,654
+Son saniyede zıplamak çok az
+
+218
+00:12:21,654 --> 00:12:23,760
+işe yarar ve hava bitmez.
+
+219
+00:12:24,210 --> 00:12:26,388
+Kapaktan tırmanıp çıkmak ise
+
+220
+00:12:26,388 --> 00:12:28,683
+sizi gerçekten yaralayabilecek tek inanış.
+
+221
+00:12:29,133 --> 00:12:32,172
+Peki en baştaki o düşen kabini ne durdurdu?
+
+222
+00:12:32,622 --> 00:12:36,228
+Kuyunun tepesinde, kabinin fazla hızlı gittiğini fark eden
+
+223
+00:12:36,228 --> 00:12:40,339
+dönen bir tekerlek ve rayları kavrayan iki çelik kama.
+
+224
+00:12:40,789 --> 00:12:44,266
+Elektrik yok, bilgisayar yok; sadece bin sekiz yüz elli dörtten
+
+225
+00:12:44,266 --> 00:12:48,261
+kalma ve hâlâ her gün sizinle yolculuk eden bir fikir.
+
+226
+00:12:48,711 --> 00:12:51,095
+Kırkıncı kata kadar benimle geldiğiniz için teşekkürler.
+
+227
+00:12:51,545 --> 00:12:54,084
+Hiç asansörde mahsur kaldınız mı, ve
+
+228
+00:12:54,084 --> 00:12:56,438
+yardımın gelmesi ne kadar sürdü?
+
+229
+00:12:56,888 --> 00:12:58,195
+Yorumlarda anlatın.
