@@ -1,0 +1,887 @@
+1
+00:00:00,150 --> 00:00:01,982
+Şu anda bir tren Manş Denizi'nin
+
+2
+00:00:01,982 --> 00:00:05,015
+altında, som kayanın içinden hızla geçiyor.
+
+3
+00:00:05,465 --> 00:00:07,984
+Denizi içeri sokmadan denizin altına elli
+
+4
+00:00:07,984 --> 00:00:10,563
+kilometrelik bir tünel nasıl kazılır?
+
+5
+00:00:11,013 --> 00:00:14,894
+En derin noktasında tünelin üstünde yetmiş beş metre kaya,
+
+6
+00:00:14,894 --> 00:00:19,034
+onun da üstünde kırk metre daha deniz suyu var.
+
+7
+00:00:19,483 --> 00:00:23,047
+Deniz her saniye aşağı bastırıyor ve bir çatlak arıyor.
+
+8
+00:00:23,497 --> 00:00:25,858
+Yüz yılı aşkın bir süre boyunca
+
+9
+00:00:25,858 --> 00:00:27,785
+insanlar burayı kazmayı denedi ve vazgeçti.
+
+10
+00:00:28,235 --> 00:00:31,564
+Sonra, yaklaşık üç buçuk yılda, dev makineler
+
+11
+00:00:31,564 --> 00:00:34,462
+iki kıyıdan kazarak ilerledi ve ortada buluştu.
+
+12
+00:00:34,912 --> 00:00:36,971
+İşin sırrı tek bir buluş değildi.
+
+13
+00:00:37,421 --> 00:00:39,615
+Gizli bir kaya katmanı, denizi
+
+14
+00:00:39,615 --> 00:00:42,539
+geride tutabilen bir makine ve zifiri
+
+15
+00:00:42,539 --> 00:00:45,530
+karanlıkta birbirini bulmanın bir yoluydu.
+
+16
+00:00:55,438 --> 00:00:56,906
+Fikir eski.
+
+17
+00:00:57,356 --> 00:01:01,302
+Bin sekiz yüz seksen birde, basınçlı havayla çalışan
+
+18
+00:01:01,302 --> 00:01:04,738
+bir delme makinesi Dover yakınlarındaki beyaz kayalıkları kemirmeye başladı.
+
+19
+00:01:05,188 --> 00:01:09,910
+İngiliz hükümeti, bir tünelin ülkeye bir ordunun yürüyerek girmesine izin
+
+20
+00:01:09,910 --> 00:01:13,198
+verebileceğinden endişelenip onu durdurana kadar neredeyse iki kilometre kazdı.
+
+21
+00:01:13,648 --> 00:01:15,924
+Bin dokuz yüz yetmişlerde ikinci bir
+
+22
+00:01:15,924 --> 00:01:18,707
+girişim başladı ve para yüzünden iptal edildi.
+
+23
+00:01:19,157 --> 00:01:22,160
+Bu yüzden mühendisler bin dokuz yüz seksenlerde
+
+24
+00:01:22,160 --> 00:01:25,293
+yeniden denediğinde asıl soru nasıl kazılacağı değildi.
+
+25
+00:01:25,743 --> 00:01:26,709
+Nerede kazılacağıydı.
+
+26
+00:01:27,159 --> 00:01:29,947
+Deniz tabanını katmanlı kocaman bir pasta gibi düşünün.
+
+27
+00:01:30,397 --> 00:01:32,342
+Bazı katmanlar kuru bisküvi gibi çatlaktır
+
+28
+00:01:32,342 --> 00:01:35,172
+ve su doğrudan içlerinden akar.
+
+29
+00:01:35,622 --> 00:01:38,720
+Bazıları da bir kesici aleti birkaç günde aşındıracak kadar serttir.
+
+30
+00:01:39,170 --> 00:01:41,988
+Yanlış katmana delin, deniz kazanır.
+
+31
+00:01:42,438 --> 00:01:47,346
+Bu yüzden daha tek bir makine yapılmadan jeologlar gemilerden deneme
+
+32
+00:01:47,346 --> 00:01:51,448
+kuyuları açtı ve suyun altındaki katmanları metre metre haritaladı.
+
+33
+00:01:52,805 --> 00:01:56,766
+Aradıkları şey, marnlı tebeşir denen özel bir katmandı.
+
+34
+00:01:57,216 --> 00:02:01,365
+Bir okul tebeşirinin biraz oyun hamuruyla karıştırıldığını hayal edin.
+
+35
+00:02:01,815 --> 00:02:05,197
+Tebeşir onu bir makinenin hızla kesebileceği kadar yumuşak yapar.
+
+36
+00:02:05,647 --> 00:02:09,662
+Kil küçücük boşlukları doldurur, böylece su neredeyse hiç geçemez.
+
+37
+00:02:10,112 --> 00:02:12,630
+Ve üstündeki tebeşirin aksine, kesicileri kıracak
+
+38
+00:02:12,630 --> 00:02:15,943
+sert çakmak taşı neredeyse hiç yoktur.
+
+39
+00:02:16,393 --> 00:02:18,677
+Yumuşak, su geçirmez ve temiz: bir
+
+40
+00:02:18,677 --> 00:02:21,229
+tünel için neredeyse mükemmel kaya.
+
+41
+00:02:21,679 --> 00:02:23,029
+Bir sorun vardı.
+
+42
+00:02:23,479 --> 00:02:25,094
+Bu katman düz değil.
+
+43
+00:02:25,544 --> 00:02:28,033
+Denizi geçerken bir buruşuk yatağın üstüne
+
+44
+00:02:28,033 --> 00:02:31,284
+serilmiş bir kurdele gibi bükülür ve çöker.
+
+45
+00:02:31,734 --> 00:02:33,357
+Bu yüzden tünel de aynısını yapar.
+
+46
+00:02:33,807 --> 00:02:37,134
+Marnlı tebeşiri izleyerek aşağı iner ve yukarı çıkar;
+
+47
+00:02:37,134 --> 00:02:40,885
+ortalama deniz tabanının yaklaşık kırk beş metre altında.
+
+48
+00:02:41,335 --> 00:02:43,689
+Güzergâhı haritadaki bir cetvel
+
+49
+00:02:43,689 --> 00:02:45,419
+değil, kaya seçti.
+
+50
+00:02:48,271 --> 00:02:52,174
+Daha yakından bakın: Manş Tüneli aslında üç tüneldir.
+
+51
+00:02:52,624 --> 00:02:55,248
+İkisi trenleri taşır, her biri bir yöne; her
+
+52
+00:02:55,248 --> 00:02:59,290
+birinin iç çapı yedi virgül altı metre.
+
+53
+00:02:59,740 --> 00:03:03,865
+Aralarında, yaklaşık otuz metre arayla, sadece dört virgül sekiz
+
+54
+00:03:03,865 --> 00:03:07,585
+metre genişliğinde daha küçük bir tünel uzanır: servis tüneli.
+
+55
+00:03:08,035 --> 00:03:11,396
+Bunu, emniyet şeridinin kendi duvarları olan ayrı
+
+56
+00:03:11,396 --> 00:03:14,377
+bir yolu olduğu bir otoyol gibi düşünün.
+
+57
+00:03:14,827 --> 00:03:18,132
+Her üç yüz yetmiş beş metrede bir, bir
+
+58
+00:03:18,132 --> 00:03:21,313
+bağlantı geçidi demiryolu tünellerini bu ortadaki tünele bağlar.
+
+59
+00:03:21,763 --> 00:03:25,353
+Bakım ekipleri küçük araçlarla onun içinde ilerler
+
+60
+00:03:25,353 --> 00:03:28,114
+ve acil bir durumda çıkış yolu odur.
+
+61
+00:03:28,564 --> 00:03:30,426
+Ama servis tünelinin, daha hiçbir tren
+
+62
+00:03:30,426 --> 00:03:33,186
+gelmeden çok önce ikinci bir görevi vardı.
+
+63
+00:03:33,636 --> 00:03:35,605
+Önce o kazıldı, bir öncü olarak.
+
+64
+00:03:36,055 --> 00:03:38,784
+Daha küçük olduğu için daha hızlı kazılıyordu
+
+65
+00:03:38,784 --> 00:03:41,766
+ve iki büyük tünel arkasından gelmeden
+
+66
+00:03:41,766 --> 00:03:44,876
+önce mühendislere kayanın gerçekte nasıl olduğunu söyledi.
+
+67
+00:03:49,193 --> 00:03:52,537
+Bunları kazmak için on bir tünel açma makinesi yapıldı.
+
+68
+00:03:52,987 --> 00:03:56,130
+Altısı İngiltere'den, beşi Fransa'dan yola çıktı.
+
+69
+00:03:56,580 --> 00:03:59,654
+Bir tünel açma makinesi aslında bir matkap değildir.
+
+70
+00:04:00,104 --> 00:04:02,799
+Daha çok, uç uca konmuş iki futbol
+
+71
+00:04:02,799 --> 00:04:05,165
+sahası uzunluğunda, hareket eden bir fabrikaya benzer.
+
+72
+00:04:05,615 --> 00:04:07,993
+Önde, çapı sekiz metreyi aşan dönen
+
+73
+00:04:07,993 --> 00:04:10,711
+bir kesici kafa kayaya bastırır.
+
+74
+00:04:11,161 --> 00:04:14,779
+Çelik diskler ve kazıyıcı uçlar yüzeye gömülür ve
+
+75
+00:04:14,779 --> 00:04:18,726
+tebeşiri pulcuklara ayırır; biraz pizza kesicinin hamuru çizmesi gibi.
+
+76
+00:04:19,176 --> 00:04:21,648
+Kafanın arkasında çelik bir kalkan,
+
+77
+00:04:21,648 --> 00:04:24,121
+ekip içeride çalışırken zemini tutar.
+
+78
+00:04:24,571 --> 00:04:26,296
+Sonra akıllıca kısım gelir.
+
+79
+00:04:26,746 --> 00:04:30,072
+Bir halka genişliği kadar ilerlediği her seferde makine
+
+80
+00:04:30,072 --> 00:04:33,605
+itmeyi bırakır ve bir robot kol kavisli
+
+81
+00:04:33,605 --> 00:04:38,386
+beton parçaları yerine kaldırarak tam bir halka kurar.
+
+82
+00:04:38,836 --> 00:04:41,595
+Sonra hidrolik pistonlar bu yeni halkaya
+
+83
+00:04:41,595 --> 00:04:44,223
+dayanarak kesiciyi yeniden ileri sürer.
+
+84
+00:04:44,673 --> 00:04:46,771
+Makine, az önce kendi
+
+85
+00:04:46,771 --> 00:04:48,642
+yaptığı tünele dayanarak ileri yürür.
+
+86
+00:04:50,026 --> 00:04:54,231
+İngiliz tarafında marnlı tebeşir neredeyse kusursuz davrandı.
+
+87
+00:04:54,681 --> 00:04:56,462
+Fransız tarafında öyle olmadı.
+
+88
+00:04:56,912 --> 00:05:00,187
+Orada kaya kıvrılmış ve eski faylarla kırılmıştır,
+
+89
+00:05:00,187 --> 00:05:03,461
+çatlaklar da basınç altındaki deniz suyuyla doludur.
+
+90
+00:05:03,911 --> 00:05:06,941
+Oraya sıradan bir makineyle açılırsanız su,
+
+91
+00:05:06,941 --> 00:05:09,773
+pompaların boşaltabileceğinden daha hızlı içeri fışkırır.
+
+92
+00:05:10,223 --> 00:05:12,268
+Bu yüzden Fransız makineleri bir denizaltı
+
+93
+00:05:12,268 --> 00:05:14,854
+gibi kendilerini sıkıca kapatabilecek şekilde yapıldı.
+
+94
+00:05:15,304 --> 00:05:19,100
+Kesilen kaya, kesici kafanın arkasındaki kapalı bir bölmede
+
+95
+00:05:19,100 --> 00:05:22,327
+toplanır ve uzun bir helezonla yavaşça dışarı sıkılır; böylece
+
+96
+00:05:22,327 --> 00:05:26,503
+içerideki basınç her zaman denize karşı geri iter.
+
+97
+00:05:26,953 --> 00:05:30,281
+Bu makineler on bar basınca dayanacak şekilde tasarlandı.
+
+98
+00:05:30,731 --> 00:05:34,402
+Bu, denizin yüz metre altında hissedeceğiniz basınçtır.
+
+99
+00:05:34,852 --> 00:05:35,977
+Ve buna ihtiyaçları oldu.
+
+100
+00:05:36,427 --> 00:05:40,909
+Denize doğru giden makineler Fransa'dan yola çıktıktan kısa süre sonra suya
+
+101
+00:05:40,909 --> 00:05:44,806
+rastladılar ve kapalı moda planlanandan çok daha erken geçmek zorunda kaldılar.
+
+102
+00:05:45,256 --> 00:05:47,968
+Bu yüzden Fransız tarafı daha yavaş ilerledi, ama
+
+103
+00:05:47,968 --> 00:05:50,035
+denizin kontrolü ele geçirmesine asla izin vermedi.
+
+104
+00:05:51,393 --> 00:05:54,547
+Bu arada İngiliz makineleri rekor kırıyordu.
+
+105
+00:05:54,997 --> 00:05:56,903
+En iyi günlerinde biri
+
+106
+00:05:56,903 --> 00:05:59,423
+yetmiş beş buçuk metre ilerledi.
+
+107
+00:05:59,873 --> 00:06:03,551
+En iyi ayında ise bir virgül yedi kilometreden fazla.
+
+108
+00:06:04,001 --> 00:06:07,104
+Bu, gece gündüz saatte iki metreden fazla demek.
+
+109
+00:06:07,554 --> 00:06:10,465
+Ama tünelin her metresi bir yığın kırık tebeşir
+
+110
+00:06:10,465 --> 00:06:13,376
+çıkarır ve hepsinin bir yere gitmesi gerekir.
+
+111
+00:06:13,826 --> 00:06:16,988
+Konveyör bantlar onu tünelden geri, kıyıya taşıdı.
+
+112
+00:06:17,438 --> 00:06:21,304
+İngiliz tarafında bunun neredeyse beş milyon metreküpü,
+
+113
+00:06:21,304 --> 00:06:24,085
+bir virgül yedi kilometre uzunluğunda yeni
+
+114
+00:06:24,085 --> 00:06:27,815
+bir deniz duvarının arkasında, kayalıkların eteğine yığıldı.
+
+115
+00:06:28,265 --> 00:06:30,838
+Sonuç yepyeni bir araziydi; yaklaşık kırk
+
+116
+00:06:30,838 --> 00:06:34,523
+beş hektar, kabaca altmış futbol sahası.
+
+117
+00:06:34,973 --> 00:06:39,188
+Bunun büyük kısmı bugün, tamamen tünelin içinden çıkanlarla yapılmış,
+
+118
+00:06:39,188 --> 00:06:43,766
+kır çiçekleriyle dolu Samphire Hoe adında bir doğa parkı.
+
+119
+00:06:44,216 --> 00:06:47,596
+Fransız tarafında ise tebeşir ezildi, suyla karıştırıldı
+
+120
+00:06:47,596 --> 00:06:50,350
+ve bir barajın arkasındaki bir göle pompalandı.
+
+121
+00:06:56,647 --> 00:06:57,992
+Şimdi en zor kısım.
+
+122
+00:06:58,442 --> 00:07:03,449
+İki makine, aralarında neredeyse kırk kilometre olan karşılıklı kıyılardan
+
+123
+00:07:03,449 --> 00:07:06,832
+yola çıkıyor ve denizin altında aynı noktada buluşmaları gerekiyor.
+
+124
+00:07:07,282 --> 00:07:11,121
+Yerin altında uydu sinyali yok ve görülecek hiçbir şey yok.
+
+125
+00:07:11,571 --> 00:07:16,749
+Bir şehrin iki ucunda gözleri bağlı iki arkadaş düşünün; her
+
+126
+00:07:16,749 --> 00:07:20,877
+biri sadece bir pusula ve adım sayarla diğerine doğru yürüyor.
+
+127
+00:07:21,327 --> 00:07:25,031
+Başlangıçtaki küçücük bir hata her adımda büyür.
+
+128
+00:07:25,481 --> 00:07:30,326
+Bu yüzden önce haritacılar yerin üstünde uyduları kullanarak İngiltere ve Fransa haritalarını
+
+129
+00:07:30,326 --> 00:07:36,025
+birbirine bağladı; böylece iki ekip de tam olarak aynı koordinatları kullandı.
+
+130
+00:07:36,475 --> 00:07:40,267
+Sonra tünelin içinde, borunun boyunca her makineye
+
+131
+00:07:40,267 --> 00:07:43,638
+takılı bir hedefe bir lazer ışını gönderildi.
+
+132
+00:07:44,088 --> 00:07:48,593
+Bir bilgisayar ışının nereye düştüğünü okudu ve sürücüye kesici kafanın
+
+133
+00:07:48,593 --> 00:07:52,613
+sola, sağa, yukarı ya da aşağı ne kadar kaydığını gösterdi.
+
+134
+00:07:53,063 --> 00:07:55,473
+Sürücü, pistonların bazılarıyla diğerlerinden
+
+135
+00:07:55,473 --> 00:07:57,424
+daha güçlü iterek makineyi yönlendirdi.
+
+136
+00:07:58,781 --> 00:08:02,129
+Bin dokuz yüz doksan yılının 1 Aralık'ında İngiltere'den
+
+137
+00:08:02,129 --> 00:08:05,600
+gelen servis tüneli, Fransa'dan gelen servis tüneliyle buluştu.
+
+138
+00:08:06,050 --> 00:08:09,628
+Denizin altında kilometrelerce kör kazıdan sonra iki
+
+139
+00:08:09,628 --> 00:08:12,328
+tünel yana doğru sadece otuz altı
+
+140
+00:08:12,328 --> 00:08:16,581
+santimetre, yükseklikte ise altı santimetreden az sapmıştı.
+
+141
+00:08:17,031 --> 00:08:19,254
+Bu, yaklaşık bir okul cetvelinin uzunluğu.
+
+142
+00:08:19,704 --> 00:08:23,530
+İki taraftan işçiler son tebeşir duvarındaki küçük
+
+143
+00:08:23,530 --> 00:08:26,618
+bir delikten tokalaştı; Buzul Çağı'ndan beri
+
+144
+00:08:26,618 --> 00:08:30,914
+Britanya ile kıta arasındaki ilk kara bağlantısı.
+
+145
+00:08:31,364 --> 00:08:33,825
+İki makinenin kendisi ise hiç birbirine değmedi.
+
+146
+00:08:34,275 --> 00:08:38,001
+Kısa mesafe kala durdular ve İngiliz makinesi aşağıya, kayanın içine
+
+147
+00:08:38,001 --> 00:08:41,848
+yönlendirilip orada bırakıldı; deniz tabanının altında sonsuza dek gömülü.
+
+148
+00:08:42,298 --> 00:08:44,674
+Büyük demiryolu tünelleri birkaç ay sonra, bin dokuz
+
+149
+00:08:44,674 --> 00:08:47,426
+yüz doksan bir Mayıs ve Haziran'ında buluştu.
+
+150
+00:08:50,814 --> 00:08:53,456
+Boruları kazmak işin sadece yarısıydı.
+
+151
+00:08:53,906 --> 00:08:57,022
+Rayın bir bölümü onarım gerektirirse,
+
+152
+00:08:57,022 --> 00:08:59,764
+trenlerin diğer tünele geçebilmesi gerekir.
+
+153
+00:09:00,214 --> 00:09:03,714
+Bu yüzden denizin altında iki noktada tüneller, iki
+
+154
+00:09:03,714 --> 00:09:08,070
+rayın birleştiği makas bölgesi denen dev mağaralara açılır.
+
+155
+00:09:08,520 --> 00:09:12,315
+İngiliz tarafındaki on beş metre yüksekliğinde, yirmi iki
+
+156
+00:09:12,315 --> 00:09:16,045
+metre genişliğinde ve yüz altmış beş metre uzunluğunda.
+
+157
+00:09:16,495 --> 00:09:19,142
+İçine bir katedralin ana salonunu sığdırabilirsiniz.
+
+158
+00:09:19,592 --> 00:09:21,418
+Yapıldığında denizin altında kazılmış
+
+159
+00:09:21,418 --> 00:09:23,791
+en büyük mağaraydı.
+
+160
+00:09:24,241 --> 00:09:27,244
+Hiçbir tünel açma makinesi böyle bir şekli
+
+161
+00:09:27,244 --> 00:09:29,898
+kesemezdi; bu yüzden daha küçük makinelerle, aşama
+
+162
+00:09:29,898 --> 00:09:32,831
+aşama ve her seferinde birkaç metre kazıldı.
+
+163
+00:09:33,281 --> 00:09:36,730
+Duvarlarına, tebeşir açığa çıkar çıkmaz beton püskürtüldü
+
+164
+00:09:36,730 --> 00:09:40,775
+ve kayayı bir arada tutmak için derinlere
+
+165
+00:09:40,775 --> 00:09:44,224
+çelik bulonlar çakıldı; bir yaradaki dikişler gibi.
+
+166
+00:09:44,674 --> 00:09:46,680
+Denizin ortasında, beş katlı bir bina
+
+167
+00:09:46,680 --> 00:09:49,088
+kadar yüksek bir oda var.
+
+168
+00:09:53,369 --> 00:09:56,225
+Trenler çalışmaya başlayınca iki yeni sorun
+
+169
+00:09:56,225 --> 00:09:58,771
+ortaya çıktı ve hiçbiri su değildi.
+
+170
+00:09:59,221 --> 00:10:00,513
+Birincisi hava.
+
+171
+00:10:00,963 --> 00:10:04,177
+Bir tüneli dolduran tren, bir şırınganın pistonu gibi
+
+172
+00:10:04,177 --> 00:10:07,076
+çalışır ve önünde bir hava duvarı iter.
+
+173
+00:10:07,526 --> 00:10:10,678
+Bu yüzden her iki yüz elli metrede bir,
+
+174
+00:10:10,678 --> 00:10:13,968
+iki metre genişliğinde bir kanal iki demiryolu tünelini birbirine
+
+175
+00:10:13,968 --> 00:10:17,189
+bağlar ve bu havanın diğer boruya kaçmasını sağlar.
+
+176
+00:10:17,639 --> 00:10:19,338
+İkinci sorun ısı.
+
+177
+00:10:19,788 --> 00:10:24,074
+Her tren büyük miktarda elektriği harekete çevirir
+
+178
+00:10:24,074 --> 00:10:26,617
+ve sonunda bu enerjinin neredeyse tamamı
+
+179
+00:10:26,617 --> 00:10:30,904
+motorlardan, frenlerden ve hava sürtünmesinden ısıya dönüşür.
+
+180
+00:10:31,354 --> 00:10:33,690
+Denizin altında kayaya gömülü bir tünelde
+
+181
+00:10:33,690 --> 00:10:35,837
+bu ısının gidecek yeri yoktur.
+
+182
+00:10:36,287 --> 00:10:38,520
+Bu yüzden tünelin, bir motordaki radyatör
+
+183
+00:10:38,520 --> 00:10:41,146
+gibi dev bir soğutma sistemi var.
+
+184
+00:10:41,596 --> 00:10:45,770
+Soğutulmuş su boruları demiryolu tünelleri boyunca uzanır, ısıyı emer
+
+185
+00:10:45,770 --> 00:10:49,546
+ve onu her iki kıyıdaki soğutma tesislerine geri taşır.
+
+186
+00:10:49,996 --> 00:10:52,307
+Bunlardan biri, tünelin kendi tebeşirinden yapılmış
+
+187
+00:10:52,307 --> 00:10:55,581
+Samphire Hoe'daki o yeni arazinin üstünde duruyor.
+
+188
+00:10:56,935 --> 00:11:00,820
+Herhangi bir tüneldeki en korkutucu sorun su ya da ısı değildir.
+
+189
+00:11:01,270 --> 00:11:02,138
+Yangındır.
+
+190
+00:11:02,588 --> 00:11:05,073
+Kapalı bir boruda duman hızla yayılır
+
+191
+00:11:05,073 --> 00:11:07,491
+ve öylece bir pencere açamazsınız.
+
+192
+00:11:07,941 --> 00:11:10,583
+İşte üçüncü tünel burada varlığını hak eder.
+
+193
+00:11:11,033 --> 00:11:13,420
+Fanlar servis tünelindeki havayı demiryolu tünellerindekinden
+
+194
+00:11:13,420 --> 00:11:16,642
+biraz daha yüksek basınçta tutar.
+
+195
+00:11:17,092 --> 00:11:21,624
+Böylece bir bağlantı geçidinin kapısı açıldığında temiz hava yangına
+
+196
+00:11:21,624 --> 00:11:25,519
+doğru dışarı üfler ve duman güvenli taraftan uzağa itilir.
+
+197
+00:11:25,969 --> 00:11:28,791
+Bu, havanın her zaman dışarı doğru
+
+198
+00:11:28,791 --> 00:11:31,550
+aktığı bir hastane ameliyathanesindeki hilenin aynısıdır.
+
+199
+00:11:32,000 --> 00:11:33,909
+Bu gerçekte de sınandı.
+
+200
+00:11:34,359 --> 00:11:37,397
+Tünelde yük trenlerinde yangın çıktığında,
+
+201
+00:11:37,397 --> 00:11:40,612
+trendekiler bu kapılardan servis tüneline
+
+202
+00:11:40,612 --> 00:11:43,826
+yürüdü ve oradan dışarı çıkarıldı.
+
+203
+00:11:44,276 --> 00:11:46,832
+Tüneller daha sonra onarıldı ve her
+
+204
+00:11:46,832 --> 00:11:49,692
+yangın mühendislere yeni bir şey öğretti.
+
+205
+00:11:51,069 --> 00:11:55,452
+Bin dokuz yüz doksan dört yılının altı Mayıs'ında tünel resmen açıldı.
+
+206
+00:11:55,902 --> 00:12:00,294
+İşin en yoğun döneminde yaklaşık on üç bin kişi onu
+
+207
+00:12:00,294 --> 00:12:04,005
+inşa ediyordu ve son fatura ilk tahminin neredeyse iki katı oldu.
+
+208
+00:12:04,455 --> 00:12:07,596
+İnşaat sırasında on işçi hayatını kaybetti.
+
+209
+00:12:08,046 --> 00:12:09,380
+Peki denizi içeri sokmadan
+
+210
+00:12:09,380 --> 00:12:11,300
+denizin altı nasıl kazılır?
+
+211
+00:12:11,750 --> 00:12:14,024
+Suyun neredeyse geçemediği bir kaya
+
+212
+00:12:14,024 --> 00:12:16,299
+bulursunuz ve onun içinde kalırsınız.
+
+213
+00:12:16,749 --> 00:12:19,246
+Kaya sizi yüzüstü bıraktığında
+
+214
+00:12:19,246 --> 00:12:21,175
+kendini sıkıca kapatabilen makineler yaparsınız.
+
+215
+00:12:21,625 --> 00:12:23,927
+Onları bir cetvel boyu kadar
+
+216
+00:12:23,927 --> 00:12:26,047
+yakınlıkta buluşana kadar lazerlerle yönlendirirsiniz.
+
+217
+00:12:26,497 --> 00:12:29,599
+Ve bir şeyler ters giderse her zaman güvenli
+
+218
+00:12:29,599 --> 00:12:32,507
+bir dönüş yolu olsun diye üçüncü bir tünel eklersiniz.
+
+219
+00:12:32,957 --> 00:12:36,194
+Bugün geçiş yaklaşık otuz beş dakika sürüyor.
+
+220
+00:12:36,644 --> 00:12:38,841
+Denizin altından trenle mi geçmeyi tercih
+
+221
+00:12:38,841 --> 00:12:40,748
+ederdiniz, yoksa üstünden feribotla mı?
+
+222
+00:12:41,198 --> 00:12:43,882
+Yorumlarda bana söyleyin; izlediğiniz için teşekkürler.
